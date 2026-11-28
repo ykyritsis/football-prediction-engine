@@ -1326,13 +1326,25 @@
       "date": "2026-11-28",
       "team1": "Samsunspor",
       "team2": "Genclerbirligi",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "Gaziantep FK",
       "team2": "Amed SFK",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-11-29",

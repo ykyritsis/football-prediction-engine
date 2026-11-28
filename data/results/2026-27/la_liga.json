@@ -1709,21 +1709,51 @@
     },
     {
       "date": "2026-11-28",
+      "team1": "Real Betis Balompié",
+      "team2": "Rayo Vallecano de Madrid",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "date": "2026-11-28",
       "team1": "Málaga CF",
       "team2": "Athletic Club",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          4
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "Elche CF",
       "team2": "Club Atlético de Madrid",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "Real Madrid CF",
       "team2": "Deportivo Alavés",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-11-29",

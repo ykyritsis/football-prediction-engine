@@ -3788,5 +3788,65 @@
     "text": "Chance Liga fixture on 2026-12-05 sees SK Sigma Olomouc host SK Artis Brno. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-05",
     "generated_at": "2026-11-28T14:13:11.955Z"
+  },
+  "chance_liga|2026-12-05|1.FC Slovacko|Jablonec": {
+    "text": "In the Chance Liga, 1.FC Slovacko will host Jablonec on 2026-12-05. A statistical model forecasts a 0-1 scoreline for this match, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-05",
+    "generated_at": "2026-11-28T22:48:23.739Z"
+  },
+  "chance_liga|2026-12-05|FC Slovan Liberec|FC Zbrojovka Brno": {
+    "text": "FC Slovan Liberec host FC Zbrojovka Brno in the Chance Liga on 2026-12-05. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-05",
+    "generated_at": "2026-11-28T22:48:24.448Z"
+  },
+  "chance_liga|2026-12-05|Sparta Prague|FK Mlada Boleslav": {
+    "text": "Sparta Prague host FK Mlada Boleslav in the Chance Liga on 2026-12-05. The statistical model forecasts a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-05",
+    "generated_at": "2026-11-28T22:48:25.139Z"
+  },
+  "chance_liga|2026-12-06|Bohemians Prague 1905|FC Zlin": {
+    "text": "Chance Liga fixture on 2026-12-06 sees Bohemians Prague 1905 host FC Zlin. The statistical model's forecast score is 1-0, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-06",
+    "generated_at": "2026-11-28T22:48:25.990Z"
+  },
+  "chance_liga|2026-12-06|Viktoria Plzen|FK Teplice": {
+    "text": "Viktoria Plzen host FK Teplice in the Chance Liga on 2026-12-06. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-06",
+    "generated_at": "2026-11-28T22:48:27.002Z"
+  },
+  "chance_liga|2026-12-06|FC Banik Ostrava|FC Hradec Kralove": {
+    "text": "FC Banik Ostrava host FC Hradec Kralove in Chance Liga on 2026-12-06. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-06",
+    "generated_at": "2026-11-28T22:48:27.955Z"
+  },
+  "champions_league|2026-12-08|AEK Athens|Galatasaray": {
+    "text": "AEK Athens host Galatasaray in the Champions League on 2026-12-08. A statistical model forecasts a 1-2 scoreline for this match, which is not a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-28T22:48:28.750Z"
+  },
+  "champions_league|2026-12-08|AS Roma|Sporting CP": {
+    "text": "AS Roma host Sporting CP in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-28T22:48:29.481Z"
+  },
+  "champions_league|2026-12-08|Aston Villa FC|Paris Saint-Germain FC": {
+    "text": "Aston Villa FC host Paris Saint-Germain FC in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-28T22:48:30.228Z"
+  },
+  "champions_league|2026-12-08|FC Barcelona|Manchester City FC": {
+    "text": "FC Barcelona host Manchester City FC in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 2-1 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-28T22:48:31.005Z"
+  },
+  "champions_league|2026-12-08|FC Bayern München|Slavia Prague": {
+    "text": "FC Bayern München host Slavia Prague in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 3-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-28T22:48:31.719Z"
+  },
+  "champions_league|2026-12-08|Manchester United FC|RB Leipzig": {
+    "text": "Manchester United FC host RB Leipzig in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-28T22:48:32.456Z"
   }
 }

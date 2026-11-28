@@ -1463,15 +1463,39 @@
     },
     {
       "date": "2026-11-28",
+      "team1": "Frosinone Calcio",
+      "team2": "Parma Calcio 1913",
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
+    },
+    {
+      "date": "2026-11-28",
       "team1": "Torino FC",
       "team2": "SS Lazio",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "FC Internazionale Milano",
       "team2": "Genoa CFC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-11-29",

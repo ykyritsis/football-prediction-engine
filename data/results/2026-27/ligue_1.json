@@ -1241,31 +1241,61 @@
       "date": "2026-11-28",
       "team1": "Angers SCO",
       "team2": "Racing Club de Lens",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          5
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "Le Mans FC",
       "team2": "Lille OSC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "OGC Nice",
       "team2": "ES Troyes AC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          1
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "Le Havre AC",
       "team2": "RC Strasbourg Alsace",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "Paris Saint-Germain FC",
       "team2": "FC Lorient",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-11-29",
