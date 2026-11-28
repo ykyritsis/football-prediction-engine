@@ -1422,19 +1422,37 @@
       "date": "2026-11-28",
       "team1": "Excelsior",
       "team2": "Telstar",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "PSV Eindhoven",
       "team2": "Go Ahead Eagles",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-11-28",
       "team1": "SC Cambuur",
       "team2": "Sparta Rotterdam",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-11-29",
