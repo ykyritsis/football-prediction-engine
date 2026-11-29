@@ -1158,19 +1158,37 @@
       "date": "2026-11-29",
       "team1": "SC Freiburg",
       "team2": "RB Leipzig",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-11-29",
       "team1": "TSG 1899 Hoffenheim",
       "team2": "FC Augsburg",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "date": "2026-11-29",
       "team1": "Borussia Dortmund",
       "team2": "Bayer 04 Leverkusen",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-04",

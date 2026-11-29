@@ -1759,7 +1759,13 @@
       "date": "2026-11-29",
       "team1": "RC Celta de Vigo",
       "team2": "Villarreal CF",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "round": "Matchday 14",
@@ -1774,10 +1780,16 @@
       "team2": "Rayo Vallecano de Madrid"
     },
     {
-      "round": "Matchday 14",
       "date": "2026-11-29",
       "team1": "Valencia CF",
-      "team2": "CA Osasuna"
+      "team2": "CA Osasuna",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "round": "Matchday 14",
@@ -1795,7 +1807,13 @@
       "date": "2026-11-29",
       "team1": "Real Sociedad de Fútbol",
       "team2": "Sevilla FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          4
+        ]
+      }
     },
     {
       "round": "Matchday 14",
@@ -1807,7 +1825,13 @@
       "date": "2026-11-29",
       "team1": "RC Deportivo La Coruña",
       "team2": "FC Barcelona",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          5
+        ]
+      }
     },
     {
       "round": "Matchday 14",
