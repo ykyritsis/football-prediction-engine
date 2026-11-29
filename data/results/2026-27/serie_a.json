@@ -1498,10 +1498,16 @@
       }
     },
     {
-      "round": "Matchday 13",
       "date": "2026-11-29",
       "team1": "US Sassuolo Calcio",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 13",
@@ -1513,13 +1519,25 @@
       "date": "2026-11-29",
       "team1": "Como 1907",
       "team2": "Juventus FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "date": "2026-11-29",
       "team1": "AS Roma",
       "team2": "AC Monza",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 13",

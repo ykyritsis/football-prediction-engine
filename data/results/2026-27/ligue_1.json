@@ -1298,23 +1298,40 @@
       }
     },
     {
-      "round": "Matchday 12",
       "date": "2026-11-29",
-      "time": "15:00",
       "team1": "AJ Auxerre",
-      "team2": "Olympique de Marseille"
+      "team2": "Olympique de Marseille",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "date": "2026-11-29",
       "team1": "Toulouse FC",
       "team2": "Stade Rennais FC 1901",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-11-29",
       "team1": "Olympique Lyonnais",
       "team2": "AS Monaco FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-04",
