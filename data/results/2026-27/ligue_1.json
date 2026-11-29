@@ -1298,10 +1298,11 @@
       }
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-29",
+      "time": "15:00",
       "team1": "AJ Auxerre",
-      "team2": "Olympique de Marseille",
-      "neutral": false
+      "team2": "Olympique de Marseille"
     },
     {
       "date": "2026-11-29",

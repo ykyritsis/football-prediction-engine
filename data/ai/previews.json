@@ -3848,5 +3848,65 @@
     "text": "Manchester United FC host RB Leipzig in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-08",
     "generated_at": "2026-11-28T22:48:32.456Z"
+  },
+  "la_liga|2026-12-09|Rayo Vallecano de Madrid|Athletic Club": {
+    "text": "La Liga match on 2026-12-09 features Rayo Vallecano de Madrid at home against Athletic Club. The statistical model's forecast is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:48.480Z"
+  },
+  "champions_league|2026-12-08|SSC Napoli|Club Brugge": {
+    "text": "SSC Napoli host Club Brugge in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-29T14:16:49.122Z"
+  },
+  "champions_league|2026-12-08|Viking FK|Feyenoord Rotterdam": {
+    "text": "Viking FK host Feyenoord Rotterdam in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-29T14:16:49.767Z"
+  },
+  "champions_league|2026-12-08|Villarreal CF|Sabah FK": {
+    "text": "Villarreal CF host Sabah FK in the Champions League on 2026-12-08. The statistical model's forecast for this match is a 3-0 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-08",
+    "generated_at": "2026-11-29T14:16:50.429Z"
+  },
+  "champions_league|2026-12-09|Arsenal FC|Real Madrid CF": {
+    "text": "Arsenal FC host Real Madrid CF in the Champions League on 2026-12-09. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:51.088Z"
+  },
+  "champions_league|2026-12-09|Borussia Dortmund|FC Internazionale Milano": {
+    "text": "Borussia Dortmund host FC Internazionale Milano in the Champions League on 2026-12-09. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:51.719Z"
+  },
+  "champions_league|2026-12-09|LASK Linz|Fenerbahce": {
+    "text": "LASK Linz host Fenerbahce in the Champions League on 2026-12-09. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:52.389Z"
+  },
+  "champions_league|2026-12-09|Liverpool FC|FC Porto": {
+    "text": "Liverpool FC host FC Porto in the Champions League on 2026-12-09. The statistical model forecasts a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:53.306Z"
+  },
+  "champions_league|2026-12-09|PSV Eindhoven|Club Atlético de Madrid": {
+    "text": "PSV Eindhoven host Club Atlético de Madrid in the Champions League on 2026-12-09. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:53.999Z"
+  },
+  "champions_league|2026-12-09|Racing Club de Lens|Bodo/Glimt": {
+    "text": "Champions League action on 2026-12-09 sees Racing Club de Lens host Bodo/Glimt. The statistical model's forecast score is 2-1, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:54.739Z"
+  },
+  "champions_league|2026-12-09|Real Betis Balompié|Como 1907": {
+    "text": "Real Betis Balompié host Como 1907 in the Champions League on 2026-12-09. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:55.603Z"
+  },
+  "champions_league|2026-12-09|Slovan Bratislava|Shakhtar Donetsk": {
+    "text": "Slovan Bratislava host Shakhtar Donetsk in the Champions League on 2026-12-09. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-09",
+    "generated_at": "2026-11-29T14:16:57.103Z"
   }
 }

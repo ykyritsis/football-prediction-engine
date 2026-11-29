@@ -1798,5 +1798,65 @@
     "text": "Recent Süper Lig results saw Konyaspor beat Besiktas 4-2 for the biggest margin, while Kocaelispor and Fenerbahce drew 2-2. Istanbul Basaksehir also won 4-2 against Çorum FK, and Caykur Rizespor edged Kasimpasa 3-2.",
     "name": "Süper Lig",
     "generated_at": "2026-11-28T00:34:25.955Z"
+  },
+  "belgian_pro_league|2026-11-29": {
+    "text": "Recent Belgian Pro League results saw Waasland-Beveren beat KAA Gent 1-0, Union St.-Gilloise win 1-0 at KV Kortrijk, Anderlecht defeat OH Leuven 1-0, and Standard Liege win 2-1 at Lommel SK. The biggest margin was RAAL La Louvière's 2-0 victory at KVC Westerlo, while Cercle Brugge KSV beat KV Mechelen 3-1 and Zulte-Waregem won 1-0 at Lommel SK. There were draws as OH Leuven and KV Kortrijk finished 2-2, and Royal Charleroi SC and Waasland-Beveren played out a 0-0.",
+    "name": "Belgian Pro League",
+    "generated_at": "2026-11-29T14:16:48.892Z"
+  },
+  "bundesliga|2026-11-29": {
+    "text": "SC Paderborn 07's 8-1 win over FC Schalke 04 was the biggest margin of the recent Bundesliga results. SV Werder Bremen drew 3-3 with Borussia Mönchengladbach, Hamburger SV and FC Bayern München played out a 0-0 draw, and VfB Stuttgart drew 2-2 with Eintracht Frankfurt.",
+    "name": "Bundesliga",
+    "generated_at": "2026-11-29T14:16:49.572Z"
+  },
+  "champions_league|2026-11-29": {
+    "text": "Real Madrid CF recorded the biggest margin of the recent Champions League results with a 5-1 win over PSV Eindhoven. There were also draws for Arsenal FC against Borussia Dortmund, Manchester City FC against SSC Napoli, Paris Saint-Germain FC against AS Roma, and Sporting CP against Manchester United FC.",
+    "name": "Champions League",
+    "generated_at": "2026-11-29T14:16:50.334Z"
+  },
+  "conference_league|2026-11-29": {
+    "text": "Ajax Amsterdam, Braga and Brighton & Hove Albion FC all recorded 4-0 wins, the biggest margins of the recent Conference League results. KAA Gent and Red Star Belgrade played out a 1-1 draw. Other notable results included Atalanta BC's 3-2 win at Borac Banja Luka and AS Monaco FC's 3-2 victory at Heart of Midlothian.",
+    "name": "Conference League",
+    "generated_at": "2026-11-29T14:16:51.229Z"
+  },
+  "eredivisie|2026-11-29": {
+    "text": "AZ Alkmaar's 5-1 win at Sparta Rotterdam was the biggest margin in the recent Eredivisie results, while PSV Eindhoven also recorded a 4-0 victory over Go Ahead Eagles. There were draws as FC Groningen and Willem II finished 1-1, and SC Cambuur and Sparta Rotterdam played out a 2-2.",
+    "name": "Eredivisie",
+    "generated_at": "2026-11-29T14:16:52.276Z"
+  },
+  "europa_league|2026-11-29": {
+    "text": "The biggest margin of the recent Europa League results was Viktoria Plzen's 4-0 win over Benfica, while Juventus beat Omonia Nicosia 4-1. There were several draws: Ferencvaros 0-0 NK Celje, Olympique Lyonnais 0-0 Lillestrom, Sunderland 1-1 Jagiellonia Bialystok, and Union St.-Gilloise 2-2 Lech Poznan.",
+    "name": "Europa League",
+    "generated_at": "2026-11-29T14:16:53.415Z"
+  },
+  "la_liga|2026-11-29": {
+    "text": "Getafe CF suffered the biggest margin of the recent La Liga results, losing 0-3 at home to Club Atlético de Madrid. Levante UD and Elche CF played out a 1-1 draw, the only draw among these fixtures.",
+    "name": "La Liga",
+    "generated_at": "2026-11-29T14:16:54.097Z"
+  },
+  "ligue_1|2026-11-29": {
+    "text": "Paris FC's 4-0 win over Angers SCO was the biggest margin in the recent Ligue 1 results, while FC Lorient and Stade Rennais FC 1901 played out a 1-1 draw. Other notable scorelines included Angers SCO's 2-5 loss to Racing Club de Lens and OGC Nice's 4-1 victory over ES Troyes AC.",
+    "name": "Ligue 1",
+    "generated_at": "2026-11-29T14:16:55.019Z"
+  },
+  "premier_league|2026-11-29": {
+    "text": "Liverpool FC beat Manchester United FC 4-0, and Brentford FC also won 4-0, against Everton FC, for the biggest margins in the recent Premier League results. Brentford FC then beat Manchester United FC 4-0. The draws were Ipswich Town FC 2-2 Aston Villa FC and Everton FC 1-1 Liverpool FC.",
+    "name": "Premier League",
+    "generated_at": "2026-11-29T14:16:56.428Z"
+  },
+  "primeira_liga|2026-11-29": {
+    "text": "Recent Primeira Liga results saw C.D. Nacional beat Maritimo 2-1, Santa Clara win 2-0 at Moreirense, and Alverca defeat Académico de Viseu 2-1. The biggest margin was Santa Clara's two-goal win over Moreirense. Arouca and Rio Ave played out a 0-0 draw, while Vitória de Guimaraes and Estrela drew 1-1.",
+    "name": "Primeira Liga",
+    "generated_at": "2026-11-29T14:16:57.692Z"
+  },
+  "serie_a|2026-11-29": {
+    "text": "AC Milan's 5-1 win over Frosinone Calcio was the biggest margin in recent Serie A results, while Atalanta BC and FC Internazionale Milano played out a 4-4 draw. Bologna FC 1909 drew 1-1 with Udinese Calcio and later 0-0 with Venezia FC.",
+    "name": "Serie A",
+    "generated_at": "2026-11-29T14:16:58.625Z"
+  },
+  "super_lig|2026-11-29": {
+    "text": "Recent Süper Lig results saw Istanbul Basaksehir beat Çorum FK 4-2, the biggest margin of the listed matches, while Konyaspor won 4-2 at Besiktas. There were no draws in these results.",
+    "name": "Süper Lig",
+    "generated_at": "2026-11-29T14:16:59.384Z"
   }
 }

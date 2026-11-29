@@ -1498,10 +1498,10 @@
       }
     },
     {
+      "round": "Matchday 13",
       "date": "2026-11-29",
       "team1": "US Sassuolo Calcio",
-      "team2": "SSC Napoli",
-      "neutral": false
+      "team2": "SSC Napoli"
     },
     {
       "round": "Matchday 13",
@@ -1549,7 +1549,13 @@
       "date": "2026-11-29",
       "team1": "Udinese Calcio",
       "team2": "ACF Fiorentina",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 13",
