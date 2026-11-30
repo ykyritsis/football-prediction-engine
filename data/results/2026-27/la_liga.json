@@ -2056,10 +2056,34 @@
       "neutral": false
     },
     {
+      "date": "2026-12-19",
+      "team1": "Sevilla FC",
+      "team2": "Real Racing Club de Santander",
+      "neutral": false
+    },
+    {
+      "date": "2026-12-19",
+      "team1": "Valencia CF",
+      "team2": "RCD Espanyol de Barcelona",
+      "neutral": false
+    },
+    {
+      "date": "2026-12-19",
+      "team1": "CA Osasuna",
+      "team2": "Villarreal CF",
+      "neutral": false
+    },
+    {
+      "date": "2026-12-19",
+      "team1": "FC Barcelona",
+      "team2": "Real Sociedad de Fútbol",
+      "neutral": false
+    },
+    {
+      "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "Athletic Club",
-      "team2": "Real Betis Balompié",
-      "neutral": false
+      "team2": "Real Betis Balompié"
     },
     {
       "date": "2026-12-20",
@@ -2074,22 +2098,22 @@
       "neutral": false
     },
     {
+      "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "Valencia CF",
-      "team2": "RCD Espanyol de Barcelona",
-      "neutral": false
+      "team2": "RCD Espanyol de Barcelona"
     },
     {
+      "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "CA Osasuna",
-      "team2": "Villarreal CF",
-      "neutral": false
+      "team2": "Villarreal CF"
     },
     {
+      "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "FC Barcelona",
-      "team2": "Real Sociedad de Fútbol",
-      "neutral": false
+      "team2": "Real Sociedad de Fútbol"
     },
     {
       "date": "2026-12-20",
@@ -2110,9 +2134,15 @@
       "neutral": false
     },
     {
+      "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "Sevilla FC",
-      "team2": "Real Racing Club de Santander",
+      "team2": "Real Racing Club de Santander"
+    },
+    {
+      "date": "2026-12-21",
+      "team1": "Athletic Club",
+      "team2": "Real Betis Balompié",
       "neutral": false
     },
     {

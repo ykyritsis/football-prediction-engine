@@ -3175,6 +3175,70 @@
     "champions_league|2026-12-09|VfB Stuttgart|Lille OSC": {
       "text": "Stuttgart's home win over Werder Bremen and home draw with Eintracht Frankfurt support a narrow home win over a Lille side that lost its most recent away match.",
       "generated_at": "2026-11-29T14:16:57.968Z"
+    },
+    "europa_league|2026-12-10|AC Milan|Sunderland AFC": {
+      "text": "AC Milan's strong recent form, including four wins in five, drives the lean toward a home victory over a Sunderland side that has struggled lately.",
+      "generated_at": "2026-11-30T16:55:48.114Z"
+    },
+    "europa_league|2026-12-10|AFC Bournemouth|Viktoria Plzen": {
+      "text": "Bournemouth's five-match winning run and Plzen's poor away form drive the lean toward a home win.",
+      "generated_at": "2026-11-30T16:55:49.080Z"
+    },
+    "europa_league|2026-12-10|Anderlecht|TSG 1899 Hoffenheim": {
+      "text": "Anderlecht's strong recent form, including four wins in five, drives the lean toward a home victory.",
+      "generated_at": "2026-11-30T16:55:50.135Z"
+    },
+    "europa_league|2026-12-10|Ararat-Armenia|NEC Nijmegen": {
+      "text": "Ararat-Armenia's five straight losses and NEC Nijmegen's strong recent wins drive the away-win forecast.",
+      "generated_at": "2026-11-30T16:55:50.890Z"
+    },
+    "europa_league|2026-12-10|AZ Alkmaar|SK Sturm Graz": {
+      "text": "AZ Alkmaar's strong recent scoring form and home advantage drive the lean toward a win over a struggling SK Sturm Graz side.",
+      "generated_at": "2026-11-30T16:55:51.917Z"
+    },
+    "europa_league|2026-12-10|Bayer 04 Leverkusen|Besiktas": {
+      "text": "Leverkusen's four straight wins and strong home form against Besiktas's inconsistent away record drive the forecast lean.",
+      "generated_at": "2026-11-30T16:55:52.703Z"
+    },
+    "europa_league|2026-12-10|Benfica|OFI Crete": {
+      "text": "Benfica's strong home form and four wins in five drive the lean for a home victory.",
+      "generated_at": "2026-11-30T16:55:53.519Z"
+    },
+    "europa_league|2026-12-10|Hapoel Be'er|Juventus FC": {
+      "text": "Juventus's strong recent scoring form against Hapoel Be'er's five-match winless run drives the away-win lean.",
+      "generated_at": "2026-11-30T16:55:54.615Z"
+    },
+    "europa_league|2026-12-10|Jagiellonia Bialystok|Crystal Palace FC": {
+      "text": "Crystal Palace's superior quality and Jagiellonia's poor recent form, including three losses in five, drive the away-win lean.",
+      "generated_at": "2026-11-30T16:55:55.726Z"
+    },
+    "europa_league|2026-12-10|Lech Poznan|Ferencvaros": {
+      "text": "Ferencvaros's perfect four-win run contrasts with Lech Poznan's winless form, driving the away-win forecast.",
+      "generated_at": "2026-11-30T16:55:56.885Z"
+    },
+    "europa_league|2026-12-10|Levski Sofia|Lillestrom": {
+      "text": "Levski Sofia's two home wins and Lillestrom's winless, low-scoring away form drive the lean to a narrow home victory.",
+      "generated_at": "2026-11-30T16:55:57.886Z"
+    },
+    "europa_league|2026-12-10|NK Celje|Olympiacos": {
+      "text": "Olympiacos's strong recent form drives the lean toward an away win at NK Celje.",
+      "generated_at": "2026-11-30T16:55:58.713Z"
+    },
+    "europa_league|2026-12-10|Olympique de Marseille|RC Celta de Vigo": {
+      "text": "Marseille's strong recent form, including four wins in five, contrasts with Celta's four straight losses, driving the home-win lean.",
+      "generated_at": "2026-11-30T16:55:59.915Z"
+    },
+    "europa_league|2026-12-10|Olympique Lyonnais|Union St.-Gilloise": {
+      "text": "Union St.-Gilloise's four wins in five matches and Lyon's three winless home games drive the away lean.",
+      "generated_at": "2026-11-30T16:56:00.834Z"
+    },
+    "europa_league|2026-12-10|Omonia Nicosia|Celtic": {
+      "text": "Celtic's recent back-to-back wins and stronger away form edge out Omonia's three straight defeats, supporting a narrow away win.",
+      "generated_at": "2026-11-30T16:56:01.794Z"
+    },
+    "europa_league|2026-12-10|RB Salzburg|Sparta Prague": {
+      "text": "Sparta Prague's win probability leads despite recent losses, while Salzburg's home form includes a 0-4 defeat.",
+      "generated_at": "2026-11-30T16:56:02.920Z"
     }
   },
   "storylines": {
@@ -5317,6 +5381,126 @@
       "text": "KVC Westerlo sit 11th of 18 in the Belgian Pro League with 14 points from a record of 4W 2D 7L and a goal difference of -7. Their last five results read D 4-4 vs Waasland-Beveren, L 1-4 vs Anderlecht, L 1-5 vs Royal Charleroi SC, L 0-1 vs Cercle Brugge KSV and L 0-2 vs RAAL La Louvière, ahead of a 2026-12-13 fixture at Club Brugge.",
       "kind": "cold",
       "generated_at": "2026-11-29T14:17:03.679Z"
+    },
+    "premier_league|Crystal Palace FC|2026-11-30": {
+      "text": "Crystal Palace FC sit 20th of 20 in the Premier League with 7 points, a goal difference of -16 and a record of 2W 1D 9L. The team has lost each of their last five matches, most recently 2-3 at home to Hull City AFC, ahead of their fixture away to Chelsea FC on 2026-12-02.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:04.272Z"
+    },
+    "premier_league|AFC Bournemouth|2026-11-30": {
+      "text": "AFC Bournemouth sit fifth in the Premier League on 21 points with a goal difference of +5 and a record of 6W 3D 3L. They have won each of their last five matches, most recently a 2-1 away victory over Fulham FC, and next host Brighton & Hove Albion FC on 2026-12-02.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:05.167Z"
+    },
+    "premier_league|Manchester United FC|2026-11-30": {
+      "text": "Manchester United sit 19th of 20 in the Premier League with 8 points, a goal difference of -13 and a record of 1W 5D 6L. Their last five results were a 0-3 home loss to AFC Bournemouth, a 0-2 away loss to Chelsea FC, a 4-4 home draw with Aston Villa FC, a 0-4 away loss to Liverpool FC and a 0-4 home loss to Brentford FC, ahead of their 2026-12-02 fixture at Newcastle United FC.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:06.996Z"
+    },
+    "la_liga|Málaga CF|2026-11-30": {
+      "text": "Málaga CF sits 20th of 20 in La Liga with 5 points, a goal difference of -16, and a record of 0 wins, 5 draws, and 9 losses. The team's last five results were a 1-1 draw away to Deportivo Alavés, followed by a 1-2 loss away to Real Betis Balompié, a 1-2 loss at home to Real Racing Club de Santander, a 0-1 loss away to CA Osasuna, and a 3-4 loss at home to Athletic Club, with Sevilla FC next on 2026-12-06.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:08.418Z"
+    },
+    "la_liga|FC Barcelona|2026-11-30": {
+      "text": "FC Barcelona sit first in La Liga with 39 points from 13 wins and one loss, holding a goal difference of +40. Their last five matches produced four wins and one loss, ahead of a home fixture against Club Atlético de Madrid on 2026-12-02.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:09.644Z"
+    },
+    "la_liga|Club Atlético de Madrid|2026-11-30": {
+      "text": "Club Atlético de Madrid sit second in La Liga with 34 points from a record of 11 wins, 1 draw and 2 losses, and a goal difference of +17. They have won four of their last five matches, most recently a 3-2 away win against Elche CF, ahead of their next fixture away to FC Barcelona on 2026-12-02.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:10.750Z"
+    },
+    "serie_a|AS Roma|2026-11-30": {
+      "text": "AS Roma sit second in Serie A with 33 points from a 10W 3D 0L record and a goal difference of +29. They have won each of their last five matches, most recently 4-0 at home against AC Monza, and next face Bologna FC 1909 on 2026-12-04.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:11.674Z"
+    },
+    "serie_a|SS Lazio|2026-11-30": {
+      "text": "SS Lazio sit first in Serie A with 35 points from 11 wins, 2 draws, and no losses, holding a goal difference of +20. Their last five matches produced four wins and a draw, and their next fixture is against Atalanta BC on 2026-12-06.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:12.904Z"
+    },
+    "serie_a|US Sassuolo Calcio|2026-11-30": {
+      "text": "US Sassuolo Calcio sits 18th of 20 in Serie A with 9 points, a goal difference of -15, and a record of 2W 3D 8L. The team's last five results were four losses followed by a 0-0 draw against SSC Napoli, and the next fixture is away to Venezia FC on 2026-12-06.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:13.816Z"
+    },
+    "bundesliga|RB Leipzig|2026-11-30": {
+      "text": "RB Leipzig sit fourth in the 18-team Bundesliga on 22 points with a goal difference of +18 and a record of 7W 1D 3L. Their last five results were four wins and a draw, most recently a 2-2 draw away to SC Freiburg, ahead of their home fixture against 1. FSV Mainz 05 on 2026-12-05.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:14.986Z"
+    },
+    "bundesliga|SV 07 Elversberg|2026-11-30": {
+      "text": "SV 07 Elversberg sit 13th of 18 in the Bundesliga with 13 points, a goal difference of -7, and a record of 4W 1D 6L. They have lost three of their last five matches, most recently 0-5 away to 1. FC Köln, and next face VfB Stuttgart on 2026-12-05.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:16.103Z"
+    },
+    "bundesliga|1. FSV Mainz 05|2026-11-30": {
+      "text": "1. FSV Mainz 05 sit 12th of 18 in the Bundesliga with 13 points and a goal difference of -2 from a 4W 1D 6L record. They lost four of their last five matches before a 2-1 home win over 1. FC Union Berlin, and next face RB Leipzig away on 2026-12-05.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:16.984Z"
+    },
+    "ligue_1|Le Havre AC|2026-11-30": {
+      "text": "Le Havre AC sit 18th of 18 in Ligue 1 with 2 points from a record of 0W 2D 10L and a goal difference of -17. They have lost each of their last five matches and next face Racing Club de Lens away on 2026-12-05.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:18.148Z"
+    },
+    "ligue_1|Paris Saint-Germain FC|2026-11-30": {
+      "text": "Paris Saint-Germain FC are top of Ligue 1 with 29 points from 12 matches, holding a goal difference of +15 on a record of 9 wins, 2 draws and 1 loss. They have won each of their last five league matches, most recently a 2-0 home victory over FC Lorient on 2026-11-28, and next face Toulouse FC away on 2026-12-04.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:19.553Z"
+    },
+    "ligue_1|Angers SCO|2026-11-30": {
+      "text": "Angers SCO sit 17th of 18 in Ligue 1 with 8 points, a goal difference of -17, and a record of 2W 2D 8L. Their last five results were a 0-0 home draw with FC Lorient, followed by defeats to Olympique Lyonnais (0-2 away), OGC Nice (0-2 home), Paris FC (0-4 away), and Racing Club de Lens (2-5 home), ahead of their next fixture away to AS Monaco FC on 2026-12-05.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:21.017Z"
+    },
+    "primeira_liga|Estoril|2026-11-30": {
+      "text": "Estoril sit 18th of 18 in the Primeira Liga with 2 points from a record of 0 wins, 2 draws and 9 losses, and a goal difference of -17. They have lost each of their last five matches, most recently 1-4 away to Gil Vicente, and next face Vitória de Guimaraes at home on 2026-12-06.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:22.315Z"
+    },
+    "primeira_liga|FC Porto|2026-11-30": {
+      "text": "FC Porto are top of the Primeira Liga with 36 points from 12 wins and no defeats, holding a goal difference of +24. They have won each of their last five league matches, most recently 2-0 at home against Sporting CP, and next face Santa Clara away on 2026-12-05.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:23.463Z"
+    },
+    "primeira_liga|Benfica|2026-11-30": {
+      "text": "Benfica sit second in the Primeira Liga with 28 points from a record of 9 wins, 1 draw and 1 loss, and a goal difference of +20. They have won their last four matches, most recently 3-2 away to Estrela, and next face FC Famalicao at home on 2026-11-30.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:24.469Z"
+    },
+    "eredivisie|Heerenveen|2026-11-30": {
+      "text": "Heerenveen sit fifth in the Eredivisie with 27 points from a record of 8 wins, 3 draws and 3 losses, and a goal difference of +11. They have won each of their last five matches, most recently 2-1 away at Fortuna Sittard, ahead of their home fixture against SC Cambuur on 2026-12-06.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:25.485Z"
+    },
+    "eredivisie|ADO Den Haag|2026-11-30": {
+      "text": "ADO Den Haag sit 17th of 18 in the Eredivisie with 9 points, a goal difference of -13, and a record of 2 wins, 3 draws, and 9 losses. Their last five results were a 2-3 home loss to Heerenveen, a 0-1 away loss to PEC Zwolle, a 3-1 home win over Sparta Rotterdam, a 0-3 away loss to Ajax Amsterdam, and a 3-4 home loss to FC Utrecht, with Excelsior next at home on 2026-12-06.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:26.944Z"
+    },
+    "eredivisie|PSV Eindhoven|2026-11-30": {
+      "text": "PSV Eindhoven sit first in the Eredivisie with 32 points from 10 wins, 2 draws and 2 losses, and a goal difference of +32. Their last five results read a 1-1 home draw with Feyenoord Rotterdam, followed by wins of 7-0 over Willem II, 5-2 at SC Cambuur, 4-1 at NEC Nijmegen and 4-0 over Go Ahead Eagles, with AZ Alkmaar away next on 2026-12-05.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:28.802Z"
+    },
+    "belgian_pro_league|Union St.-Gilloise|2026-11-30": {
+      "text": "Union St.-Gilloise sit first in the 18-team Belgian Pro League with 35 points and a goal difference of +26 from a record of 11 wins, 2 draws and 0 losses. They have won each of their last five matches, most recently 3-1 at home against KAA Gent, and next face KV Mechelen away on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:30.057Z"
+    },
+    "belgian_pro_league|KVC Westerlo|2026-11-30": {
+      "text": "KVC Westerlo sit 11th of 18 in the Belgian Pro League with 14 points, a goal difference of -7 and a record of 4W 2D 7L. Their last five results read D 4-4 vs Waasland-Beveren, L 1-4 vs Anderlecht, L 1-5 vs Royal Charleroi SC, L 0-1 vs Cercle Brugge KSV and L 0-2 vs RAAL La Louvière, ahead of a 2026-12-13 fixture at Club Brugge.",
+      "kind": "cold",
+      "generated_at": "2026-11-30T16:56:31.459Z"
+    },
+    "belgian_pro_league|Cercle Brugge KSV|2026-11-30": {
+      "text": "Cercle Brugge KSV sit 9th of 18 in the Belgian Pro League with 15 points, a goal difference of -5 and a record of 4W 3D 6L. They have won their last four matches, most recently 3-1 at home to KV Mechelen, ahead of their next fixture away to Waasland-Beveren on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-11-30T16:56:32.757Z"
     }
   }
 }
