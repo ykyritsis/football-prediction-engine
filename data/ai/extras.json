@@ -3303,6 +3303,50 @@
     "conference_league|2026-12-10|Hajduk Split|FC Nordsjælland": {
       "text": "Hajduk Split's strong home wins over Ajax and Thun drive the lean toward a narrow home victory.",
       "generated_at": "2026-12-01T07:44:38.060Z"
+    },
+    "conference_league|2026-12-10|Heart of Midlothian|Borac Banja Luka": {
+      "text": "Hearts' home advantage edges a tight fixture against a Borac side that has lost three of their last four.",
+      "generated_at": "2026-12-01T23:53:37.835Z"
+    },
+    "conference_league|2026-12-10|Iberia 1999|Red Star Belgrade": {
+      "text": "Red Star Belgrade's stronger recent form and higher away win probability drive the forecast lean.",
+      "generated_at": "2026-12-01T23:53:38.487Z"
+    },
+    "conference_league|2026-12-10|Kairat Almaty|CSU Craiova": {
+      "text": "Kairat's home win over Mjällby and home draw with Atalanta support a narrow home edge over Craiova, whose recent away losses were heavy.",
+      "generated_at": "2026-12-01T23:53:39.232Z"
+    },
+    "conference_league|2026-12-10|KuPS Kuopio|CSKA Sofia": {
+      "text": "CSKA Sofia's stronger overall form and KuPS's five-match winless run with heavy recent defeats drive the away-win lean.",
+      "generated_at": "2026-12-01T23:53:40.006Z"
+    },
+    "conference_league|2026-12-10|Lincoln Red Imps|FC Midtjylland": {
+      "text": "Midtjylland's stronger recent form and away wins, plus Lincoln's poor defensive record, drive the away-win lean.",
+      "generated_at": "2026-12-01T23:53:40.788Z"
+    },
+    "conference_league|2026-12-10|Mjällby AIF|Pafos": {
+      "text": "Mjällby's strong home form, with two 2-0 wins, drives the lean toward a home victory over a Pafos side on a losing run.",
+      "generated_at": "2026-12-01T23:53:41.601Z"
+    },
+    "conference_league|2026-12-10|Riga FC|Atalanta BC": {
+      "text": "Atalanta's superior recent form and attacking output drive the away-win lean against a Riga side without a recent victory.",
+      "generated_at": "2026-12-01T23:53:42.370Z"
+    },
+    "conference_league|2026-12-10|SC Freiburg|Panathinaikos": {
+      "text": "SC Freiburg's five-match unbeaten run and perfect home record in Europe drive the lean toward a home win.",
+      "generated_at": "2026-12-01T23:53:43.120Z"
+    },
+    "conference_league|2026-12-10|Sint-Truidense|Ajax Amsterdam": {
+      "text": "Ajax's stronger recent form, including a 6-1 win and 4-0 win, drives the lean toward an away victory.",
+      "generated_at": "2026-12-01T23:53:43.806Z"
+    },
+    "conference_league|2026-12-10|SK Brann|Braga": {
+      "text": "Braga's stronger recent form and solid defense drive the lean toward an away win.",
+      "generated_at": "2026-12-01T23:53:44.449Z"
+    },
+    "conference_league|2026-12-10|Trabzonspor|Jablonec": {
+      "text": "Trabzonspor's four straight wins and strong home form drive the lean toward a home victory.",
+      "generated_at": "2026-12-01T23:53:45.226Z"
     }
   },
   "storylines": {
@@ -5685,6 +5729,81 @@
       "text": "England have won each of their last five matches, most recently a 3-2 away victory against Spain. The team currently sits seventh of 24 in the European Championship standings with 0 points and a goal difference of +0.",
       "kind": "hot",
       "generated_at": "2026-12-01T07:45:06.947Z"
+    },
+    "nations_league|San Marino|2026-11-30": {
+      "text": "San Marino sit 54th of 54 in the UEFA Nations League with 0 points and a goal difference of -22 after a record of 0W 0D 6L. Their last five results were all defeats: 0-3 vs Albania at home, 0-4 vs Belarus away, 1-2 vs Albania away, 0-2 vs Belarus at home, and 2-7 vs Finland away.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:46.049Z"
+    },
+    "nations_league|North Macedonia|2026-11-30": {
+      "text": "North Macedonia sit 53rd of 54 in the UEFA Nations League with 0 points and a goal difference of -14, having recorded 0 wins, 0 draws and 6 losses. Their last five results were all defeats: 0-2 away to Slovenia, 0-2 at home to Scotland, 0-3 away to Switzerland, 1-2 away to Scotland, and 0-3 at home to Slovenia.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:46.949Z"
+    },
+    "nations_league|Czechia|2026-11-30": {
+      "text": "Czechia sits 52nd of 54 with 0 points and a goal difference of -11 after a record of 0W 0D 6L. Their last five results were all losses: 0-2 vs England at home, 1-3 vs Spain away, 0-3 vs England away, 0-2 vs Spain at home, and 1-2 vs Croatia away.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:47.675Z"
+    },
+    "world_cup_qualifying|Türkiye|2026-11-30": {
+      "text": "Türkiye sit 52nd of 54 in the European World Cup Qualifiers standings with 0 points and a goal difference of +0. Their last five results were all defeats, most recently a 1-2 loss away to France on 2026-11-15.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:48.417Z"
+    },
+    "world_cup_qualifying|Serbia|2026-11-30": {
+      "text": "Serbia sits 46th of 54 in the European World Cup Qualifiers standings with 0 points and a goal difference of +0. The team has lost each of its last five matches, most recently a 0-1 away defeat to Greece on 2026-11-16.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:49.250Z"
+    },
+    "world_cup_qualifying|San Marino|2026-11-30": {
+      "text": "San Marino sits 44th of 54 with 0 points and a goal difference of +0, having recorded 0W 0D 0L. Their last five results were all losses: 0-3 vs Albania, 0-4 vs Belarus, 1-2 vs Albania, 0-2 vs Belarus, and 2-7 vs Finland.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:50.335Z"
+    },
+    "copa_america|Argentina|2026-11-30": {
+      "text": "Argentina sit 1st of 16 in the Copa América standings and have won each of their last five matches. Their most recent result was a 2-1 away win against England on 2026-07-15, following a 3-2 home win over Egypt.",
+      "kind": "hot",
+      "generated_at": "2026-12-01T23:53:51.091Z"
+    },
+    "copa_america|Bolivia|2026-11-30": {
+      "text": "Bolivia has lost each of its last five matches, including a 0-5 defeat to Uruguay and a 1-3 loss to Panama. The team sits second of 16 in the Copa América standings with 0 points and a goal difference of +0.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:51.946Z"
+    },
+    "copa_america|Peru|2026-11-30": {
+      "text": "Peru sits 13th of 16 in the Copa América standings with 0 points and a goal difference of +0. Across their last five matches, Peru has recorded 0W 0D 0L, including a 0-0 draw with Chile and a 0-2 loss to Argentina.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:52.731Z"
+    },
+    "africa_cup|Nigeria|2026-11-30": {
+      "text": "Nigeria have won each of their last five matches, most recently a 2-0 away victory over Algeria on 2026-01-10. The team currently sits 16th of 24 with 0 points, a goal difference of +0, and a record of 0W 0D 0L.",
+      "kind": "hot",
+      "generated_at": "2026-12-01T23:53:53.857Z"
+    },
+    "africa_cup|Uganda|2026-11-30": {
+      "text": "Uganda sit 22nd of 24 in the Africa Cup of Nations standings with 0 points and a goal difference of +0. Their last five results read L 0-2 vs Egypt, L 0-1 vs Senegal, L 1-3 vs Tunisia, D 1-1 vs Tanzania and L 1-3 vs Nigeria.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:54.702Z"
+    },
+    "africa_cup|Tunisia|2026-11-30": {
+      "text": "Tunisia sits 21st of 24 in the Africa Cup of Nations standings with 0 points and a goal difference of +0. The team's last five results were a 2-3 loss to Nigeria, a 1-1 draw with Tanzania, a 1-5 loss to Sweden, a 0-4 loss to Japan, and a 1-3 loss to the Netherlands.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:55.672Z"
+    },
+    "concacaf_nations|Bahamas|2026-11-30": {
+      "text": "The Bahamas sit 37th of 37 in the Concacaf Nations League with 0 points and a goal difference of -17, having recorded 0 wins, 0 draws and 4 losses. Their last five results were all defeats, most recently a 0-6 loss away to St. Martin on 2026-10-06.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:56.529Z"
+    },
+    "concacaf_nations|Bermuda|2026-11-30": {
+      "text": "Bermuda sits 36th of 37 in the Concacaf Nations League with 0 points and a goal difference of -12. The team has lost all six matches, including its last five results against St. Lucia, Barbados, and Guadeloupe.",
+      "kind": "cold",
+      "generated_at": "2026-12-01T23:53:57.326Z"
+    },
+    "concacaf_nations|Guyana|2026-11-30": {
+      "text": "Guyana sits first of 37 teams with 18 points, a +22 goal difference, and a 6W 0D 0L record in the Concacaf Nations League. Their last five results were wins: 2-0 vs Cayman Islands, 5-1 at Dominica, 8-1 vs Dominica, 6-0 at Cayman Islands, and 4-2 vs Puerto Rico.",
+      "kind": "hot",
+      "generated_at": "2026-12-01T23:53:58.153Z"
     }
   }
 }
