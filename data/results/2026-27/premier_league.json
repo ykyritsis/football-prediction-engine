@@ -1558,7 +1558,13 @@
       "date": "2026-12-01",
       "team1": "Coventry City FC",
       "team2": "Ipswich Town FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 13",
