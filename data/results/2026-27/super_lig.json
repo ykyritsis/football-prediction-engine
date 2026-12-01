@@ -1386,13 +1386,25 @@
       "date": "2026-11-30",
       "team1": "Goztepe",
       "team2": "Trabzonspor",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-11-30",
       "team1": "Besiktas",
       "team2": "Galatasaray",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-04",
