@@ -3347,6 +3347,70 @@
     "conference_league|2026-12-10|Trabzonspor|Jablonec": {
       "text": "Trabzonspor's four straight wins and strong home form drive the lean toward a home victory.",
       "generated_at": "2026-12-01T23:53:45.226Z"
+    },
+    "premier_league|2026-12-12|Sunderland AFC|Nottingham Forest FC": {
+      "text": "Nottingham Forest's stronger recent form, including wins over Manchester City and Chelsea, drives the lean toward an away win at Sunderland.",
+      "generated_at": "2026-12-02T14:26:58.379Z"
+    },
+    "premier_league|2026-12-12|Crystal Palace FC|Manchester United FC": {
+      "text": "Crystal Palace's home advantage edges a win despite both sides' poor form, with Manchester United's heavy recent defeats weighing more.",
+      "generated_at": "2026-12-02T14:26:59.279Z"
+    },
+    "premier_league|2026-12-12|Hull City AFC|Tottenham Hotspur FC": {
+      "text": "Hull's strong home form, with recent wins over Brighton and Crystal Palace, drives the lean toward a home victory.",
+      "generated_at": "2026-12-02T14:27:00.323Z"
+    },
+    "premier_league|2026-12-12|Brighton & Hove Albion FC|Everton FC": {
+      "text": "Brighton's home win over Brentford and Everton's heavy away defeat at Brentford drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-02T14:27:01.152Z"
+    },
+    "premier_league|2026-12-12|Ipswich Town FC|Newcastle United FC": {
+      "text": "Newcastle's stronger recent form and Ipswich's winless run drive the forecast lean toward an away win.",
+      "generated_at": "2026-12-02T14:27:01.815Z"
+    },
+    "premier_league|2026-12-12|Coventry City FC|Aston Villa FC": {
+      "text": "Aston Villa's stronger overall form and higher win probability drive the forecast lean toward an away win.",
+      "generated_at": "2026-12-02T14:27:02.563Z"
+    },
+    "premier_league|2026-12-12|Arsenal FC|AFC Bournemouth": {
+      "text": "Arsenal's strong recent form, including wins over Liverpool and Everton, drives the lean toward a home victory.",
+      "generated_at": "2026-12-02T14:27:03.267Z"
+    },
+    "premier_league|2026-12-12|Manchester City FC|Chelsea FC": {
+      "text": "Manchester City's home advantage and Chelsea's poor recent form drive the lean toward a City win.",
+      "generated_at": "2026-12-02T14:27:03.972Z"
+    },
+    "premier_league|2026-12-12|Liverpool FC|Leeds United FC": {
+      "text": "Liverpool's strong home form, including a 4-0 win over Manchester United, drives the lean toward a home victory.",
+      "generated_at": "2026-12-02T14:27:04.885Z"
+    },
+    "premier_league|2026-12-12|Fulham FC|Brentford FC": {
+      "text": "Brentford's strong recent form, including three wins and two 4-0 victories, drives the lean toward an away win at Fulham.",
+      "generated_at": "2026-12-02T14:27:05.721Z"
+    },
+    "la_liga|2026-12-12|Levante UD|Deportivo Alavés": {
+      "text": "Alavés's two straight wins and Levante's five-match winless run drive the lean toward an away win.",
+      "generated_at": "2026-12-02T14:27:06.608Z"
+    },
+    "la_liga|2026-12-12|Villarreal CF|Rayo Vallecano de Madrid": {
+      "text": "Villarreal's strong recent home form and Rayo's poor away scoring record drive the lean toward a narrow Villarreal win.",
+      "generated_at": "2026-12-02T14:27:07.560Z"
+    },
+    "la_liga|2026-12-12|Málaga CF|FC Barcelona": {
+      "text": "Barcelona's four straight wins and high-scoring attack against Málaga's five-match winless run drive the away-win forecast.",
+      "generated_at": "2026-12-02T14:27:08.388Z"
+    },
+    "la_liga|2026-12-12|Real Betis Balompié|Real Racing Club de Santander": {
+      "text": "Real Betis's strong home form and superior overall quality drive the lean toward a home win.",
+      "generated_at": "2026-12-02T14:27:09.119Z"
+    },
+    "serie_a|2026-12-12|Cagliari Calcio|Venezia FC": {
+      "text": "Cagliari's home win over Frosinone and Venezia's weak away form support a narrow Cagliari victory.",
+      "generated_at": "2026-12-02T14:27:09.973Z"
+    },
+    "serie_a|2026-12-12|US Lecce|US Sassuolo Calcio": {
+      "text": "Sassuolo's slightly stronger overall form and Lecce's four losses in five games lean the forecast toward an away win.",
+      "generated_at": "2026-12-02T14:27:10.756Z"
     }
   },
   "storylines": {
