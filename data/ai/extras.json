@@ -3475,6 +3475,70 @@
     "serie_a|2026-12-12|Como 1907|Bologna FC 1909": {
       "text": "Como's four wins in five, including a 3-0 home rout of Juventus, drive the lean toward a home victory.",
       "generated_at": "2026-12-03T05:01:42.148Z"
+    },
+    "serie_a|2026-12-13|SSC Napoli|AC Milan": {
+      "text": "Napoli's home form and defensive solidity edge out Milan's strong recent run, favoring a narrow Napoli win.",
+      "generated_at": "2026-12-03T18:50:22.629Z"
+    },
+    "serie_a|2026-12-13|Como 1907|Bologna FC 1909": {
+      "text": "Como's four wins in five, including a 3-0 home rout of Juventus, drive the lean toward a home victory.",
+      "generated_at": "2026-12-03T18:50:23.384Z"
+    },
+    "serie_a|2026-12-13|Udinese Calcio|Frosinone Calcio": {
+      "text": "Frosinone's three wins in their last five, including a 3-0 victory, outweigh Udinese's inconsistent form, driving the away lean.",
+      "generated_at": "2026-12-03T18:50:24.319Z"
+    },
+    "serie_a|2026-12-13|US Lecce|US Sassuolo Calcio": {
+      "text": "Sassuolo's slightly stronger overall form and Lecce's five-match winless run with heavy defeats drive the lean toward an away win.",
+      "generated_at": "2026-12-03T18:50:25.148Z"
+    },
+    "serie_a|2026-12-13|Parma Calcio 1913|ACF Fiorentina": {
+      "text": "Fiorentina's stronger overall form and higher win probability drive the lean toward an away victory at Parma.",
+      "generated_at": "2026-12-03T18:50:25.885Z"
+    },
+    "serie_a|2026-12-13|Cagliari Calcio|Venezia FC": {
+      "text": "Cagliari's home win over Frosinone and Venezia's weak away form drive the lean toward a narrow Cagliari victory.",
+      "generated_at": "2026-12-03T18:50:26.587Z"
+    },
+    "serie_a|2026-12-13|FC Internazionale Milano|Torino FC": {
+      "text": "Inter's strong home form and Torino's poor recent run drive the lean toward an Inter win.",
+      "generated_at": "2026-12-03T18:50:27.305Z"
+    },
+    "serie_a|2026-12-13|Juventus FC|AC Monza": {
+      "text": "Juventus's strong home wins and Monza's poor away form drive the lean toward a Juventus victory.",
+      "generated_at": "2026-12-03T18:50:28.054Z"
+    },
+    "serie_a|2026-12-13|Atalanta BC|Genoa CFC": {
+      "text": "Atalanta's home advantage and stronger recent form, including two wins in their last three, drive the lean toward a home victory.",
+      "generated_at": "2026-12-03T18:50:29.079Z"
+    },
+    "serie_a|2026-12-13|SS Lazio|AS Roma": {
+      "text": "AS Roma's five straight wins and prolific scoring drive the lean toward an away victory over Lazio.",
+      "generated_at": "2026-12-03T18:50:29.628Z"
+    },
+    "bundesliga|2026-12-12|SC Paderborn 07|SV 07 Elversberg": {
+      "text": "Paderborn's strong home form, including an 8-1 win, against Elversberg's four straight losses drives the lean to a home win.",
+      "generated_at": "2026-12-03T18:50:30.559Z"
+    },
+    "bundesliga|2026-12-12|SV Werder Bremen|Bayer 04 Leverkusen": {
+      "text": "Leverkusen's three straight wins, including away at Dortmund, outweigh Bremen's mixed form and support the away win.",
+      "generated_at": "2026-12-03T18:50:31.268Z"
+    },
+    "bundesliga|2026-12-12|VfB Stuttgart|1. FC Union Berlin": {
+      "text": "Stuttgart's strong home form and Union Berlin's three straight losses drive the lean toward a home win.",
+      "generated_at": "2026-12-03T18:50:31.957Z"
+    },
+    "bundesliga|2026-12-12|Borussia Dortmund|FC Augsburg": {
+      "text": "Dortmund's strong home form and Augsburg's leaky away defense drive the lean toward a Dortmund win.",
+      "generated_at": "2026-12-03T18:50:32.719Z"
+    },
+    "bundesliga|2026-12-12|Hamburger SV|FC Schalke 04": {
+      "text": "Hamburger SV's home win over Borussia Mönchengladbach and home draw with Bayern München outweigh Schalke's poor recent form, driving the lean to a home win.",
+      "generated_at": "2026-12-03T18:50:33.800Z"
+    },
+    "bundesliga|2026-12-12|1. FSV Mainz 05|SC Freiburg": {
+      "text": "Freiburg's strong recent form, with four unbeaten, outweighs Mainz's four losses in five, driving the away-win lean.",
+      "generated_at": "2026-12-03T18:50:34.520Z"
     }
   },
   "storylines": {

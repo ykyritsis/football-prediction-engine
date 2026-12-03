@@ -4213,5 +4213,65 @@
     "text": "Levante UD host Deportivo Alavés in La Liga on 2026-12-13. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-13",
     "generated_at": "2026-12-03T05:01:39.247Z"
+  },
+  "la_liga|2026-12-13|Elche CF|Sevilla FC": {
+    "text": "Elche CF host Sevilla FC in La Liga on 2026-12-13. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:22.674Z"
+  },
+  "la_liga|2026-12-13|Villarreal CF|Rayo Vallecano de Madrid": {
+    "text": "La Liga match on 2026-12-13 features Villarreal CF at home against Rayo Vallecano de Madrid. The statistical model's forecast is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:23.271Z"
+  },
+  "la_liga|2026-12-13|Real Betis Balompié|Real Racing Club de Santander": {
+    "text": "La Liga action on 2026-12-13 features Real Betis Balompié hosting Real Racing Club de Santander. The statistical model forecasts a 2-1 scoreline for this fixture.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:24.016Z"
+  },
+  "la_liga|2026-12-13|Real Sociedad de Fútbol|Getafe CF": {
+    "text": "La Liga action on 2026-12-13 features Real Sociedad de Fútbol hosting Getafe CF. The statistical model's forecast for this match is a 1-0 scoreline.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:24.947Z"
+  },
+  "la_liga|2026-12-13|Club Atlético de Madrid|Valencia CF": {
+    "text": "La Liga action on 2026-12-13 features Club Atlético de Madrid hosting Valencia CF at home. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:25.610Z"
+  },
+  "serie_a|2026-12-12|Cagliari Calcio|Venezia FC": {
+    "text": "Cagliari Calcio host Venezia FC in Serie A on 2026-12-12. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-03T18:50:26.311Z"
+  },
+  "serie_a|2026-12-12|US Lecce|US Sassuolo Calcio": {
+    "text": "Serie A's 2026-12-12 fixture sees US Lecce host US Sassuolo Calcio. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-03T18:50:27.194Z"
+  },
+  "serie_a|2026-12-12|Como 1907|Bologna FC 1909": {
+    "text": "Serie A sides Como 1907 and Bologna FC 1909 meet on 2026-12-12 at Como's home ground. The statistical model forecasts a 1-0 scoreline, though this is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-03T18:50:27.897Z"
+  },
+  "serie_a|2026-12-13|SSC Napoli|AC Milan": {
+    "text": "SSC Napoli host AC Milan in Serie A on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:28.543Z"
+  },
+  "serie_a|2026-12-13|Como 1907|Bologna FC 1909": {
+    "text": "Serie A fixture on 2026-12-13 sees Como 1907 host Bologna FC 1909. The statistical model forecasts a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:29.563Z"
+  },
+  "serie_a|2026-12-13|Udinese Calcio|Frosinone Calcio": {
+    "text": "Serie A's Udinese Calcio hosts Frosinone Calcio on 2026-12-13. The statistical model forecasts a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:30.457Z"
+  },
+  "serie_a|2026-12-13|US Lecce|US Sassuolo Calcio": {
+    "text": "Serie A's 2026-12-13 fixture sees US Lecce host US Sassuolo Calcio. The statistical model's forecast of a 1-2 scoreline is a model forecast, not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T18:50:31.211Z"
   }
 }
