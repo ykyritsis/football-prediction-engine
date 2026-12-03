@@ -4153,5 +4153,65 @@
     "text": "La Liga action on 2026-12-12 features Villarreal CF hosting Rayo Vallecano de Madrid. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-12",
     "generated_at": "2026-12-02T14:27:08.951Z"
+  },
+  "premier_league|2026-12-13|Arsenal FC|AFC Bournemouth": {
+    "text": "Arsenal FC host AFC Bournemouth in the Premier League on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:30.695Z"
+  },
+  "premier_league|2026-12-13|Brighton & Hove Albion FC|Everton FC": {
+    "text": "Brighton & Hove Albion FC host Everton FC in the Premier League on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:31.515Z"
+  },
+  "premier_league|2026-12-13|Sunderland AFC|Nottingham Forest FC": {
+    "text": "Sunderland AFC host Nottingham Forest FC in the Premier League on 2026-12-13. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:32.296Z"
+  },
+  "premier_league|2026-12-13|Coventry City FC|Aston Villa FC": {
+    "text": "Coventry City FC host Aston Villa FC in the Premier League on 2026-12-13. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:33.005Z"
+  },
+  "premier_league|2026-12-13|Crystal Palace FC|Manchester United FC": {
+    "text": "Crystal Palace FC host Manchester United FC in the Premier League on 2026-12-13. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:33.753Z"
+  },
+  "la_liga|2026-12-12|Málaga CF|FC Barcelona": {
+    "text": "La Liga action on 2026-12-12 sees Málaga CF host FC Barcelona at their home ground. The statistical model's forecast for this match is a 0-4 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-03T05:01:34.557Z"
+  },
+  "la_liga|2026-12-12|Real Betis Balompié|Real Racing Club de Santander": {
+    "text": "La Liga match on 2026-12-12 features Real Betis Balompié at home against Real Racing Club de Santander. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-03T05:01:35.333Z"
+  },
+  "la_liga|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo": {
+    "text": "RCD Espanyol de Barcelona host RC Celta de Vigo in La Liga on 2026-12-13. A statistical model forecasts a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:36.069Z"
+  },
+  "la_liga|2026-12-13|Málaga CF|FC Barcelona": {
+    "text": "La Liga action on 2026-12-13 sees Málaga CF host FC Barcelona at their home ground. The statistical model's forecast for this match is a 0-4 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:36.822Z"
+  },
+  "la_liga|2026-12-13|Real Madrid CF|CA Osasuna": {
+    "text": "Real Madrid CF host CA Osasuna in La Liga on 2026-12-13. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:37.651Z"
+  },
+  "la_liga|2026-12-13|RC Deportivo La Coruña|Athletic Club": {
+    "text": "La Liga action on 2026-12-13 features RC Deportivo La Coruña hosting Athletic Club. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:38.498Z"
+  },
+  "la_liga|2026-12-13|Levante UD|Deportivo Alavés": {
+    "text": "Levante UD host Deportivo Alavés in La Liga on 2026-12-13. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-03T05:01:39.247Z"
   }
 }

@@ -3411,6 +3411,70 @@
     "serie_a|2026-12-12|US Lecce|US Sassuolo Calcio": {
       "text": "Sassuolo's slightly stronger overall form and Lecce's four losses in five games lean the forecast toward an away win.",
       "generated_at": "2026-12-02T14:27:10.756Z"
+    },
+    "premier_league|2026-12-13|Arsenal FC|AFC Bournemouth": {
+      "text": "Arsenal's strong home form and solid defense drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-03T05:01:30.641Z"
+    },
+    "premier_league|2026-12-13|Brighton & Hove Albion FC|Everton FC": {
+      "text": "Brighton's strong home wins and Everton's poor recent away form drive the lean toward a narrow Brighton victory.",
+      "generated_at": "2026-12-03T05:01:31.400Z"
+    },
+    "premier_league|2026-12-13|Sunderland AFC|Nottingham Forest FC": {
+      "text": "Nottingham Forest's stronger recent form, including wins over Manchester City and Chelsea, drives the lean toward an away win at Sunderland.",
+      "generated_at": "2026-12-03T05:01:32.167Z"
+    },
+    "premier_league|2026-12-13|Coventry City FC|Aston Villa FC": {
+      "text": "Aston Villa's stronger overall form and higher win probability drive the forecast lean toward an away victory.",
+      "generated_at": "2026-12-03T05:01:32.803Z"
+    },
+    "premier_league|2026-12-13|Crystal Palace FC|Manchester United FC": {
+      "text": "Crystal Palace's narrow home edge comes from Manchester United's worse recent form and leaky defense, supporting a 2-1 home win.",
+      "generated_at": "2026-12-03T05:01:33.642Z"
+    },
+    "la_liga|2026-12-13|RCD Espanyol de Barcelona|RC Celta de Vigo": {
+      "text": "Espanyol's solid recent form and Celta's three straight losses drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-03T05:01:34.348Z"
+    },
+    "la_liga|2026-12-13|Málaga CF|FC Barcelona": {
+      "text": "Barcelona's five straight wins and Málaga's five-match winless run drive the forecast toward an away victory.",
+      "generated_at": "2026-12-03T05:01:34.960Z"
+    },
+    "la_liga|2026-12-13|Real Madrid CF|CA Osasuna": {
+      "text": "Real Madrid's strong recent form, including a 4-0 away win, against Osasuna's winless away run drives the home win forecast.",
+      "generated_at": "2026-12-03T05:01:35.695Z"
+    },
+    "la_liga|2026-12-13|RC Deportivo La Coruña|Athletic Club": {
+      "text": "Athletic Club's strong recent form, including three wins in five, drives the lean toward an away victory over a struggling Deportivo side.",
+      "generated_at": "2026-12-03T05:01:36.526Z"
+    },
+    "la_liga|2026-12-13|Levante UD|Deportivo Alavés": {
+      "text": "Alavés's two straight wins, including away at Real Madrid, outweigh Levante's winless five-match run.",
+      "generated_at": "2026-12-03T05:01:37.243Z"
+    },
+    "la_liga|2026-12-13|Elche CF|Sevilla FC": {
+      "text": "Elche's home advantage and Sevilla's inconsistent away form drive the lean toward a home win.",
+      "generated_at": "2026-12-03T05:01:37.925Z"
+    },
+    "la_liga|2026-12-13|Villarreal CF|Rayo Vallecano de Madrid": {
+      "text": "Villarreal's strong home form and Rayo's poor away record drive the lean toward a Villarreal win.",
+      "generated_at": "2026-12-03T05:01:38.698Z"
+    },
+    "la_liga|2026-12-13|Real Betis Balompié|Real Racing Club de Santander": {
+      "text": "Real Betis's home advantage and solid recent form, including two wins in their last five, drive the lean toward a home victory.",
+      "generated_at": "2026-12-03T05:01:39.451Z"
+    },
+    "la_liga|2026-12-13|Real Sociedad de Fútbol|Getafe CF": {
+      "text": "Real Sociedad's home advantage and Getafe's weak recent away form drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-03T05:01:40.395Z"
+    },
+    "la_liga|2026-12-13|Club Atlético de Madrid|Valencia CF": {
+      "text": "Atlético's strong recent scoring form and home advantage against a Valencia side that has struggled away drive the lean to a home win.",
+      "generated_at": "2026-12-03T05:01:41.204Z"
+    },
+    "serie_a|2026-12-12|Como 1907|Bologna FC 1909": {
+      "text": "Como's four wins in five, including a 3-0 home rout of Juventus, drive the lean toward a home victory.",
+      "generated_at": "2026-12-03T05:01:42.148Z"
     }
   },
   "storylines": {
@@ -5868,6 +5932,11 @@
       "text": "Guyana sits first of 37 teams with 18 points, a +22 goal difference, and a 6W 0D 0L record in the Concacaf Nations League. Their last five results were wins: 2-0 vs Cayman Islands, 5-1 at Dominica, 8-1 vs Dominica, 6-0 at Cayman Islands, and 4-2 vs Puerto Rico.",
       "kind": "hot",
       "generated_at": "2026-12-01T23:53:58.153Z"
+    },
+    "la_liga|Real Madrid CF|2026-11-30": {
+      "text": "Real Madrid CF sit second in La Liga with 36 points from 15 matches, a record of 12 wins and 3 losses with a goal difference of +25. They have won four of their last five league games, most recently a 4-0 away win over Real Sociedad, and next face Athletic Club away on 2026-12-06.",
+      "kind": "hot",
+      "generated_at": "2026-12-03T05:01:43.590Z"
     }
   }
 }
