@@ -1337,7 +1337,13 @@
       "date": "2026-12-04",
       "team1": "Toulouse FC",
       "team2": "Paris Saint-Germain FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "round": "Matchday 13",

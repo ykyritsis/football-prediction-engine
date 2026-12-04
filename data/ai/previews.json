@@ -4333,5 +4333,65 @@
     "text": "SV Werder Bremen host Bayer 04 Leverkusen in the Bundesliga on 2026-12-12. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-12",
     "generated_at": "2026-12-04T05:58:44.247Z"
+  },
+  "bundesliga|2026-12-12|VfB Stuttgart|1. FC Union Berlin": {
+    "text": "VfB Stuttgart host 1. FC Union Berlin in the Bundesliga on 2026-12-12. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:44.669Z"
+  },
+  "bundesliga|2026-12-12|Borussia Dortmund|FC Augsburg": {
+    "text": "Borussia Dortmund host FC Augsburg in the Bundesliga on 2026-12-12. A statistical model forecasts a 2-1 scoreline for this match, which is not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:45.255Z"
+  },
+  "bundesliga|2026-12-12|Hamburger SV|FC Schalke 04": {
+    "text": "Hamburger SV host FC Schalke 04 in the Bundesliga on 2026-12-12. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:45.869Z"
+  },
+  "bundesliga|2026-12-12|1. FSV Mainz 05|SC Freiburg": {
+    "text": "1. FSV Mainz 05 host SC Freiburg in the Bundesliga on 2026-12-12. The statistical model's forecast for this match is a 1-2 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:46.433Z"
+  },
+  "bundesliga|2026-12-12|1. FC Köln|RB Leipzig": {
+    "text": "In the Bundesliga, 1. FC Köln host RB Leipzig on 2026-12-12. A statistical model forecasts a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:47.035Z"
+  },
+  "bundesliga|2026-12-12|TSG 1899 Hoffenheim|FC Bayern München": {
+    "text": "In the Bundesliga, TSG 1899 Hoffenheim host FC Bayern München on 2026-12-12. A statistical model forecasts a 1-2 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:47.641Z"
+  },
+  "bundesliga|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt": {
+    "text": "Borussia Mönchengladbach host Eintracht Frankfurt in the Bundesliga on 2026-12-12. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:48.260Z"
+  },
+  "bundesliga|2026-12-13|1. FSV Mainz 05|SC Freiburg": {
+    "text": "1. FSV Mainz 05 host SC Freiburg in the Bundesliga on 2026-12-13. The statistical model's forecast for this match is a 1-2 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T23:55:49.020Z"
+  },
+  "bundesliga|2026-12-13|TSG 1899 Hoffenheim|FC Bayern München": {
+    "text": "TSG 1899 Hoffenheim host FC Bayern München in the Bundesliga on 2026-12-13. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T23:55:49.669Z"
+  },
+  "bundesliga|2026-12-13|SV Werder Bremen|Bayer 04 Leverkusen": {
+    "text": "SV Werder Bremen host Bayer 04 Leverkusen in the Bundesliga on 2026-12-13. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T23:55:50.309Z"
+  },
+  "ligue_1|2026-12-12|OGC Nice|Racing Club de Lens": {
+    "text": "Ligue 1 action on 2026-12-12 features OGC Nice hosting Racing Club de Lens. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:50.945Z"
+  },
+  "ligue_1|2026-12-12|Paris Saint-Germain FC|Paris FC": {
+    "text": "Ligue 1 action on 2026-12-12 features Paris Saint-Germain FC hosting Paris FC. The statistical model's forecast for this match is a 2-0 scoreline.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T23:55:51.539Z"
   }
 }

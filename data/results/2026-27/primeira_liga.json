@@ -1302,7 +1302,13 @@
       "date": "2026-12-04",
       "team1": "Sporting CP",
       "team2": "Maritimo",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-05",
