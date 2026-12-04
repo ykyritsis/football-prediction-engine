@@ -4273,5 +4273,65 @@
     "text": "Serie A's 2026-12-13 fixture sees US Lecce host US Sassuolo Calcio. The statistical model's forecast of a 1-2 scoreline is a model forecast, not a prediction of the result.",
     "date": "2026-12-13",
     "generated_at": "2026-12-03T18:50:31.211Z"
+  },
+  "premier_league|2026-12-14|Hull City AFC|Tottenham Hotspur FC": {
+    "text": "Hull City AFC host Tottenham Hotspur FC in the Premier League on 2026-12-14. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-04T05:58:35.380Z"
+  },
+  "la_liga|2026-12-14|RCD Espanyol de Barcelona|RC Celta de Vigo": {
+    "text": "La Liga action on 2026-12-14 features RCD Espanyol de Barcelona hosting RC Celta de Vigo. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-04T05:58:36.158Z"
+  },
+  "serie_a|2026-12-13|Parma Calcio 1913|ACF Fiorentina": {
+    "text": "Serie A fixture on 2026-12-13 sees Parma Calcio 1913 host ACF Fiorentina. The statistical model forecasts a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T05:58:36.842Z"
+  },
+  "serie_a|2026-12-13|Cagliari Calcio|Venezia FC": {
+    "text": "Serie A sides Cagliari Calcio and Venezia FC meet on 2026-12-13 at Cagliari's home ground. The statistical model forecasts a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T05:58:37.571Z"
+  },
+  "serie_a|2026-12-13|FC Internazionale Milano|Torino FC": {
+    "text": "FC Internazionale Milano host Torino FC in Serie A on 2026-12-13. The statistical model's forecast for this match is a 3-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T05:58:38.331Z"
+  },
+  "serie_a|2026-12-13|Juventus FC|AC Monza": {
+    "text": "Serie A action on 2026-12-13 features Juventus FC hosting AC Monza at home. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T05:58:39.098Z"
+  },
+  "serie_a|2026-12-13|Atalanta BC|Genoa CFC": {
+    "text": "Serie A fixture on 2026-12-13 sees Atalanta BC host Genoa CFC. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T05:58:39.921Z"
+  },
+  "serie_a|2026-12-13|SS Lazio|AS Roma": {
+    "text": "Serie A's match on 2026-12-13 sees SS Lazio host AS Roma at home. The statistical model's forecast for this fixture is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-04T05:58:40.745Z"
+  },
+  "serie_a|2026-12-14|Atalanta BC|Genoa CFC": {
+    "text": "Serie A fixture on 2026-12-14 sees Atalanta BC host Genoa CFC. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-04T05:58:41.450Z"
+  },
+  "serie_a|2026-12-14|Juventus FC|AC Monza": {
+    "text": "Serie A fixture on 2026-12-14 sees Juventus FC host AC Monza at home. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-04T05:58:42.209Z"
+  },
+  "bundesliga|2026-12-12|SC Paderborn 07|SV 07 Elversberg": {
+    "text": "SC Paderborn 07 host SV 07 Elversberg in the Bundesliga on 2026-12-12. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T05:58:43.423Z"
+  },
+  "bundesliga|2026-12-12|SV Werder Bremen|Bayer 04 Leverkusen": {
+    "text": "SV Werder Bremen host Bayer 04 Leverkusen in the Bundesliga on 2026-12-12. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-04T05:58:44.247Z"
   }
 }
