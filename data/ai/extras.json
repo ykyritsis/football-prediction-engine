@@ -3539,6 +3539,70 @@
     "bundesliga|2026-12-12|1. FSV Mainz 05|SC Freiburg": {
       "text": "Freiburg's strong recent form, with four unbeaten, outweighs Mainz's four losses in five, driving the away-win lean.",
       "generated_at": "2026-12-03T18:50:34.520Z"
+    },
+    "premier_league|2026-12-14|Hull City AFC|Tottenham Hotspur FC": {
+      "text": "Hull City's strong recent home form and unbeaten run drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-04T05:58:35.345Z"
+    },
+    "la_liga|2026-12-14|RCD Espanyol de Barcelona|RC Celta de Vigo": {
+      "text": "Espanyol's solid recent form and Celta's three straight losses drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-04T05:58:36.003Z"
+    },
+    "serie_a|2026-12-14|Atalanta BC|Genoa CFC": {
+      "text": "Atalanta's home advantage and stronger recent form, including two wins in their last three, drive the lean toward a narrow home victory.",
+      "generated_at": "2026-12-04T05:58:36.689Z"
+    },
+    "serie_a|2026-12-14|Juventus FC|AC Monza": {
+      "text": "Juventus's strong home wins and Monza's heavy recent away defeats drive the lean toward a Juventus victory.",
+      "generated_at": "2026-12-04T05:58:37.535Z"
+    },
+    "bundesliga|2026-12-12|1. FC Köln|RB Leipzig": {
+      "text": "RB Leipzig's five-match unbeaten run with dominant wins drives the lean toward an away victory at Köln.",
+      "generated_at": "2026-12-04T05:58:38.442Z"
+    },
+    "bundesliga|2026-12-12|TSG 1899 Hoffenheim|FC Bayern München": {
+      "text": "Bayern's superior recent form against Hoffenheim's three losses in their last four drives the away-win forecast.",
+      "generated_at": "2026-12-04T05:58:39.155Z"
+    },
+    "bundesliga|2026-12-12|Borussia Mönchengladbach|Eintracht Frankfurt": {
+      "text": "Eintracht Frankfurt's stronger recent form, with two wins and two draws, drives the lean toward an away win.",
+      "generated_at": "2026-12-04T05:58:39.838Z"
+    },
+    "bundesliga|2026-12-13|1. FSV Mainz 05|SC Freiburg": {
+      "text": "Freiburg's strong recent form, with four wins and a draw in their last five, contrasts with Mainz's four losses in five, driving the away-win lean.",
+      "generated_at": "2026-12-04T05:58:40.572Z"
+    },
+    "bundesliga|2026-12-13|TSG 1899 Hoffenheim|FC Bayern München": {
+      "text": "Bayern's stronger recent form against Hoffenheim's three losses in their last four drives the away-win lean.",
+      "generated_at": "2026-12-04T05:58:41.228Z"
+    },
+    "bundesliga|2026-12-13|SV Werder Bremen|Bayer 04 Leverkusen": {
+      "text": "Leverkusen's three straight wins, including away at Dortmund, outweigh Bremen's mixed form and support the away win.",
+      "generated_at": "2026-12-04T05:58:42.167Z"
+    },
+    "ligue_1|2026-12-12|OGC Nice|Racing Club de Lens": {
+      "text": "Nice's strong recent home form and superior winning run drive the lean toward a home win.",
+      "generated_at": "2026-12-04T05:58:42.850Z"
+    },
+    "ligue_1|2026-12-12|Paris Saint-Germain FC|Paris FC": {
+      "text": "Paris Saint-Germain's five-match winning run and Paris FC's recent away defeats drive the lean toward a home win.",
+      "generated_at": "2026-12-04T05:58:43.534Z"
+    },
+    "ligue_1|2026-12-12|Angers SCO|RC Strasbourg Alsace": {
+      "text": "Strasbourg's two wins in their last five and Angers' five straight defeats drive the away-win lean.",
+      "generated_at": "2026-12-04T05:58:44.269Z"
+    },
+    "ligue_1|2026-12-12|Stade Brestois 29|ES Troyes AC": {
+      "text": "Brest's four straight wins and Troyes' heavy recent away defeat drive the lean toward a home win.",
+      "generated_at": "2026-12-04T05:58:45.328Z"
+    },
+    "ligue_1|2026-12-12|Le Havre AC|Le Mans FC": {
+      "text": "Le Havre's five straight losses and Le Mans' recent wins over Marseille and Lille drive the away-win lean.",
+      "generated_at": "2026-12-04T05:58:46.233Z"
+    },
+    "ligue_1|2026-12-12|Stade Rennais FC 1901|AS Monaco FC": {
+      "text": "Rennes' home advantage and Monaco's run of draws and a loss in recent away form tilt the lean toward a home win.",
+      "generated_at": "2026-12-04T05:58:47.065Z"
     }
   },
   "storylines": {
