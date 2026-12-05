@@ -4393,5 +4393,65 @@
     "text": "Ligue 1 action on 2026-12-12 features Paris Saint-Germain FC hosting Paris FC. The statistical model's forecast for this match is a 2-0 scoreline.",
     "date": "2026-12-12",
     "generated_at": "2026-12-04T23:55:51.539Z"
+  },
+  "ligue_1|2026-12-12|Angers SCO|RC Strasbourg Alsace": {
+    "text": "Angers SCO host RC Strasbourg Alsace in Ligue 1 on 2026-12-12. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:08.252Z"
+  },
+  "ligue_1|2026-12-12|Stade Brestois 29|ES Troyes AC": {
+    "text": "Ligue 1 fixture on 2026-12-12 sees Stade Brestois 29 host ES Troyes AC. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:08.949Z"
+  },
+  "ligue_1|2026-12-12|Le Havre AC|Le Mans FC": {
+    "text": "Ligue 1 sides Le Havre AC and Le Mans FC meet on 2026-12-12, with Le Havre AC hosting the fixture. The statistical model forecasts a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:09.615Z"
+  },
+  "ligue_1|2026-12-12|Stade Rennais FC 1901|AS Monaco FC": {
+    "text": "Ligue 1 action on 2026-12-12 features Stade Rennais FC 1901 hosting AS Monaco FC. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:10.556Z"
+  },
+  "ligue_1|2026-12-12|FC Lorient|Lille OSC": {
+    "text": "Ligue 1 action on 2026-12-12 sees FC Lorient host Lille OSC. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:11.563Z"
+  },
+  "ligue_1|2026-12-12|AJ Auxerre|Toulouse FC": {
+    "text": "Ligue 1 fixture on 2026-12-12 sees AJ Auxerre host Toulouse FC. The statistical model forecasts a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:12.299Z"
+  },
+  "ligue_1|2026-12-13|Olympique Lyonnais|Olympique de Marseille": {
+    "text": "Ligue 1 action on 2026-12-13 features Olympique Lyonnais hosting Olympique de Marseille. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T14:23:12.955Z"
+  },
+  "ligue_1|2026-12-13|FC Lorient|Lille OSC": {
+    "text": "Ligue 1 fixture on 2026-12-13 sees FC Lorient host Lille OSC. The statistical model forecasts a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T14:23:14.031Z"
+  },
+  "ligue_1|2026-12-13|Stade Rennais FC 1901|AS Monaco FC": {
+    "text": "Ligue 1 action on 2026-12-13 features Stade Rennais FC 1901 hosting AS Monaco FC. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T14:23:14.688Z"
+  },
+  "primeira_liga|2026-12-12|Estoril|Santa Clara": {
+    "text": "Estoril host Santa Clara in the Primeira Liga on 2026-12-12. The statistical model's forecast for this match is a 0-1 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:15.337Z"
+  },
+  "primeira_liga|2026-12-12|Maritimo|Rio Ave": {
+    "text": "Maritimo host Rio Ave in the Primeira Liga on 2026-12-12. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:15.971Z"
+  },
+  "primeira_liga|2026-12-12|Gil Vicente|Sporting CP": {
+    "text": "Gil Vicente host Sporting CP in the Primeira Liga on 2026-12-12. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T14:23:16.596Z"
   }
 }

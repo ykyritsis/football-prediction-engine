@@ -1715,10 +1715,11 @@
       "team2": "Sunderland AFC"
     },
     {
+      "round": "Matchday 14",
       "date": "2026-12-05",
+      "time": "15:00",
       "team1": "Chelsea FC",
-      "team2": "Liverpool FC",
-      "neutral": false
+      "team2": "Liverpool FC"
     },
     {
       "date": "2026-12-05",
