@@ -1422,7 +1422,13 @@
       "date": "2026-12-05",
       "team1": "Konyaspor",
       "team2": "Gaziantep FK",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-05",
