@@ -4453,5 +4453,65 @@
     "text": "Gil Vicente host Sporting CP in the Primeira Liga on 2026-12-12. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-12",
     "generated_at": "2026-12-05T14:23:16.596Z"
+  },
+  "primeira_liga|2026-12-13|Académico de Viseu|Arouca": {
+    "text": "Académico de Viseu host Arouca in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:37.044Z"
+  },
+  "primeira_liga|2026-12-13|Benfica|Braga": {
+    "text": "Benfica host Braga in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:37.651Z"
+  },
+  "primeira_liga|2026-12-13|Casa Pia|C.D. Nacional": {
+    "text": "Casa Pia host C.D. Nacional in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:38.285Z"
+  },
+  "primeira_liga|2026-12-13|Estoril|Santa Clara": {
+    "text": "Estoril host Santa Clara in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 0-1 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:38.828Z"
+  },
+  "primeira_liga|2026-12-13|FC Porto|Estrela": {
+    "text": "FC Porto host Estrela in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 2-0 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:39.441Z"
+  },
+  "primeira_liga|2026-12-13|Gil Vicente|Sporting CP": {
+    "text": "Gil Vicente host Sporting CP in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:40.057Z"
+  },
+  "primeira_liga|2026-12-13|Maritimo|Rio Ave": {
+    "text": "Maritimo host Rio Ave in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:40.675Z"
+  },
+  "primeira_liga|2026-12-13|Moreirense|FC Famalicao": {
+    "text": "Moreirense host FC Famalicao in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 0-1 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:41.276Z"
+  },
+  "primeira_liga|2026-12-13|Vitória de Guimaraes|Alverca": {
+    "text": "Vitória de Guimaraes host Alverca in the Primeira Liga on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-05T23:15:41.893Z"
+  },
+  "primeira_liga|2026-12-14|Benfica|Braga": {
+    "text": "Benfica host Braga in the Primeira Liga on 2026-12-14. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-05T23:15:42.533Z"
+  },
+  "eredivisie|2026-12-12|FC Utrecht|Fortuna Sittard": {
+    "text": "FC Utrecht host Fortuna Sittard in the Eredivisie on 2026-12-12. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T23:15:43.205Z"
+  },
+  "eredivisie|2026-12-12|Heerenveen|Go Ahead Eagles": {
+    "text": "Heerenveen host Go Ahead Eagles in the Eredivisie on 2026-12-12. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-05T23:15:43.779Z"
   }
 }

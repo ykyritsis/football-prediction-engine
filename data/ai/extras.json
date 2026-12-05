@@ -3731,6 +3731,70 @@
     "belgian_pro_league|2026-12-13|Club Brugge|KVC Westerlo": {
       "text": "Club Brugge's strong recent scoring form against Westerlo's five straight losses drives the lean toward a home win.",
       "generated_at": "2026-12-05T14:23:19.879Z"
+    },
+    "belgian_pro_league|2026-12-13|KV Mechelen|Union St.-Gilloise": {
+      "text": "Union St.-Gilloise's five-match winning run against KV Mechelen's three straight losses drives the away-win forecast.",
+      "generated_at": "2026-12-05T23:15:37.042Z"
+    },
+    "belgian_pro_league|2026-12-13|KAA Gent|Sint-Truidense": {
+      "text": "Gent's home wins and Sint-Truidense's leaky defense drive the lean toward a home victory.",
+      "generated_at": "2026-12-05T23:15:37.644Z"
+    },
+    "super_lig|2026-12-12|Erzurum BB|Kasimpasa": {
+      "text": "Kasimpasa's strong recent form against Erzurum BB's five-game losing run drives the away-win lean.",
+      "generated_at": "2026-12-05T23:15:38.576Z"
+    },
+    "super_lig|2026-12-12|Alanyaspor|Samsunspor": {
+      "text": "Samsunspor's two wins in their last three, including a 3-1 home victory, contrast with Alanyaspor's five straight defeats, driving the away lean.",
+      "generated_at": "2026-12-05T23:15:39.178Z"
+    },
+    "super_lig|2026-12-12|Eyupspor|Galatasaray": {
+      "text": "Galatasaray's five-match unbeaten run against Eyupspor's five straight defeats drives the away-win forecast.",
+      "generated_at": "2026-12-05T23:15:40.033Z"
+    },
+    "super_lig|2026-12-13|Kocaelispor|Genclerbirligi": {
+      "text": "Kocaelispor's strong recent form, including three wins and two draws, drives the lean toward a home victory.",
+      "generated_at": "2026-12-05T23:15:40.628Z"
+    },
+    "super_lig|2026-12-13|Caykur Rizespor|Istanbul Basaksehir": {
+      "text": "Istanbul Basaksehir's four straight wins and strong scoring form outweigh Rizespor's recent run, driving the away-win lean.",
+      "generated_at": "2026-12-05T23:15:41.341Z"
+    },
+    "super_lig|2026-12-13|Goztepe|Konyaspor": {
+      "text": "Goztepe's strong home form and Konyaspor's poor recent run drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-05T23:15:41.943Z"
+    },
+    "super_lig|2026-12-13|Fenerbahce|Trabzonspor": {
+      "text": "Fenerbahce's strong home wins and higher win probability outweigh Trabzonspor's five-match winning run.",
+      "generated_at": "2026-12-05T23:15:42.515Z"
+    },
+    "super_lig|2026-12-14|Gaziantep FK|Besiktas": {
+      "text": "Gaziantep's five straight losses and Besiktas's unbeaten run of three wins and two draws drive the forecast toward an away win.",
+      "generated_at": "2026-12-05T23:15:43.112Z"
+    },
+    "chance_liga|2026-12-12|FK Mlada Boleslav|FK Pardubice": {
+      "text": "Mlada Boleslav's strong home form, including three home wins, drives the lean toward a home victory.",
+      "generated_at": "2026-12-05T23:15:43.826Z"
+    },
+    "chance_liga|2026-12-12|SK Artis Brno|FC Banik Ostrava": {
+      "text": "Ostrava's higher win probability and Brno's poor recent form, including heavy home defeats, drive the away-win lean.",
+      "generated_at": "2026-12-05T23:15:44.877Z"
+    },
+    "chance_liga|2026-12-12|FC Hradec Kralove|FC Zbrojovka Brno": {
+      "text": "Hradec Kralove's home wins over Sparta Prague and Viktoria Plzen draw, plus Brno's away losses, support a narrow home win.",
+      "generated_at": "2026-12-05T23:15:45.572Z"
+    },
+    "chance_liga|2026-12-13|SK Sigma Olomouc|1.FC Slovacko": {
+      "text": "Olomouc's strong home form and Slovacko's winless run of draws and losses drive the lean toward a home win.",
+      "generated_at": "2026-12-05T23:15:46.230Z"
+    },
+    "chance_liga|2026-12-13|Jablonec|Bohemians Prague 1905": {
+      "text": "Jablonec's home wins and Bohemians' poor away form drive the lean toward a narrow Jablonec victory.",
+      "generated_at": "2026-12-05T23:15:46.797Z"
+    },
+    "chance_liga|2026-12-13|Slavia Prague|FC Slovan Liberec": {
+      "text": "Slavia Prague's strong recent form, including four wins in five, drives the forecast lean toward a home victory.",
+      "generated_at": "2026-12-05T23:15:47.438Z"
     }
   },
   "storylines": {

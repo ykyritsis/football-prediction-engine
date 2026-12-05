@@ -1355,19 +1355,37 @@
       "date": "2026-12-05",
       "team1": "AS Monaco FC",
       "team2": "Angers SCO",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-05",
       "team1": "Racing Club de Lens",
       "team2": "Le Havre AC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-05",
       "team1": "Lille OSC",
       "team2": "AJ Auxerre",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "round": "Matchday 13",
@@ -1391,13 +1409,25 @@
       "date": "2026-12-05",
       "team1": "RC Strasbourg Alsace",
       "team2": "FC Lorient",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-05",
       "team1": "Paris FC",
       "team2": "Le Mans FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-06",
