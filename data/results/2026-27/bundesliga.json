@@ -1296,13 +1296,25 @@
       "date": "2026-12-06",
       "team1": "FC Schalke 04",
       "team2": "Borussia Dortmund",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-06",
       "team1": "SV 07 Elversberg",
       "team2": "VfB Stuttgart",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          5,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-11",

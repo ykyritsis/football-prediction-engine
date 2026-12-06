@@ -1431,15 +1431,39 @@
     },
     {
       "date": "2026-12-06",
+      "team1": "ES Troyes AC",
+      "team2": "Olympique Lyonnais",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "date": "2026-12-06",
       "team1": "Stade Rennais FC 1901",
       "team2": "Stade Brestois 29",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-06",
       "team1": "Olympique de Marseille",
       "team2": "OGC Nice",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-11",

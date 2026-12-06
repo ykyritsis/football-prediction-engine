@@ -1368,25 +1368,49 @@
       "date": "2026-12-06",
       "team1": "Estoril",
       "team2": "Vitória de Guimaraes",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-06",
       "team1": "Estrela",
       "team2": "Gil Vicente",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-06",
       "team1": "FC Famalicao",
       "team2": "Académico de Viseu",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-06",
       "team1": "Rio Ave",
       "team2": "Casa Pia",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-06",

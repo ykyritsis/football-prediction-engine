@@ -1669,7 +1669,13 @@
       "date": "2026-12-06",
       "team1": "Juventus FC",
       "team2": "Udinese Calcio",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 14",
@@ -1690,16 +1696,28 @@
       "team2": "Cagliari Calcio"
     },
     {
-      "round": "Matchday 14",
       "date": "2026-12-06",
       "team1": "SS Lazio",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-06",
       "team1": "AC Milan",
       "team2": "Parma Calcio 1913",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 14",
