@@ -1795,9 +1795,39 @@
     },
     {
       "date": "2026-12-06",
+      "team1": "Everton FC",
+      "team2": "Fulham FC",
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "team1": "Newcastle United FC",
+      "team2": "Sunderland AFC",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
+    },
+    {
+      "date": "2026-12-06",
       "team1": "Tottenham Hotspur FC",
       "team2": "Arsenal FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "round": "Matchday 15",

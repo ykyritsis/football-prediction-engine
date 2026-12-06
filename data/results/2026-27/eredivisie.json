@@ -1590,13 +1590,25 @@
       "date": "2026-12-06",
       "team1": "Ajax Amsterdam",
       "team2": "FC Utrecht",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-06",
       "team1": "Go Ahead Eagles",
       "team2": "FC Twente",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-06",

@@ -4573,5 +4573,65 @@
     "text": "Club Brugge host KVC Westerlo in the Belgian Pro League on 2026-12-13. The statistical model's forecast for this match is a 4-1 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-13",
     "generated_at": "2026-12-06T14:26:05.665Z"
+  },
+  "belgian_pro_league|2026-12-13|KV Mechelen|Union St.-Gilloise": {
+    "text": "KV Mechelen host Union St.-Gilloise in the Belgian Pro League on 2026-12-13. The statistical model's forecast for this match is a 0-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-06T23:21:16.397Z"
+  },
+  "belgian_pro_league|2026-12-13|KAA Gent|Sint-Truidense": {
+    "text": "KAA Gent host Sint-Truidense in the Belgian Pro League on 2026-12-13. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-06T23:21:17.009Z"
+  },
+  "super_lig|2026-12-12|Erzurum BB|Kasimpasa": {
+    "text": "Erzurum BB host Kasimpasa in the Süper Lig on 2026-12-12. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-06T23:21:17.585Z"
+  },
+  "super_lig|2026-12-12|Alanyaspor|Samsunspor": {
+    "text": "Alanyaspor host Samsunspor in the Süper Lig on 2026-12-12. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-06T23:21:18.159Z"
+  },
+  "super_lig|2026-12-12|Eyupspor|Galatasaray": {
+    "text": "Eyupspor host Galatasaray in the Süper Lig on 2026-12-12. The statistical model's forecast for this match is a 0-3 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-06T23:21:18.802Z"
+  },
+  "super_lig|2026-12-13|Kocaelispor|Genclerbirligi": {
+    "text": "Kocaelispor host Genclerbirligi in the Süper Lig on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-06T23:21:19.375Z"
+  },
+  "super_lig|2026-12-13|Caykur Rizespor|Istanbul Basaksehir": {
+    "text": "Caykur Rizespor host Istanbul Basaksehir in the Süper Lig on 2026-12-13. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-06T23:21:20.090Z"
+  },
+  "super_lig|2026-12-13|Goztepe|Konyaspor": {
+    "text": "Goztepe host Konyaspor in the Süper Lig on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model output rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-06T23:21:20.706Z"
+  },
+  "super_lig|2026-12-13|Fenerbahce|Trabzonspor": {
+    "text": "Fenerbahce host Trabzonspor in the Süper Lig on 2026-12-13. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-06T23:21:21.300Z"
+  },
+  "super_lig|2026-12-14|Gaziantep FK|Besiktas": {
+    "text": "Gaziantep FK host Besiktas in the Süper Lig on 2026-12-14. The statistical model's forecast for this match is a 0-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-06T23:21:21.903Z"
+  },
+  "chance_liga|2026-12-12|FK Mlada Boleslav|FK Pardubice": {
+    "text": "Chance Liga fixture on 2026-12-12 sees FK Mlada Boleslav host FK Pardubice. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-06T23:21:22.512Z"
+  },
+  "chance_liga|2026-12-12|SK Artis Brno|FC Banik Ostrava": {
+    "text": "Chance Liga fixture on 2026-12-12 sees SK Artis Brno host FC Banik Ostrava. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-06T23:21:23.194Z"
   }
 }
