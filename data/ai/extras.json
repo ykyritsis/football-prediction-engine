@@ -3795,6 +3795,14 @@
     "chance_liga|2026-12-13|Slavia Prague|FC Slovan Liberec": {
       "text": "Slavia Prague's strong recent form, including four wins in five, drives the forecast lean toward a home victory.",
       "generated_at": "2026-12-05T23:15:47.438Z"
+    },
+    "chance_liga|2026-12-14|FC Zlin|Viktoria Plzen": {
+      "text": "Viktoria Plzen's stronger recent form against FC Zlin's five-match winless run drives the away-win forecast.",
+      "generated_at": "2026-12-06T14:25:57.986Z"
+    },
+    "chance_liga|2026-12-14|FK Teplice|Sparta Prague": {
+      "text": "Sparta Prague's stronger recent form, including three wins in their last five, drives the lean toward an away win at Teplice.",
+      "generated_at": "2026-12-06T14:25:58.662Z"
     }
   },
   "storylines": {
@@ -6257,6 +6265,51 @@
       "text": "Real Madrid CF sit second in La Liga with 36 points from 15 matches, a record of 12 wins and 3 losses with a goal difference of +25. They have won four of their last five league games, most recently a 4-0 away win over Real Sociedad, and next face Athletic Club away on 2026-12-06.",
       "kind": "hot",
       "generated_at": "2026-12-03T05:01:43.590Z"
+    },
+    "premier_league|Ipswich Town FC|2026-11-30": {
+      "text": "Ipswich Town sit 17th of 20 in the Premier League with 12 points, a goal difference of -10 and a record of 3W 3D 8L. Their last five results were a 1-2 home loss to AFC Bournemouth, a 0-2 away loss to Tottenham Hotspur FC, a 2-2 home draw with Aston Villa FC, a 0-2 away loss to Coventry City FC and a 1-2 away loss to Leeds United FC, ahead of their 2026-12-12 fixture against Newcastle United FC.",
+      "kind": "cold",
+      "generated_at": "2026-12-06T14:25:59.465Z"
+    },
+    "premier_league|Leeds United FC|2026-11-30": {
+      "text": "Leeds United FC sit fifth in the Premier League with 23 points from a record of 6W 5D 3L and a goal difference of +7. They have won four of their last five matches, most recently a 2-1 home win over Ipswich Town FC, and next face Liverpool FC away on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-06T14:26:00.366Z"
+    },
+    "bundesliga|1. FC Union Berlin|2026-11-30": {
+      "text": "1. FC Union Berlin sit 17th of 18 in the Bundesliga with 7 points, a goal difference of -20, and a record of 1W 4D 7L. Their last five results were a 1-1 home draw vs 1. FC Köln, a 0-2 away loss vs SC Freiburg, a 1-5 home loss vs RB Leipzig, a 1-2 away loss vs 1. FSV Mainz 05, and a 1-2 home loss vs Hamburger SV, ahead of their next fixture away to VfB Stuttgart on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-06T14:26:01.292Z"
+    },
+    "bundesliga|Bayer 04 Leverkusen|2026-11-30": {
+      "text": "Bayer 04 Leverkusen sit second in the Bundesliga with 25 points from 12 matches, on a record of 8 wins, 1 draw and 3 losses with a goal difference of +10. They have won their last four league games, most recently 3-1 at home to Borussia Mönchengladbach, and next face SV Werder Bremen away on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-06T14:26:02.048Z"
+    },
+    "primeira_liga|Maritimo|2026-11-30": {
+      "text": "Maritimo sit 16th of 18 in the Primeira Liga with 8 points, a goal difference of -14 and a record of 2W 2D 8L. They have lost each of their last five matches, most recently 2-3 away to Sporting CP, and next face Sporting CP on 2026-12-06.",
+      "kind": "cold",
+      "generated_at": "2026-12-06T14:26:03.033Z"
+    },
+    "champions_league|Real Madrid CF|2026-11-30": {
+      "text": "Real Madrid CF sit first of 36 in the Champions League with 15 points and a goal difference of +10 from a record of 5W 0D 0L. Their last five results were a 3-0 away win over Valencia CF, a 2-1 home win over RC Celta de Vigo, a 5-1 home win over PSV Eindhoven, a 1-2 home loss to Deportivo Alavés, and a 4-0 away win over Real Sociedad de Fútbol, ahead of their next fixture against Arsenal FC on 2026-12-09.",
+      "kind": "hot",
+      "generated_at": "2026-12-06T14:26:03.981Z"
+    },
+    "europa_league|Bayer 04 Leverkusen|2026-11-30": {
+      "text": "Bayer 04 Leverkusen sit fourth of 36 in the Europa League with 12 points and a goal difference of +9, having recorded 4 wins and 1 loss. The team has won each of its last five matches across all competitions, most recently a 3-1 home victory over Borussia Mönchengladbach, and next faces Besiktas on 2026-12-10.",
+      "kind": "hot",
+      "generated_at": "2026-12-06T14:26:04.867Z"
+    },
+    "europa_league|Real Sociedad de Fútbol|2026-11-30": {
+      "text": "Real Sociedad de Fútbol sits 27th of 36 in the Europa League with 5 points and a goal difference of +4, having recorded 1 win, 2 draws and 2 losses. The team has lost each of its last five matches, most recently 1-3 away to Villarreal CF, and next faces Torreense on 2026-12-10.",
+      "kind": "cold",
+      "generated_at": "2026-12-06T14:26:05.717Z"
+    },
+    "club_world_cup|Seattle Sounders FC|2026-11-30": {
+      "text": "Seattle Sounders FC sits 29th of 32 in the Club World Cup with 0 points and a goal difference of +0. The team has lost its last four matches, most recently 0-2 at home to Paris Saint-Germain FC.",
+      "kind": "cold",
+      "generated_at": "2026-12-06T14:26:06.497Z"
     }
   }
 }

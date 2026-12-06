@@ -1458,7 +1458,13 @@
       "date": "2026-12-06",
       "team1": "Erzurum BB",
       "team2": "Kocaelispor",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-06",

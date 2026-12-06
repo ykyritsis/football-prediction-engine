@@ -1657,7 +1657,13 @@
       "date": "2026-12-06",
       "team1": "Genoa CFC",
       "team2": "Torino FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-06",
@@ -1684,10 +1690,10 @@
       "team2": "Cagliari Calcio"
     },
     {
+      "round": "Matchday 14",
       "date": "2026-12-06",
       "team1": "SS Lazio",
-      "team2": "Atalanta BC",
-      "neutral": false
+      "team2": "Atalanta BC"
     },
     {
       "date": "2026-12-06",
