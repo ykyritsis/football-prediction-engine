@@ -4633,5 +4633,65 @@
     "text": "Chance Liga fixture on 2026-12-12 sees SK Artis Brno host FC Banik Ostrava. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-12",
     "generated_at": "2026-12-06T23:21:23.194Z"
+  },
+  "chance_liga|2026-12-12|FC Hradec Kralove|FC Zbrojovka Brno": {
+    "text": "FC Hradec Kralove host FC Zbrojovka Brno in the Chance Liga on 2026-12-12. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-12",
+    "generated_at": "2026-12-07T17:00:34.059Z"
+  },
+  "chance_liga|2026-12-13|SK Sigma Olomouc|1.FC Slovacko": {
+    "text": "Chance Liga fixture on 2026-12-13 sees SK Sigma Olomouc host 1.FC Slovacko. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-07T17:00:34.888Z"
+  },
+  "chance_liga|2026-12-13|Jablonec|Bohemians Prague 1905": {
+    "text": "Jablonec host Bohemians Prague 1905 in the Chance Liga on 2026-12-13. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-07T17:00:35.913Z"
+  },
+  "chance_liga|2026-12-13|Slavia Prague|FC Slovan Liberec": {
+    "text": "Slavia Prague host FC Slovan Liberec in the Chance Liga on 2026-12-13. The statistical model forecasts a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-13",
+    "generated_at": "2026-12-07T17:00:36.793Z"
+  },
+  "chance_liga|2026-12-14|FC Zlin|Viktoria Plzen": {
+    "text": "FC Zlin host Viktoria Plzen in the Chance Liga on 2026-12-14. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-07T17:00:38.090Z"
+  },
+  "chance_liga|2026-12-14|FK Teplice|Sparta Prague": {
+    "text": "Chance Liga fixture on 2026-12-14 sees FK Teplice host Sparta Prague. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-14",
+    "generated_at": "2026-12-07T17:00:38.978Z"
+  },
+  "conference_league|2026-12-10|Lincoln Red Imps|FC Midtjylland": {
+    "text": "Lincoln Red Imps host FC Midtjylland in the Conference League on 2026-12-10. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-07T17:00:39.988Z"
+  },
+  "conference_league|2026-12-10|Mjällby AIF|Pafos": {
+    "text": "Mjällby AIF host Pafos in the Conference League on 2026-12-10. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-07T17:00:40.919Z"
+  },
+  "conference_league|2026-12-10|Riga FC|Atalanta BC": {
+    "text": "Riga FC host Atalanta BC in the Conference League on 2026-12-10. The statistical model's forecast for this match is a 0-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-07T17:00:41.621Z"
+  },
+  "conference_league|2026-12-10|SC Freiburg|Panathinaikos": {
+    "text": "SC Freiburg host Panathinaikos in the Conference League on 2026-12-10. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-07T17:00:42.919Z"
+  },
+  "conference_league|2026-12-10|Sint-Truidense|Ajax Amsterdam": {
+    "text": "Sint-Truidense host Ajax Amsterdam in the Conference League on 2026-12-10. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-07T17:00:44.170Z"
+  },
+  "conference_league|2026-12-10|SK Brann|Braga": {
+    "text": "SK Brann host Braga in the Conference League on 2026-12-10. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-07T17:00:45.092Z"
   }
 }

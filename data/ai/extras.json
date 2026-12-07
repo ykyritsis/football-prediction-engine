@@ -3803,6 +3803,70 @@
     "chance_liga|2026-12-14|FK Teplice|Sparta Prague": {
       "text": "Sparta Prague's stronger recent form, including three wins in their last five, drives the lean toward an away win at Teplice.",
       "generated_at": "2026-12-06T14:25:58.662Z"
+    },
+    "conference_league|2026-12-17|Ajax Amsterdam|Getafe CF": {
+      "text": "Ajax's strong home scoring form against Getafe's five-match winless, low-scoring run drives the lean to an Ajax win.",
+      "generated_at": "2026-12-07T17:00:34.696Z"
+    },
+    "conference_league|2026-12-17|AS Monaco FC|Lincoln Red Imps": {
+      "text": "AS Monaco's strong recent form and Lincoln Red Imps' poor away record drive the forecast for a home win.",
+      "generated_at": "2026-12-07T17:00:35.466Z"
+    },
+    "conference_league|2026-12-17|Atalanta BC|Mjällby AIF": {
+      "text": "Atalanta's strong recent form and attacking output drive the lean toward a home win.",
+      "generated_at": "2026-12-07T17:00:36.344Z"
+    },
+    "conference_league|2026-12-17|Borac Banja Luka|Riga FC": {
+      "text": "Borac Banja Luka's home advantage and Riga FC's winless recent form drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-07T17:00:36.978Z"
+    },
+    "conference_league|2026-12-17|Braga|Egnatia": {
+      "text": "Braga's strong home form and Egnatia's winless away record in the competition drive the lean toward a Braga victory.",
+      "generated_at": "2026-12-07T17:00:37.958Z"
+    },
+    "conference_league|2026-12-17|CSKA Sofia|FC Thun": {
+      "text": "CSKA Sofia's home advantage and FC Thun's poor away form drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-07T17:00:39.029Z"
+    },
+    "conference_league|2026-12-17|CSU Craiova|F.C. København": {
+      "text": "CSU Craiova's home form and Copenhagen's recent away loss to Inter D'Escaldes drive the lean toward a home win.",
+      "generated_at": "2026-12-07T17:00:40.114Z"
+    },
+    "conference_league|2026-12-17|FC Lugano|Sint-Truidense": {
+      "text": "Lugano's strong home scoring form, including wins over Red Star and Getafe, drives the lean toward a home victory.",
+      "generated_at": "2026-12-07T17:00:41.126Z"
+    },
+    "conference_league|2026-12-17|FC Midtjylland|Hajduk Split": {
+      "text": "Midtjylland's 58% home win probability and Hajduk Split's recent away losses drive the lean toward a narrow home victory.",
+      "generated_at": "2026-12-07T17:00:42.389Z"
+    },
+    "conference_league|2026-12-17|FC Nordsjælland|KuPS Kuopio": {
+      "text": "FC Nordsjælland's home win over Panathinaikos and KuPS Kuopio's five-match winless run with heavy defeats drive the lean toward a home victory.",
+      "generated_at": "2026-12-07T17:00:43.670Z"
+    },
+    "conference_league|2026-12-17|FC Twente|Kairat Almaty": {
+      "text": "FC Twente's strong home form and Kairat's poor away record in Europe drive the lean toward a home win.",
+      "generated_at": "2026-12-07T17:00:44.732Z"
+    },
+    "conference_league|2026-12-17|Inter D'Escaldes|AGF": {
+      "text": "AGF's strong recent away win over SK Brann and superior form drive the lean toward an away victory at Inter D'Escaldes.",
+      "generated_at": "2026-12-07T17:00:45.843Z"
+    },
+    "conference_league|2026-12-17|Jablonec|Iberia 1999": {
+      "text": "Jablonec's recent home win and solid home form against Iberia's away struggles drive the lean toward a narrow Jablonec victory.",
+      "generated_at": "2026-12-07T17:00:46.535Z"
+    },
+    "conference_league|2026-12-17|KAA Gent|SK Brann": {
+      "text": "Gent's home win over KV Kortrijk and Brann's recent 1-4 home loss to AGF support a narrow Gent victory.",
+      "generated_at": "2026-12-07T17:00:47.909Z"
+    },
+    "conference_league|2026-12-17|Kauno Zalgiris|SC Freiburg": {
+      "text": "SC Freiburg's strong recent form and Kauno Zalgiris's heavy defeats drive the forecast lean toward an away win.",
+      "generated_at": "2026-12-07T17:00:48.576Z"
+    },
+    "conference_league|2026-12-17|Pafos|Heart of Midlothian": {
+      "text": "Pafos's home win over Slavia Prague and Hearts' five-match winless run drive the lean toward a Pafos victory.",
+      "generated_at": "2026-12-07T17:00:49.347Z"
     }
   },
   "storylines": {
@@ -6310,6 +6374,126 @@
       "text": "Seattle Sounders FC sits 29th of 32 in the Club World Cup with 0 points and a goal difference of +0. The team has lost its last four matches, most recently 0-2 at home to Paris Saint-Germain FC.",
       "kind": "cold",
       "generated_at": "2026-12-06T14:26:06.497Z"
+    },
+    "premier_league|Crystal Palace FC|2026-12-07": {
+      "text": "Crystal Palace FC are currently 20th of 20 in the Premier League with 8 points, a goal difference of -17, and a record of 2 wins, 2 draws, and 10 losses. Their last five results were four defeats followed by a 3-3 draw away to Aston Villa FC, and they next face Manchester United FC at home on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:00:50.267Z"
+    },
+    "premier_league|Ipswich Town FC|2026-12-07": {
+      "text": "Ipswich Town sit 17th of 20 in the Premier League with 12 points, a goal difference of -10 and a record of 3W 3D 8L. Their last five results were a 1-2 home loss to AFC Bournemouth, a 0-2 away loss to Tottenham Hotspur FC, a 2-2 home draw with Aston Villa FC, a 0-2 away loss to Coventry City FC and a 1-2 away loss to Leeds United FC, ahead of their 2026-12-12 fixture against Newcastle United FC.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:00:51.242Z"
+    },
+    "premier_league|Leeds United FC|2026-12-07": {
+      "text": "Leeds United sit fifth in the Premier League on 23 points with a goal difference of +7 from a record of 6W 5D 3L. They have won four of their last five matches, most recently a 2-1 home win over Ipswich Town, ahead of their next fixture away to Liverpool on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:00:51.980Z"
+    },
+    "la_liga|FC Barcelona|2026-12-07": {
+      "text": "FC Barcelona sit first in La Liga with 45 points from a 15W 0D 1L record and a goal difference of +44. They have won each of their last five matches, most recently 4-1 at home against RC Celta de Vigo, and next face Málaga CF away on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:00:53.098Z"
+    },
+    "la_liga|Málaga CF|2026-12-07": {
+      "text": "Málaga CF sit 20th of 20 in La Liga with 5 points, a goal difference of -16, and a record of 0W 5D 9L. Their last five results were a 1-1 draw away to Deportivo Alavés, followed by a 1-2 loss away to Real Betis Balompié, a 1-2 loss at home to Real Racing Club de Santander, a 0-1 loss away to CA Osasuna, and a 3-4 loss at home to Athletic Club, with Sevilla FC next on 2026-12-07.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:00:54.844Z"
+    },
+    "la_liga|Elche CF|2026-12-07": {
+      "text": "Elche CF sits 19th of 20 in La Liga with 11 points from a 2W 5D 8L record and a goal difference of -9. Their last five results were a 0-1 home loss to Valencia CF, a 0-2 home loss to Real Betis Balompié, a 1-1 away draw with Levante UD, a 2-3 home loss to Club Atlético de Madrid, and a 0-2 away loss to CA Osasuna, ahead of their 2026-12-11 fixture against Sevilla FC.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:00:56.142Z"
+    },
+    "serie_a|AC Milan|2026-12-07": {
+      "text": "AC Milan sit fourth of 20 in Serie A with 33 points, a goal difference of +16, and a record of 10 wins, 3 draws, and 1 loss. They have won each of their last five matches, most recently 1-0 at home against Parma Calcio 1913, and next face SSC Napoli away on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:00:57.136Z"
+    },
+    "serie_a|Parma Calcio 1913|2026-12-07": {
+      "text": "Parma Calcio 1913 sit 19th of 20 in Serie A with 8 points, a goal difference of -16 and a record of 2W 2D 10L. They have lost four of their last five matches, most recently 0-1 away to AC Milan, and next host ACF Fiorentina on 2026-12-13.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:00:58.239Z"
+    },
+    "serie_a|AS Roma|2026-12-07": {
+      "text": "AS Roma sit second of 20 in Serie A with 33 points, a goal difference of +28, and a record of 10 wins, 3 draws, and 1 loss. Their last five results were wins of 5-2 at Udinese Calcio, 3-0 at home to US Sassuolo Calcio, 5-1 at Parma Calcio 1913, and 4-0 at home to AC Monza, followed by a 0-1 loss at Bologna FC 1909, with SS Lazio v AS Roma next on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:00:59.145Z"
+    },
+    "bundesliga|1. FC Union Berlin|2026-12-07": {
+      "text": "1. FC Union Berlin sits 17th of 18 in the Bundesliga with 7 points, a goal difference of -20, and a record of 1W 4D 7L. The team's last five results were a 1-1 home draw vs 1. FC Köln, a 0-2 away loss vs SC Freiburg, a 1-5 home loss vs RB Leipzig, a 1-2 away loss vs 1. FSV Mainz 05, and a 1-2 home loss vs Hamburger SV, with VfB Stuttgart v 1. FC Union Berlin next on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:00.529Z"
+    },
+    "bundesliga|FC Schalke 04|2026-12-07": {
+      "text": "FC Schalke 04 sit 16th of 18 in the Bundesliga with 7 points, a goal difference of -14, and a record of 1W 4D 7L. Their last five results were L 0-2 vs RB Leipzig, L 1-2 vs TSG 1899 Hoffenheim, D 0-0 vs VfB Stuttgart, L 1-8 vs SC Paderborn 07, and L 0-1 vs Borussia Dortmund, ahead of their next fixture at Hamburger SV on 2026-12-11.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:01.372Z"
+    },
+    "bundesliga|Bayer 04 Leverkusen|2026-12-07": {
+      "text": "Bayer 04 Leverkusen sit third in the 18-team Bundesliga with 25 points from a record of 8 wins, 1 draw and 3 losses, and a goal difference of +10. They have won their last four matches, most recently 3-1 at home against Borussia Mönchengladbach, and next face SV Werder Bremen away on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:01:02.189Z"
+    },
+    "ligue_1|Angers SCO|2026-12-07": {
+      "text": "Angers SCO sit 17th of 18 in Ligue 1 with 8 points, a goal difference of -18, and a record of 2 wins, 2 draws, and 9 losses. They have lost each of their last five matches and next face RC Strasbourg Alsace on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:03.123Z"
+    },
+    "ligue_1|Paris Saint-Germain FC|2026-12-07": {
+      "text": "Paris Saint-Germain FC sit first in Ligue 1 with 32 points from a record of 10 wins, 2 draws and 1 loss, and a goal difference of +17. They have won each of their last five matches, most recently 2-0 away to Toulouse FC, and next face Paris FC on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:01:03.890Z"
+    },
+    "ligue_1|Le Havre AC|2026-12-07": {
+      "text": "Le Havre AC sit 18th of 18 in Ligue 1 with 5 points, a goal difference of -16, and a record of 1W 2D 10L. Their last five results were four losses followed by a 1-0 away win against Racing Club de Lens, and they next face Le Mans FC at home on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:04.722Z"
+    },
+    "primeira_liga|Maritimo|2026-12-07": {
+      "text": "Maritimo sit 17th of 18 in the Primeira Liga with 8 points from a record of 2 wins, 2 draws and 8 losses, and a goal difference of -14. They have lost each of their last five matches, most recently 2-3 away to Sporting CP, and next face Rio Ave at home on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:05.850Z"
+    },
+    "primeira_liga|Benfica|2026-12-07": {
+      "text": "Benfica sit second of 18 in the Primeira Liga with 34 points, a goal difference of +28, and a record of 11 wins, 1 draw, and 1 loss. They have won each of their last five matches, most recently 4-0 away to C.D. Nacional, and next face Braga on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:01:07.064Z"
+    },
+    "primeira_liga|Estoril|2026-12-07": {
+      "text": "Estoril sit 18th of 18 in the Primeira Liga with 3 points, a goal difference of -17, and a record of 0W 3D 9L. Their last five results were four losses and a 0-0 home draw with Vitória de Guimaraes, ahead of their fixture against Santa Clara on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:07.884Z"
+    },
+    "eredivisie|PSV Eindhoven|2026-12-07": {
+      "text": "PSV Eindhoven sit first in the Eredivisie with 35 points from 11 wins, 2 draws and 2 losses, and a goal difference of +33. They have won each of their last five matches, most recently 2-1 away to AZ Alkmaar, ahead of their home fixture against Telstar on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:01:08.683Z"
+    },
+    "eredivisie|Heerenveen|2026-12-07": {
+      "text": "Heerenveen sit fourth in the 18-team Eredivisie with 30 points, a goal difference of +12, and a record of 9 wins, 3 draws, and 3 losses. They have won each of their last five matches and next face Go Ahead Eagles at home on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:01:09.847Z"
+    },
+    "eredivisie|ADO Den Haag|2026-12-07": {
+      "text": "ADO Den Haag sit 17th of 18 in the Eredivisie with 9 points, a goal difference of -13 and a record of 2W 3D 9L. Their last five results were a 2-3 home loss to Heerenveen, a 0-1 away loss to PEC Zwolle, a 3-1 home win over Sparta Rotterdam, a 0-3 away loss to Ajax Amsterdam and a 3-4 home loss to FC Utrecht, with Willem II next on 2026-12-13.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:10.806Z"
+    },
+    "belgian_pro_league|Union St.-Gilloise|2026-12-07": {
+      "text": "Union St.-Gilloise sit first in the 18-team Belgian Pro League with 35 points and a goal difference of +26, having recorded 11 wins and 2 draws with no losses. Their last five results were all wins, most recently a 3-1 home victory over KAA Gent, and their next fixture is away to KV Mechelen on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:01:11.794Z"
+    },
+    "belgian_pro_league|KVC Westerlo|2026-12-07": {
+      "text": "KVC Westerlo sit 11th of 18 in the Belgian Pro League with 14 points, a goal difference of -7 and a record of 4W 2D 7L. Their last five results were a 4-4 home draw with Waasland-Beveren, a 1-4 away loss to Anderlecht, a 1-5 home loss to Royal Charleroi SC, a 0-1 away loss to Cercle Brugge KSV and a 0-2 home loss to RAAL La Louvière, ahead of a 2026-12-13 fixture at Club Brugge.",
+      "kind": "cold",
+      "generated_at": "2026-12-07T17:01:13.016Z"
+    },
+    "belgian_pro_league|Cercle Brugge KSV|2026-12-07": {
+      "text": "Cercle Brugge KSV sit ninth in the 18-team Belgian Pro League with 15 points, a goal difference of -5, and a record of 4W 3D 6L. They have won their last four matches, most recently 3-1 at home to KV Mechelen, ahead of their away fixture against Waasland-Beveren on 2026-12-12.",
+      "kind": "hot",
+      "generated_at": "2026-12-07T17:01:14.247Z"
     }
   }
 }
