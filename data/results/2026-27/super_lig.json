@@ -1506,7 +1506,13 @@
       "date": "2026-12-07",
       "team1": "Kasimpasa",
       "team2": "Goztepe",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-11",

@@ -1428,7 +1428,13 @@
       "date": "2026-12-07",
       "team1": "Alverca",
       "team2": "Moreirense",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-11",
