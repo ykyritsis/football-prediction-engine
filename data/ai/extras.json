@@ -3867,6 +3867,42 @@
     "conference_league|2026-12-17|Pafos|Heart of Midlothian": {
       "text": "Pafos's home win over Slavia Prague and Hearts' five-match winless run drive the lean toward a Pafos victory.",
       "generated_at": "2026-12-07T17:00:49.347Z"
+    },
+    "serie_a|2026-12-18|Frosinone Calcio|SS Lazio": {
+      "text": "Lazio's stronger recent form, with three wins and two draws, drives the lean toward an away win over inconsistent Frosinone.",
+      "generated_at": "2026-12-08T05:42:56.419Z"
+    },
+    "serie_a|2026-12-18|US Lecce|FC Internazionale Milano": {
+      "text": "Inter's strong scoring form against Lecce's leaky defense drives the away-win lean.",
+      "generated_at": "2026-12-08T05:42:57.637Z"
+    },
+    "bundesliga|2026-12-18|FC Bayern München|SV Werder Bremen": {
+      "text": "Bayern's strong home form and Werder Bremen's recent away losses drive the lean toward a home win.",
+      "generated_at": "2026-12-08T05:42:58.274Z"
+    },
+    "eredivisie|2026-12-18|Telstar|Willem II": {
+      "text": "Telstar's home advantage and scoring form drive the lean toward a win, despite Willem II's recent upset over Feyenoord.",
+      "generated_at": "2026-12-08T05:42:58.985Z"
+    },
+    "belgian_pro_league|2026-12-18|Antwerp|OH Leuven": {
+      "text": "Antwerp's home advantage and stronger overall record drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-08T05:43:00.117Z"
+    },
+    "super_lig|2026-12-18|Amed SFK|Goztepe": {
+      "text": "Amed SFK's home wins and scoring form, plus Goztepe's recent away inconsistency, lean the forecast toward a home victory.",
+      "generated_at": "2026-12-08T05:43:00.763Z"
+    },
+    "super_lig|2026-12-18|Kasimpasa|Fenerbahce": {
+      "text": "Fenerbahce's stronger recent form and higher scoring output drive the lean toward an away win at Kasimpasa.",
+      "generated_at": "2026-12-08T05:43:01.607Z"
+    },
+    "conference_league|2026-12-17|Panathinaikos|Brighton & Hove Albion FC": {
+      "text": "Brighton's stronger overall form and Panathinaikos's recent defensive lapses, including a 0-4 loss, drive the away-win lean.",
+      "generated_at": "2026-12-08T05:43:02.727Z"
+    },
+    "conference_league|2026-12-17|Red Star Belgrade|Trabzonspor": {
+      "text": "Trabzonspor's five-match winning run drives the lean toward an away win.",
+      "generated_at": "2026-12-08T05:43:03.892Z"
     }
   },
   "storylines": {
@@ -6494,6 +6530,126 @@
       "text": "Cercle Brugge KSV sit ninth in the 18-team Belgian Pro League with 15 points, a goal difference of -5, and a record of 4W 3D 6L. They have won their last four matches, most recently 3-1 at home to KV Mechelen, ahead of their away fixture against Waasland-Beveren on 2026-12-12.",
       "kind": "hot",
       "generated_at": "2026-12-07T17:01:14.247Z"
+    },
+    "super_lig|Gaziantep FK|2026-12-07": {
+      "text": "Gaziantep FK sit 17th of 18 in the Süper Lig with 8 points, a goal difference of -14, and a record of 2W 2D 10L. They have lost each of their last five matches, most recently 0-2 away to Konyaspor on 2026-12-05, and next face Besiktas at home on 2026-12-14.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:04.974Z"
+    },
+    "super_lig|Trabzonspor|2026-12-07": {
+      "text": "Trabzonspor sit second in the 18-team Süper Lig with 34 points and a goal difference of +23 from a record of 11 wins, 1 draw and 2 losses. They have won each of their last five matches, most recently 3-0 at home against Çorum FK, and next face Fenerbahce on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:06.514Z"
+    },
+    "super_lig|Eyupspor|2026-12-07": {
+      "text": "Eyupspor sit 18th of 18 in the Süper Lig with 4 points, a goal difference of -32, and a record of 1W 1D 12L. Their last five results were four losses followed by a 0-0 draw at Genclerbirligi, and they next face Galatasaray on 2026-12-12.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:07.868Z"
+    },
+    "chance_liga|FC Zlin|2026-12-07": {
+      "text": "FC Zlin sits 16th of 16 in the Chance Liga with 1 point, a goal difference of -11, and a record of 0W 1D 8L. Their last five results were four losses followed by a 1-1 draw away to Jablonec, and they next face Viktoria Plzen on 2026-12-14.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:09.188Z"
+    },
+    "chance_liga|Slavia Prague|2026-12-07": {
+      "text": "Slavia Prague sit first in the Chance Liga with 23 points from a record of 7 wins, 2 draws and 0 losses, and a goal difference of +19. Their last five results include a 2-2 draw at home to Bohemians Prague 1905 followed by four straight wins, and they next face FC Slovan Liberec at home on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:10.468Z"
+    },
+    "chance_liga|FC Slovan Liberec|2026-12-07": {
+      "text": "FC Slovan Liberec are second in the Chance Liga with 20 points from a 6W 2D 1L record and a goal difference of +9. Their last five results were four wins and a draw, most recently a 0-0 away draw against SK Artis Brno, ahead of their next fixture away to Slavia Prague on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:12.228Z"
+    },
+    "champions_league|Slovan Bratislava|2026-12-07": {
+      "text": "Slovan Bratislava sit 36th of 36 in the Champions League with 0 points and a goal difference of -18 after a record of 0W 0D 5L. Their last five results were all defeats, most recently a 0-2 home loss to Real Betis Balompié, and they next face Shakhtar Donetsk at home on 2026-12-09.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:13.214Z"
+    },
+    "champions_league|FC Barcelona|2026-12-07": {
+      "text": "FC Barcelona sit fourth of 36 in the Champions League on 12 points with a goal difference of +11 and a record of four wins, no draws and one loss. They have won each of their last five matches, most recently 4-1 at home against RC Celta de Vigo, and next face Manchester City FC on 2026-12-08.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:14.242Z"
+    },
+    "champions_league|Paris Saint-Germain FC|2026-12-07": {
+      "text": "Paris Saint-Germain FC sit second of 36 in the Champions League with 13 points, a goal difference of +15, and a record of four wins and one draw. Their last five results were a 1-0 home win over ES Troyes AC, a 3-2 away win at OGC Nice, a 2-2 home draw with AS Roma, a 2-0 home win over FC Lorient, and a 2-0 away win at Toulouse FC, ahead of their 2026-12-08 fixture at Aston Villa FC.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:15.222Z"
+    },
+    "europa_league|Ararat-Armenia|2026-12-07": {
+      "text": "Ararat-Armenia sit 36th of 36 in the Europa League with 0 points and a goal difference of -12 after a record of 0W 0D 5L. The team has lost each of its last five matches, most recently 0-2 away to RB Salzburg, and next faces NEC Nijmegen at home on 2026-12-10.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:16.515Z"
+    },
+    "europa_league|Bayer 04 Leverkusen|2026-12-07": {
+      "text": "Bayer 04 Leverkusen sit fourth of 36 in the Europa League with 12 points and a goal difference of +9, having recorded 4 wins and 1 loss. The team has won each of its last five matches and next faces Besiktas on 2026-12-10.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:17.674Z"
+    },
+    "europa_league|Real Sociedad de Fútbol|2026-12-07": {
+      "text": "Real Sociedad de Fútbol sits 27th of 36 in the Europa League with 5 points and a goal difference of +4, having recorded 1 win, 2 draws and 2 losses. The team has lost each of its last five matches and next faces Torreense on 2026-12-10.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:18.884Z"
+    },
+    "conference_league|Trabzonspor|2026-12-07": {
+      "text": "Trabzonspor sit 8th of 36 in the Conference League with 9 points, a goal difference of +4 and a record of 3 wins, 0 draws and 1 loss. They have won each of their last five matches, most recently 3-0 at home against Çorum FK, and next face Jablonec on 2026-12-10.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:20.291Z"
+    },
+    "conference_league|KuPS Kuopio|2026-12-07": {
+      "text": "KuPS Kuopio sit 36th of 36 in the Conference League with 1 point, a goal difference of -8, and a record of 0W 1D 3L. Their last five results were a 0-1 loss away to Lech Poznan, a 2-4 loss at home to Trabzonspor, a 0-2 loss away to Borac Banja Luka, a 0-0 draw at home to KAA Gent, and a 0-4 loss away to Braga, ahead of their next fixture against CSKA Sofia on 2026-12-10.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:21.922Z"
+    },
+    "conference_league|Getafe CF|2026-12-07": {
+      "text": "Getafe CF sits 34th of 36 in the Conference League with 1 point and a goal difference of -5, having recorded 0 wins, 1 draw and 3 losses. The team's last five results were four losses and a draw, and its next fixture is against Inter D'Escaldes on 2026-12-10.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:22.934Z"
+    },
+    "club_world_cup|Urawa Red Diamonds|2026-12-07": {
+      "text": "Urawa Red Diamonds sit 31st of 32 in the Club World Cup standings with 0 points and a goal difference of +0. Their last five results were all losses: 0-3 vs Manchester City FC, 2-4 vs Al Ahly, 1-3 vs River Plate, 1-2 vs FC Internazionale Milano, and 0-4 vs Monterrey.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:23.776Z"
+    },
+    "club_world_cup|Ulsan HD|2026-12-07": {
+      "text": "Ulsan HD sits 30th of 32 in the Club World Cup standings with 0 points and a goal difference of +0. The team has lost each of its last five matches, most recently 0-1 away to Borussia Dortmund.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:24.647Z"
+    },
+    "club_world_cup|Seattle Sounders FC|2026-12-07": {
+      "text": "Seattle Sounders FC sits 29th of 32 in the Club World Cup standings with 0 points and a goal difference of +0. The team's last five results were all losses: 0-1 vs Al Ahly, 1-2 vs Botafogo, 1-3 vs Club Atlético de Madrid, and 0-2 vs Paris Saint-Germain FC.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:25.413Z"
+    },
+    "world_cup|England|2026-12-07": {
+      "text": "England sit second of 48 with 9 points and a goal difference of +3, having recorded 3 wins and 1 loss. Their last five results were all wins, most recently a 3-2 away victory over Spain on 2026-11-15.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:26.827Z"
+    },
+    "world_cup|Argentina|2026-12-07": {
+      "text": "Argentina sit third of 48 with 6 points and a goal difference of +2, having won both of their matches so far. Their last five results were all wins, most recently a 2-1 victory away to England on 2026-07-15.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:28.145Z"
+    },
+    "world_cup|Türkiye|2026-12-07": {
+      "text": "Türkiye sits 35th of 48 with 0 points and a goal difference of +0, having recorded 0W 0D 0L. The team's last five results were all losses: 1-4 vs Italy, 0-3 vs Belgium, 1-3 vs Italy, 1-2 vs Belgium, and 1-2 vs France.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:29.317Z"
+    },
+    "european_championship|Türkiye|2026-12-07": {
+      "text": "Türkiye sits 23rd of 24 in the European Championship standings with 0 points and a goal difference of +0. The team has lost each of its last five matches, most recently 1-2 away to France on 2026-11-15.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:30.091Z"
+    },
+    "european_championship|Serbia|2026-12-07": {
+      "text": "Serbia sits 18th of 24 in the European Championship with 0 points and a goal difference of +0. The team has lost each of its last five matches, most recently 0-1 away to Greece.",
+      "kind": "cold",
+      "generated_at": "2026-12-08T05:43:31.421Z"
+    },
+    "european_championship|England|2026-12-07": {
+      "text": "England have won each of their last five matches, most recently a 3-2 away victory over Spain on 2026-11-15. The team sits 7th of 24 in the European Championship table with 0 points, a goal difference of +0, and a record of 0W 0D 0L.",
+      "kind": "hot",
+      "generated_at": "2026-12-08T05:43:32.391Z"
     }
   }
 }

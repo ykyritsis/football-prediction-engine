@@ -4693,5 +4693,65 @@
     "text": "SK Brann host Braga in the Conference League on 2026-12-10. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-10",
     "generated_at": "2026-12-07T17:00:45.092Z"
+  },
+  "serie_a|2026-12-18|Frosinone Calcio|SS Lazio": {
+    "text": "Serie A fixture on 2026-12-18 sees Frosinone Calcio host SS Lazio. The statistical model forecasts a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-08T05:42:56.008Z"
+  },
+  "serie_a|2026-12-18|US Lecce|FC Internazionale Milano": {
+    "text": "Serie A fixture on 2026-12-18 sees US Lecce host FC Internazionale Milano. The statistical model's forecast for this match is a 0-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-08T05:42:56.685Z"
+  },
+  "bundesliga|2026-12-18|FC Bayern München|SV Werder Bremen": {
+    "text": "FC Bayern München host SV Werder Bremen in the Bundesliga on 2026-12-18. The statistical model's forecast for this match is a 2-0 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-08T05:42:57.476Z"
+  },
+  "eredivisie|2026-12-18|Telstar|Willem II": {
+    "text": "Telstar host Willem II in the Eredivisie on 2026-12-18. The statistical model forecasts a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-08T05:42:58.515Z"
+  },
+  "belgian_pro_league|2026-12-18|Antwerp|OH Leuven": {
+    "text": "Antwerp host OH Leuven in the Belgian Pro League on 2026-12-18. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-08T05:42:59.795Z"
+  },
+  "super_lig|2026-12-18|Amed SFK|Goztepe": {
+    "text": "Amed SFK host Goztepe in the Süper Lig on 2026-12-18. The statistical model forecasts a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-08T05:43:00.979Z"
+  },
+  "super_lig|2026-12-18|Kasimpasa|Fenerbahce": {
+    "text": "Kasimpasa host Fenerbahce in the Süper Lig on 2026-12-18. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-18",
+    "generated_at": "2026-12-08T05:43:02.404Z"
+  },
+  "conference_league|2026-12-10|Trabzonspor|Jablonec": {
+    "text": "Trabzonspor host Jablonec in the Conference League on 2026-12-10. The statistical model forecasts a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-10",
+    "generated_at": "2026-12-08T05:43:03.672Z"
+  },
+  "conference_league|2026-12-17|Ajax Amsterdam|Getafe CF": {
+    "text": "Ajax Amsterdam host Getafe CF in the Conference League on 2026-12-17. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-08T05:43:04.345Z"
+  },
+  "conference_league|2026-12-17|AS Monaco FC|Lincoln Red Imps": {
+    "text": "AS Monaco FC host Lincoln Red Imps in the Conference League on 2026-12-17. The statistical model forecasts a 4-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-08T05:43:04.953Z"
+  },
+  "conference_league|2026-12-17|Atalanta BC|Mjällby AIF": {
+    "text": "Atalanta BC host Mjällby AIF in the Conference League on 2026-12-17. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-08T05:43:06.183Z"
+  },
+  "conference_league|2026-12-17|Borac Banja Luka|Riga FC": {
+    "text": "Borac Banja Luka host Riga FC in the Conference League on 2026-12-17. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-08T05:43:07.472Z"
   }
 }
