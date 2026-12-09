@@ -4873,5 +4873,65 @@
     "text": "Valencia CF host RCD Espanyol de Barcelona in La Liga on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2026-12-19",
     "generated_at": "2026-12-09T02:37:14.284Z"
+  },
+  "la_liga|2026-12-19|CA Osasuna|Villarreal CF": {
+    "text": "La Liga's CA Osasuna host Villarreal CF on 2026-12-19. The statistical model forecasts a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:52.017Z"
+  },
+  "la_liga|2026-12-19|FC Barcelona|Real Sociedad de Fútbol": {
+    "text": "La Liga's FC Barcelona host Real Sociedad de Fútbol on 2026-12-19. The statistical model's forecast for this match is a 4-0 scoreline.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:52.770Z"
+  },
+  "serie_a|2026-12-19|US Sassuolo Calcio|Parma Calcio 1913": {
+    "text": "Serie A fixture on 2026-12-19 sees US Sassuolo Calcio host Parma Calcio 1913. The statistical model forecasts a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:53.538Z"
+  },
+  "serie_a|2026-12-19|AC Milan|Como 1907": {
+    "text": "AC Milan host Como 1907 in Serie A on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:54.241Z"
+  },
+  "serie_a|2026-12-19|AS Roma|Juventus FC": {
+    "text": "Serie A fixtures on 2026-12-19 include AS Roma hosting Juventus FC. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:54.978Z"
+  },
+  "bundesliga|2026-12-19|FC Schalke 04|Borussia Mönchengladbach": {
+    "text": "FC Schalke 04 host Borussia Mönchengladbach in the Bundesliga on 2026-12-19. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:55.591Z"
+  },
+  "bundesliga|2026-12-19|FC Bayern München|SV Werder Bremen": {
+    "text": "FC Bayern München host SV Werder Bremen in the Bundesliga on 2026-12-19. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:56.357Z"
+  },
+  "bundesliga|2026-12-19|SV 07 Elversberg|Hamburger SV": {
+    "text": "SV 07 Elversberg host Hamburger SV in the Bundesliga on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:57.112Z"
+  },
+  "bundesliga|2026-12-19|Bayer 04 Leverkusen|Eintracht Frankfurt": {
+    "text": "Bayer 04 Leverkusen host Eintracht Frankfurt in the Bundesliga on 2026-12-19. The statistical model forecasts a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:57.716Z"
+  },
+  "bundesliga|2026-12-19|SC Freiburg|VfB Stuttgart": {
+    "text": "SC Freiburg host VfB Stuttgart in the Bundesliga on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:58.435Z"
+  },
+  "bundesliga|2026-12-19|RB Leipzig|Borussia Dortmund": {
+    "text": "RB Leipzig host Borussia Dortmund in the Bundesliga on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:59.045Z"
+  },
+  "bundesliga|2026-12-19|1. FSV Mainz 05|1. FC Köln": {
+    "text": "1. FSV Mainz 05 host 1. FC Köln in the Bundesliga on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T18:58:59.701Z"
   }
 }
