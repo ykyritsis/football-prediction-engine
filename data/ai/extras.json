@@ -3903,6 +3903,70 @@
     "conference_league|2026-12-17|Red Star Belgrade|Trabzonspor": {
       "text": "Trabzonspor's five-match winning run drives the lean toward an away win.",
       "generated_at": "2026-12-08T05:43:03.892Z"
+    },
+    "premier_league|2026-12-19|Leeds United FC|Fulham FC": {
+      "text": "Leeds' strong recent home form and winning run drives the lean toward a home win.",
+      "generated_at": "2026-12-09T02:36:59.263Z"
+    },
+    "premier_league|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC": {
+      "text": "Brighton's home advantage and Ipswich's poor recent form drive the lean toward a Brighton win.",
+      "generated_at": "2026-12-09T02:37:00.646Z"
+    },
+    "premier_league|2026-12-19|Nottingham Forest FC|Everton FC": {
+      "text": "Nottingham Forest's strong home form, including wins over Manchester City and Chelsea, drives the lean toward a home victory.",
+      "generated_at": "2026-12-09T02:37:01.802Z"
+    },
+    "premier_league|2026-12-19|Brentford FC|Newcastle United FC": {
+      "text": "Brentford's strong home form, including wins and draws against top sides, drives the lean toward a home win.",
+      "generated_at": "2026-12-09T02:37:02.927Z"
+    },
+    "premier_league|2026-12-19|Manchester City FC|Hull City AFC": {
+      "text": "Manchester City's home advantage and stronger overall form drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-09T02:37:04.257Z"
+    },
+    "premier_league|2026-12-19|Sunderland AFC|Crystal Palace FC": {
+      "text": "Sunderland's recent wins and Crystal Palace's five-match winless run drive the lean toward a narrow home victory.",
+      "generated_at": "2026-12-09T02:37:05.865Z"
+    },
+    "premier_league|2026-12-19|AFC Bournemouth|Coventry City FC": {
+      "text": "Bournemouth's strong recent home form and Coventry's away struggles drive the lean toward a home win.",
+      "generated_at": "2026-12-09T02:37:07.127Z"
+    },
+    "premier_league|2026-12-19|Arsenal FC|Manchester United FC": {
+      "text": "Arsenal's solid recent form and home advantage drive the lean toward a win over a struggling Manchester United side.",
+      "generated_at": "2026-12-09T02:37:09.272Z"
+    },
+    "premier_league|2026-12-19|Liverpool FC|Tottenham Hotspur FC": {
+      "text": "Liverpool's strong home form and superior recent results drive the forecast lean toward a home win.",
+      "generated_at": "2026-12-09T02:37:10.252Z"
+    },
+    "premier_league|2026-12-19|Chelsea FC|Aston Villa FC": {
+      "text": "Chelsea's back-to-back home wins, including a 3-0 over Liverpool, drive the lean for a home victory.",
+      "generated_at": "2026-12-09T02:37:11.587Z"
+    },
+    "la_liga|2026-12-19|Sevilla FC|Real Racing Club de Santander": {
+      "text": "Sevilla's strong recent form, including two straight wins and a 6-1 home victory, drives the lean toward a home win.",
+      "generated_at": "2026-12-09T02:37:12.921Z"
+    },
+    "la_liga|2026-12-19|Valencia CF|RCD Espanyol de Barcelona": {
+      "text": "Valencia's strong recent form, including three wins in five, drives the lean toward a narrow home victory.",
+      "generated_at": "2026-12-09T02:37:14.293Z"
+    },
+    "la_liga|2026-12-19|CA Osasuna|Villarreal CF": {
+      "text": "Villarreal's stronger recent form, with three wins in their last five, drives the lean toward an away win at Osasuna.",
+      "generated_at": "2026-12-09T02:37:15.657Z"
+    },
+    "la_liga|2026-12-19|FC Barcelona|Real Sociedad de Fútbol": {
+      "text": "Barcelona's five straight wins and Real Sociedad's four straight losses drive the lean toward a Barcelona victory.",
+      "generated_at": "2026-12-09T02:37:16.899Z"
+    },
+    "serie_a|2026-12-19|US Sassuolo Calcio|Parma Calcio 1913": {
+      "text": "Sassuolo's home draw against Napoli and Parma's five-game losing run drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-09T02:37:18.085Z"
+    },
+    "serie_a|2026-12-19|AC Milan|Como 1907": {
+      "text": "AC Milan's five-match winning run, including a win over Inter, drives the lean toward a narrow home victory.",
+      "generated_at": "2026-12-09T02:37:19.373Z"
     }
   },
   "storylines": {
@@ -6725,6 +6789,11 @@
       "text": "Guyana sit first of 37 in the Concacaf Nations League with 18 points, a goal difference of +22 and a record of six wins from six. Their last five results were wins over the Cayman Islands, Dominica twice, the Cayman Islands again and Puerto Rico.",
       "kind": "hot",
       "generated_at": "2026-12-08T16:44:36.192Z"
+    },
+    "champions_league|Sabah FK|2026-12-07": {
+      "text": "Sabah FK sit 34th of 36 in the Champions League with 3 points, a goal difference of -11, and a record of 1 win, 0 draws, and 5 losses. Their last five results were a 2-0 home win over Slavia Prague, followed by a 1-2 home loss to Borussia Dortmund, a 1-4 away loss to Viking FK, a 1-4 home loss to FC Barcelona, and a 2-4 away loss to Villarreal CF, with SSC Napoli next at home on 2027-01-20.",
+      "kind": "cold",
+      "generated_at": "2026-12-09T02:37:20.463Z"
     }
   }
 }

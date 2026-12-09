@@ -4813,5 +4813,65 @@
     "text": "Pafos host Heart of Midlothian in the Conference League on 2026-12-17. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-17",
     "generated_at": "2026-12-08T16:44:32.015Z"
+  },
+  "premier_league|2026-12-19|Leeds United FC|Fulham FC": {
+    "text": "Leeds United FC host Fulham FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:36:59.244Z"
+  },
+  "premier_league|2026-12-19|Brighton & Hove Albion FC|Ipswich Town FC": {
+    "text": "Brighton & Hove Albion FC host Ipswich Town FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:00.756Z"
+  },
+  "premier_league|2026-12-19|Nottingham Forest FC|Everton FC": {
+    "text": "Nottingham Forest FC host Everton FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:02.082Z"
+  },
+  "premier_league|2026-12-19|Brentford FC|Newcastle United FC": {
+    "text": "Brentford FC host Newcastle United FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:02.923Z"
+  },
+  "premier_league|2026-12-19|Manchester City FC|Hull City AFC": {
+    "text": "Manchester City FC host Hull City AFC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:04.443Z"
+  },
+  "premier_league|2026-12-19|Sunderland AFC|Crystal Palace FC": {
+    "text": "Sunderland AFC host Crystal Palace FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:05.883Z"
+  },
+  "premier_league|2026-12-19|AFC Bournemouth|Coventry City FC": {
+    "text": "AFC Bournemouth host Coventry City FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:07.005Z"
+  },
+  "premier_league|2026-12-19|Arsenal FC|Manchester United FC": {
+    "text": "Arsenal FC host Manchester United FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:09.267Z"
+  },
+  "premier_league|2026-12-19|Liverpool FC|Tottenham Hotspur FC": {
+    "text": "Liverpool FC host Tottenham Hotspur FC in the Premier League on 2026-12-19. A statistical model forecasts a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:10.216Z"
+  },
+  "premier_league|2026-12-19|Chelsea FC|Aston Villa FC": {
+    "text": "Chelsea FC host Aston Villa FC in the Premier League on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:11.544Z"
+  },
+  "la_liga|2026-12-19|Sevilla FC|Real Racing Club de Santander": {
+    "text": "Sevilla FC host Real Racing Club de Santander in La Liga on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:12.987Z"
+  },
+  "la_liga|2026-12-19|Valencia CF|RCD Espanyol de Barcelona": {
+    "text": "Valencia CF host RCD Espanyol de Barcelona in La Liga on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-09T02:37:14.284Z"
   }
 }
