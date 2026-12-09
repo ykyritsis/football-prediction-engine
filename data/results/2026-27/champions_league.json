@@ -1086,55 +1086,109 @@
       "date": "2026-12-08",
       "team1": "AEK Athens",
       "team2": "Galatasaray",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "AS Roma",
       "team2": "Sporting CP",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "Aston Villa FC",
       "team2": "Paris Saint-Germain FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "FC Barcelona",
       "team2": "Manchester City FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "FC Bayern München",
       "team2": "Slavia Prague",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          5
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "Manchester United FC",
       "team2": "RB Leipzig",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "SSC Napoli",
       "team2": "Club Brugge",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "Viking FK",
       "team2": "Feyenoord Rotterdam",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-08",
       "team1": "Villarreal CF",
       "team2": "Sabah FK",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-09",
