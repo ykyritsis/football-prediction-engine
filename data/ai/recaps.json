@@ -2398,5 +2398,15 @@
     "text": "Recent Süper Lig results included several draws: Amed SFK 1-1 Alanyaspor, Istanbul Basaksehir 2-2 Fenerbahce, Erzurum BB 2-2 Kocaelispor, Genclerbirligi 0-0 Eyupspor, and Kasimpasa 1-1 Goztepe. The biggest margin was Besiktas 6-2 Samsunspor. Other results were Galatasaray 3-2 Caykur Rizespor, Konyaspor 2-0 Gaziantep FK, and Trabzonspor 3-0 Çorum FK.",
     "name": "Süper Lig",
     "generated_at": "2026-12-10T06:54:02.268Z"
+  },
+  "conference_league|2026-12-10": {
+    "text": "In recent Conference League results, Atalanta BC recorded the biggest margin with a 6-1 win at Riga FC, while FC Midtjylland also won comfortably 4-0 at Lincoln Red Imps. The only draw was F.C. København 1-1 FC Lugano. Other results included Getafe CF 4-1 Inter D'Escaldes, CSU Craiova 3-0 at Kairat Almaty, and SC Freiburg 2-1 Panathinaikos.",
+    "name": "Conference League",
+    "generated_at": "2026-12-10T20:54:07.604Z"
+  },
+  "europa_league|2026-12-10": {
+    "text": "Hapoel Be'er's 1-5 defeat to Juventus FC was the biggest margin of the recent Europa League results. There were three draws: Jagiellonia Bialystok 2-2 Crystal Palace FC, NK Celje 1-1 Olympiacos, and Olympique de Marseille 1-1 RC Celta de Vigo.",
+    "name": "Europa League",
+    "generated_at": "2026-12-10T20:54:08.273Z"
   }
 }

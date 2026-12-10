@@ -1104,19 +1104,37 @@
       "date": "2026-12-10",
       "team1": "Anderlecht",
       "team2": "TSG 1899 Hoffenheim",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Ararat-Armenia",
       "team2": "NEC Nijmegen",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "AZ Alkmaar",
       "team2": "SK Sturm Graz",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1134,13 +1152,25 @@
       "date": "2026-12-10",
       "team1": "Hapoel Be'er",
       "team2": "Juventus FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          5
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Jagiellonia Bialystok",
       "team2": "Crystal Palace FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1158,13 +1188,25 @@
       "date": "2026-12-10",
       "team1": "NK Celje",
       "team2": "Olympiacos",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Olympique de Marseille",
       "team2": "RC Celta de Vigo",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1176,7 +1218,13 @@
       "date": "2026-12-10",
       "team1": "Omonia Nicosia",
       "team2": "Celtic",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1194,7 +1242,13 @@
       "date": "2026-12-10",
       "team1": "Stade Rennais FC 1901",
       "team2": "Dinamo Zagreb",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2027-01-21",

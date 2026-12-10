@@ -4095,6 +4095,70 @@
     "serie_a|2026-12-20|US Sassuolo Calcio|Parma Calcio 1913": {
       "text": "Sassuolo's home draw with Napoli and Parma's five-game losing run drive the lean to a narrow home win.",
       "generated_at": "2026-12-10T06:54:06.200Z"
+    },
+    "serie_a|2026-12-20|AS Roma|Juventus FC": {
+      "text": "Roma's strong recent form, including four wins in five, drives the lean toward a home win.",
+      "generated_at": "2026-12-10T20:54:07.311Z"
+    },
+    "serie_a|2026-12-20|Frosinone Calcio|SS Lazio": {
+      "text": "Lazio's stronger recent form, with three wins and two draws, drives the lean toward an away win at Frosinone.",
+      "generated_at": "2026-12-10T20:54:07.893Z"
+    },
+    "serie_a|2026-12-20|Atalanta BC|SSC Napoli": {
+      "text": "Atalanta's stronger recent form and home advantage drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-10T20:54:08.450Z"
+    },
+    "serie_a|2026-12-20|ACF Fiorentina|Bologna FC 1909": {
+      "text": "Bologna's strong recent form, including a win over Roma, outweighs Fiorentina's inconsistency and drives the lean toward an away win.",
+      "generated_at": "2026-12-10T20:54:09.155Z"
+    },
+    "serie_a|2026-12-20|Genoa CFC|Udinese Calcio": {
+      "text": "Genoa's stronger recent form and home advantage drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-10T20:54:09.696Z"
+    },
+    "serie_a|2026-12-20|US Lecce|FC Internazionale Milano": {
+      "text": "Inter's strong recent scoring form against Lecce's struggles, including home losses, drives the away-win lean.",
+      "generated_at": "2026-12-10T20:54:10.418Z"
+    },
+    "serie_a|2026-12-20|Torino FC|Cagliari Calcio": {
+      "text": "Torino's home advantage and Cagliari's four losses in their last five matches drive the lean toward a Torino win.",
+      "generated_at": "2026-12-10T20:54:11.079Z"
+    },
+    "serie_a|2026-12-20|Venezia FC|AC Monza": {
+      "text": "AC Monza's stronger away win probability and recent 2-0 home win over Como drive the lean toward an away victory.",
+      "generated_at": "2026-12-10T20:54:11.705Z"
+    },
+    "bundesliga|2026-12-20|SC Freiburg|VfB Stuttgart": {
+      "text": "Freiburg's strong recent form and home advantage drive the lean toward a home win.",
+      "generated_at": "2026-12-10T20:54:12.237Z"
+    },
+    "bundesliga|2026-12-20|1. FC Union Berlin|TSG 1899 Hoffenheim": {
+      "text": "Hoffenheim's higher win probability and Union Berlin's five-match winless run drive the lean toward an away win.",
+      "generated_at": "2026-12-10T20:54:12.774Z"
+    },
+    "bundesliga|2026-12-20|FC Schalke 04|Borussia Mönchengladbach": {
+      "text": "Schalke's five-match winless run, including a 1-8 loss, favors a Gladbach away win.",
+      "generated_at": "2026-12-10T20:54:13.370Z"
+    },
+    "primeira_liga|2026-12-20|Alverca|Gil Vicente": {
+      "text": "Alverca's two straight wins and home form drive the lean, despite Gil Vicente's mixed recent results.",
+      "generated_at": "2026-12-10T20:54:13.993Z"
+    },
+    "primeira_liga|2026-12-20|Arouca|Casa Pia": {
+      "text": "Arouca's two home wins and Casa Pia's winless run of three draws and a loss drive the lean toward an Arouca victory.",
+      "generated_at": "2026-12-10T20:54:14.621Z"
+    },
+    "primeira_liga|2026-12-20|Braga|Académico de Viseu": {
+      "text": "Braga's strong home form and Académico de Viseu's three straight recent losses drive the lean toward a Braga win.",
+      "generated_at": "2026-12-10T20:54:15.153Z"
+    },
+    "primeira_liga|2026-12-20|C.D. Nacional|Moreirense": {
+      "text": "Nacional's strong home form, including three home wins in their last five, drives the lean toward a home victory.",
+      "generated_at": "2026-12-10T20:54:15.702Z"
+    },
+    "primeira_liga|2026-12-20|Estrela|Maritimo": {
+      "text": "Estrela's recent home win and draw give them the edge, while Maritimo's five straight losses drive the lean toward a home victory.",
+      "generated_at": "2026-12-10T20:54:16.308Z"
     }
   },
   "storylines": {
