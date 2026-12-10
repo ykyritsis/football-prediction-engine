@@ -2353,5 +2353,50 @@
     "text": "Recent Süper Lig results featured several draws, including Amed SFK 1-1 Alanyaspor, Istanbul Basaksehir 2-2 Fenerbahce, Erzurum BB 2-2 Kocaelispor, Genclerbirligi 0-0 Eyupspor, and Kasimpasa 1-1 Goztepe. The biggest margin was Besiktas 6-2 Samsunspor, while Trabzonspor beat Çorum FK 3-0 and Galatasaray edged Caykur Rizespor 3-2.",
     "name": "Süper Lig",
     "generated_at": "2026-12-09T02:37:12.717Z"
+  },
+  "bundesliga|2026-12-10": {
+    "text": "The biggest margin of the recent Bundesliga results came in SV 07 Elversberg's 5-2 win over VfB Stuttgart. The only draw was SC Freiburg's 1-1 result against TSG 1899 Hoffenheim.",
+    "name": "Bundesliga",
+    "generated_at": "2026-12-10T06:53:53.002Z"
+  },
+  "champions_league|2026-12-10": {
+    "text": "The biggest margin of the recent Champions League results was Lens's 4-0 win over Bodo/Glimt. There were several draws: AEK Athens 3-3 Galatasaray, AS Roma 0-0 Sporting CP, Aston Villa 1-1 Paris Saint-Germain, Manchester United 1-1 RB Leipzig, LASK Linz 2-2 Fenerbahce, PSV Eindhoven 1-1 Atlético de Madrid, and Real Betis 0-0 Como 1907.",
+    "name": "Champions League",
+    "generated_at": "2026-12-10T06:53:53.874Z"
+  },
+  "eredivisie|2026-12-10": {
+    "text": "Ajax Amsterdam recorded the biggest margin of the recent Eredivisie round with a 4-0 win over FC Utrecht, while Sparta Rotterdam suffered a 0-3 defeat to NEC Nijmegen. There were two draws: Telstar and FC Groningen finished 1-1, and Fortuna Sittard and PEC Zwolle played out a 0-0.",
+    "name": "Eredivisie",
+    "generated_at": "2026-12-10T06:53:54.705Z"
+  },
+  "la_liga|2026-12-10": {
+    "text": "Sevilla FC recorded the biggest margin of the recent La Liga results with a 6-1 win over Málaga CF, while Real Betis Balompié edged Club Atlético de Madrid 6-5. Draws came from Deportivo Alavés 2-2 RCD Espanyol de Barcelona and Athletic Club 1-1 Real Madrid CF.",
+    "name": "La Liga",
+    "generated_at": "2026-12-10T06:53:55.893Z"
+  },
+  "ligue_1|2026-12-10": {
+    "text": "Paris Saint-Germain beat Toulouse 2-0, while Lorient won by the same score at Strasbourg. The biggest margin was two goals, and there were draws between Lille and Auxerre (1-1) and Paris FC and Le Mans (0-0).",
+    "name": "Ligue 1",
+    "generated_at": "2026-12-10T06:53:57.045Z"
+  },
+  "premier_league|2026-12-10": {
+    "text": "Chelsea's 3-0 win over Liverpool was the biggest margin among the recent Premier League results. There were several draws, including Tottenham Hotspur 1-1 Fulham, Brentford 1-1 Manchester City, Aston Villa 3-3 Crystal Palace, Nottingham Forest 0-0 Brighton & Hove Albion, Everton 2-2 Fulham, and Tottenham Hotspur 1-1 Arsenal.",
+    "name": "Premier League",
+    "generated_at": "2026-12-10T06:53:58.300Z"
+  },
+  "primeira_liga|2026-12-10": {
+    "text": "Benfica's 4-0 win at C.D. Nacional was the biggest margin of the recent Primeira Liga round. Santa Clara 2-2 FC Porto, Estoril 0-0 Vitória de Guimaraes and Rio Ave 2-2 Casa Pia were the draws.",
+    "name": "Primeira Liga",
+    "generated_at": "2026-12-10T06:53:59.099Z"
+  },
+  "serie_a|2026-12-10": {
+    "text": "Juventus FC recorded the biggest margin of the recent Serie A results with a 4-0 win over Udinese Calcio. There were three draws: Frosinone Calcio and FC Internazionale Milano finished 4-4, while Genoa CFC and Torino FC drew 2-2 and SS Lazio and Atalanta BC also drew 2-2.",
+    "name": "Serie A",
+    "generated_at": "2026-12-10T06:54:00.591Z"
+  },
+  "super_lig|2026-12-10": {
+    "text": "Recent Süper Lig results included several draws: Amed SFK 1-1 Alanyaspor, Istanbul Basaksehir 2-2 Fenerbahce, Erzurum BB 2-2 Kocaelispor, Genclerbirligi 0-0 Eyupspor, and Kasimpasa 1-1 Goztepe. The biggest margin was Besiktas 6-2 Samsunspor. Other results were Galatasaray 3-2 Caykur Rizespor, Konyaspor 2-0 Gaziantep FK, and Trabzonspor 3-0 Çorum FK.",
+    "name": "Süper Lig",
+    "generated_at": "2026-12-10T06:54:02.268Z"
   }
 }

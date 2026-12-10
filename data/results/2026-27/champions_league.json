@@ -1194,55 +1194,109 @@
       "date": "2026-12-09",
       "team1": "Arsenal FC",
       "team2": "Real Madrid CF",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "Borussia Dortmund",
       "team2": "FC Internazionale Milano",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "LASK Linz",
       "team2": "Fenerbahce",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "Liverpool FC",
       "team2": "FC Porto",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "PSV Eindhoven",
       "team2": "Club Atlético de Madrid",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "Racing Club de Lens",
       "team2": "Bodo/Glimt",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "Real Betis Balompié",
       "team2": "Como 1907",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "Slovan Bratislava",
       "team2": "Shakhtar Donetsk",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-09",
       "team1": "VfB Stuttgart",
       "team2": "Lille OSC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2027-01-19",
