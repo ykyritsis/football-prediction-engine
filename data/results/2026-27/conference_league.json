@@ -888,7 +888,13 @@
       "date": "2026-12-10",
       "team1": "F.C. København",
       "team2": "FC Lugano",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -900,7 +906,13 @@
       "date": "2026-12-10",
       "team1": "Getafe CF",
       "team2": "Inter D'Escaldes",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -918,25 +930,49 @@
       "date": "2026-12-10",
       "team1": "Iberia 1999",
       "team2": "Red Star Belgrade",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Kairat Almaty",
       "team2": "CSU Craiova",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "KuPS Kuopio",
       "team2": "CSKA Sofia",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Lincoln Red Imps",
       "team2": "FC Midtjylland",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -948,13 +984,25 @@
       "date": "2026-12-10",
       "team1": "Riga FC",
       "team2": "Atalanta BC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          6
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "SC Freiburg",
       "team2": "Panathinaikos",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -966,13 +1014,25 @@
       "date": "2026-12-10",
       "team1": "SK Brann",
       "team2": "Braga",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Trabzonspor",
       "team2": "Jablonec",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-17",
