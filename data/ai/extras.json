@@ -4223,6 +4223,50 @@
     "belgian_pro_league|2026-12-19|Royal Charleroi SC|Racing Genk": {
       "text": "Charleroi's strong home scoring form, including 5-2 and 5-1 wins, drives the lean toward a home victory.",
       "generated_at": "2026-12-11T08:33:16.719Z"
+    },
+    "belgian_pro_league|2026-12-20|Standard Liege|Anderlecht": {
+      "text": "Standard Liege's strong recent home form, including a 3-1 win over Club Brugge, drives the lean toward a home victory.",
+      "generated_at": "2026-12-11T21:58:50.729Z"
+    },
+    "belgian_pro_league|2026-12-20|Sint-Truidense|KV Kortrijk": {
+      "text": "Sint-Truidense's strong home scoring and recent win drive the lean, while KV Kortrijk's winless, low-scoring run favors a home victory.",
+      "generated_at": "2026-12-11T21:58:51.397Z"
+    },
+    "belgian_pro_league|2026-12-20|Union St.-Gilloise|Club Brugge": {
+      "text": "Union St.-Gilloise's perfect five-win run drives the lean toward a home win over Club Brugge.",
+      "generated_at": "2026-12-11T21:58:52.065Z"
+    },
+    "belgian_pro_league|2026-12-20|KVC Westerlo|KAA Gent": {
+      "text": "Gent's stronger recent form against Westerlo's five-match winless run drives the away-win lean.",
+      "generated_at": "2026-12-11T21:58:52.729Z"
+    },
+    "super_lig|2026-12-19|Konyaspor|Eyupspor": {
+      "text": "Konyaspor's back-to-back wins and Eyupspor's winless, leaky recent run drive the lean toward a narrow home victory.",
+      "generated_at": "2026-12-11T21:58:53.461Z"
+    },
+    "super_lig|2026-12-19|Istanbul Basaksehir|Erzurum BB": {
+      "text": "Istanbul Basaksehir's dominant five-match unbeaten run against Erzurum BB's five-match winless streak drives the lean toward a home win.",
+      "generated_at": "2026-12-11T21:58:54.336Z"
+    },
+    "super_lig|2026-12-19|Galatasaray|Alanyaspor": {
+      "text": "Galatasaray's five-match unbeaten run and high-scoring home form against an Alanyaspor side winless in five drives the lean to a home win.",
+      "generated_at": "2026-12-11T21:58:55.132Z"
+    },
+    "super_lig|2026-12-20|Genclerbirligi|Çorum FK": {
+      "text": "Genclerbirligi's strong home form, including a 5-0 win and a clean sheet, drives the lean against a Çorum FK side on a five-match losing run.",
+      "generated_at": "2026-12-11T21:58:55.783Z"
+    },
+    "super_lig|2026-12-20|Samsunspor|Gaziantep FK": {
+      "text": "Samsunspor's strong home wins and Gaziantep FK's five straight losses drive the lean toward a Samsunspor victory.",
+      "generated_at": "2026-12-11T21:58:56.369Z"
+    },
+    "super_lig|2026-12-20|Besiktas|Caykur Rizespor": {
+      "text": "Besiktas's strong recent home form and scoring output drive the lean toward a home win.",
+      "generated_at": "2026-12-11T21:58:57.510Z"
+    },
+    "super_lig|2026-12-21|Trabzonspor|Kocaelispor": {
+      "text": "Trabzonspor's five-match winning streak with four clean sheets drives the lean toward a home win.",
+      "generated_at": "2026-12-11T21:58:58.110Z"
     }
   },
   "storylines": {
