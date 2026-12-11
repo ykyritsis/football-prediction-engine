@@ -870,19 +870,37 @@
       "date": "2026-12-10",
       "team1": "AGF",
       "team2": "FC Twente",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Brighton & Hove Albion FC",
       "team2": "AS Monaco FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Egnatia",
       "team2": "Kauno Zalgiris",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -900,7 +918,13 @@
       "date": "2026-12-10",
       "team1": "FC Thun",
       "team2": "KAA Gent",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -918,13 +942,25 @@
       "date": "2026-12-10",
       "team1": "Hajduk Split",
       "team2": "FC Nordsjælland",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Heart of Midlothian",
       "team2": "Borac Banja Luka",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -978,7 +1014,13 @@
       "date": "2026-12-10",
       "team1": "Mjällby AIF",
       "team2": "Pafos",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1008,7 +1050,13 @@
       "date": "2026-12-10",
       "team1": "Sint-Truidense",
       "team2": "Ajax Amsterdam",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
