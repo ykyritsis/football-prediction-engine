@@ -4159,6 +4159,70 @@
     "primeira_liga|2026-12-20|Estrela|Maritimo": {
       "text": "Estrela's recent home win and draw give them the edge, while Maritimo's five straight losses drive the lean toward a home victory.",
       "generated_at": "2026-12-10T20:54:16.308Z"
+    },
+    "premier_league|2026-12-21|Chelsea FC|Aston Villa FC": {
+      "text": "Chelsea's back-to-back home wins, including 3-0 over Liverpool, outweigh Aston Villa's run of draws.",
+      "generated_at": "2026-12-11T08:33:05.061Z"
+    },
+    "la_liga|2026-12-21|Athletic Club|Real Betis Balompié": {
+      "text": "Athletic Club's strong recent home form and superior win probability drive the lean toward a home victory.",
+      "generated_at": "2026-12-11T08:33:05.664Z"
+    },
+    "primeira_liga|2026-12-20|FC Famalicao|FC Porto": {
+      "text": "FC Porto's strong recent form, including wins over Sporting CP and Vitória de Guimaraes, drives the lean toward an away win.",
+      "generated_at": "2026-12-11T08:33:06.503Z"
+    },
+    "primeira_liga|2026-12-20|Rio Ave|Benfica": {
+      "text": "Benfica's five straight wins and Rio Ave's winless run of five drive the away-win lean.",
+      "generated_at": "2026-12-11T08:33:07.456Z"
+    },
+    "primeira_liga|2026-12-20|Santa Clara|Vitória de Guimaraes": {
+      "text": "Santa Clara's strong home form and recent draw with FC Porto drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-11T08:33:08.243Z"
+    },
+    "primeira_liga|2026-12-20|Sporting CP|Estoril": {
+      "text": "Sporting CP's strong home form and Estoril's poor recent run drive the forecast for a home win.",
+      "generated_at": "2026-12-11T08:33:08.980Z"
+    },
+    "primeira_liga|2026-12-21|Rio Ave|Benfica": {
+      "text": "Benfica's five straight wins and Rio Ave's winless run drive the away-win forecast.",
+      "generated_at": "2026-12-11T08:33:09.613Z"
+    },
+    "primeira_liga|2026-12-21|FC Famalicao|FC Porto": {
+      "text": "Porto's perfect four-win run before a draw and Famalicao's heavy losses to Braga and Benfica drive the away-win lean.",
+      "generated_at": "2026-12-11T08:33:10.227Z"
+    },
+    "eredivisie|2026-12-20|NEC Nijmegen|ADO Den Haag": {
+      "text": "NEC's recent away win and ADO Den Haag's poor recent form drive the lean toward a NEC Nijmegen home win.",
+      "generated_at": "2026-12-11T08:33:10.869Z"
+    },
+    "eredivisie|2026-12-20|Feyenoord Rotterdam|FC Twente": {
+      "text": "FC Twente's strong recent form, including four wins in five, contrasts with Feyenoord's winless run, driving the away-win lean.",
+      "generated_at": "2026-12-11T08:33:11.815Z"
+    },
+    "eredivisie|2026-12-20|SC Cambuur|FC Groningen": {
+      "text": "Cambuur's home scoring form and Groningen's winless run drive the lean toward a home win.",
+      "generated_at": "2026-12-11T08:33:12.691Z"
+    },
+    "eredivisie|2026-12-20|Go Ahead Eagles|Ajax Amsterdam": {
+      "text": "Ajax's strong recent form, including a 4-0 win over FC Utrecht, drives the forecast lean against a Go Ahead Eagles side with heavy recent losses.",
+      "generated_at": "2026-12-11T08:33:13.691Z"
+    },
+    "eredivisie|2026-12-20|PSV Eindhoven|PEC Zwolle": {
+      "text": "PSV's dominant five-win run, including a 7-0 and 5-2, drives the lean for a home win over a draw-prone PEC Zwolle side.",
+      "generated_at": "2026-12-11T08:33:14.561Z"
+    },
+    "belgian_pro_league|2026-12-19|Cercle Brugge KSV|Zulte-Waregem": {
+      "text": "Cercle Brugge's four wins in their last five matches, including three straight, outweigh Zulte-Waregem's poor run of form.",
+      "generated_at": "2026-12-11T08:33:15.212Z"
+    },
+    "belgian_pro_league|2026-12-19|Lommel SK|RAAL La Louvière": {
+      "text": "Lommel SK's home win probability and La Louvière's three losses in their last five away matches drive the lean toward a home victory.",
+      "generated_at": "2026-12-11T08:33:15.967Z"
+    },
+    "belgian_pro_league|2026-12-19|Royal Charleroi SC|Racing Genk": {
+      "text": "Charleroi's strong home scoring form, including 5-2 and 5-1 wins, drives the lean toward a home victory.",
+      "generated_at": "2026-12-11T08:33:16.719Z"
     }
   },
   "storylines": {
@@ -6986,6 +7050,16 @@
       "text": "Sabah FK sit 34th of 36 in the Champions League with 3 points, a goal difference of -11, and a record of 1 win, 0 draws, and 5 losses. Their last five results were a 2-0 home win over Slavia Prague, followed by a 1-2 home loss to Borussia Dortmund, a 1-4 away loss to Viking FK, a 1-4 home loss to FC Barcelona, and a 2-4 away loss to Villarreal CF, with SSC Napoli next at home on 2027-01-20.",
       "kind": "cold",
       "generated_at": "2026-12-09T02:37:20.463Z"
+    },
+    "europa_league|Hapoel Be'er|2026-12-07": {
+      "text": "Hapoel Be'er sits 35th of 36 in the Europa League with 1 point and a goal difference of -12, having recorded 0W 1D 5L. The team has lost each of its last five matches, most recently 1-5 at home to Juventus FC, and next faces RC Celta de Vigo on 2027-01-21.",
+      "kind": "cold",
+      "generated_at": "2026-12-11T08:33:17.580Z"
+    },
+    "conference_league|Kauno Zalgiris|2026-12-07": {
+      "text": "Kauno Zalgiris sits 35th of 36 in the Conference League with 3 points, a goal difference of -10, and a record of 1W 0D 4L. The team has lost four of its last five matches, most recently 1-3 away to Egnatia, and next faces SC Freiburg on 2026-12-17.",
+      "kind": "cold",
+      "generated_at": "2026-12-11T08:33:18.351Z"
     }
   }
 }

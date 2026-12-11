@@ -1092,13 +1092,25 @@
       "date": "2026-12-10",
       "team1": "AC Milan",
       "team2": "Sunderland AFC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "AFC Bournemouth",
       "team2": "Viktoria Plzen",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1140,13 +1152,25 @@
       "date": "2026-12-10",
       "team1": "Bayer 04 Leverkusen",
       "team2": "Besiktas",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Benfica",
       "team2": "OFI Crete",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          6,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1176,13 +1200,25 @@
       "date": "2026-12-10",
       "team1": "Lech Poznan",
       "team2": "Ferencvaros",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Levski Sofia",
       "team2": "Lillestrom",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1212,7 +1248,13 @@
       "date": "2026-12-10",
       "team1": "Olympique Lyonnais",
       "team2": "Union St.-Gilloise",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-10",
@@ -1230,13 +1272,25 @@
       "date": "2026-12-10",
       "team1": "RB Salzburg",
       "team2": "Sparta Prague",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-10",
       "team1": "Real Sociedad de Fútbol",
       "team2": "Torreense",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-10",

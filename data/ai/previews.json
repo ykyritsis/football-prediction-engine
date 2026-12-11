@@ -5053,5 +5053,65 @@
     "text": "Venezia FC host AC Monza in Serie A on 2026-12-20. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2026-12-20",
     "generated_at": "2026-12-10T20:54:14.744Z"
+  },
+  "premier_league|2026-12-21|Chelsea FC|Aston Villa FC": {
+    "text": "Chelsea FC host Aston Villa FC in the Premier League on 2026-12-21. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-11T08:33:05.055Z"
+  },
+  "la_liga|2026-12-21|Athletic Club|Real Betis Balompié": {
+    "text": "La Liga action on 2026-12-21 features Athletic Club hosting Real Betis Balompié. The statistical model forecasts a 2-1 scoreline, though this is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-11T08:33:05.715Z"
+  },
+  "bundesliga|2026-12-19|1. FC Union Berlin|TSG 1899 Hoffenheim": {
+    "text": "1. FC Union Berlin host TSG 1899 Hoffenheim in the Bundesliga on 2026-12-19. A statistical model forecasts a 1-2 scoreline for this fixture.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-11T08:33:06.402Z"
+  },
+  "bundesliga|2026-12-19|FC Augsburg|SC Paderborn 07": {
+    "text": "FC Augsburg host SC Paderborn 07 in the Bundesliga on 2026-12-19. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-11T08:33:07.043Z"
+  },
+  "bundesliga|2026-12-20|SC Freiburg|VfB Stuttgart": {
+    "text": "SC Freiburg host VfB Stuttgart in the Bundesliga on 2026-12-20. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T08:33:07.707Z"
+  },
+  "bundesliga|2026-12-20|1. FC Union Berlin|TSG 1899 Hoffenheim": {
+    "text": "1. FC Union Berlin host TSG 1899 Hoffenheim in the Bundesliga on 2026-12-20. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T08:33:08.454Z"
+  },
+  "bundesliga|2026-12-20|FC Schalke 04|Borussia Mönchengladbach": {
+    "text": "FC Schalke 04 host Borussia Mönchengladbach in the Bundesliga on 2026-12-20. A statistical model forecasts a 0-1 scoreline for this fixture, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T08:33:09.095Z"
+  },
+  "primeira_liga|2026-12-19|Alverca|Gil Vicente": {
+    "text": "Alverca host Gil Vicente in the Primeira Liga on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-11T08:33:09.840Z"
+  },
+  "primeira_liga|2026-12-19|Arouca|Casa Pia": {
+    "text": "Arouca host Casa Pia in the Primeira Liga on 2026-12-19. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-11T08:33:10.517Z"
+  },
+  "primeira_liga|2026-12-20|Alverca|Gil Vicente": {
+    "text": "Alverca host Gil Vicente in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T08:33:11.199Z"
+  },
+  "primeira_liga|2026-12-20|Arouca|Casa Pia": {
+    "text": "Arouca host Casa Pia in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T08:33:11.816Z"
+  },
+  "primeira_liga|2026-12-20|Braga|Académico de Viseu": {
+    "text": "Braga host Académico de Viseu in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T08:33:12.398Z"
   }
 }
