@@ -1765,7 +1765,13 @@
       "date": "2026-12-11",
       "team1": "Udinese Calcio",
       "team2": "Frosinone Calcio",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-12",

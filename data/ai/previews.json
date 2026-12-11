@@ -5113,5 +5113,65 @@
     "text": "Braga host Académico de Viseu in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-20",
     "generated_at": "2026-12-11T08:33:12.398Z"
+  },
+  "primeira_liga|2026-12-20|C.D. Nacional|Moreirense": {
+    "text": "C.D. Nacional host Moreirense in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T21:58:50.312Z"
+  },
+  "primeira_liga|2026-12-20|Estrela|Maritimo": {
+    "text": "Estrela host Maritimo in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 2-1 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T21:58:51.152Z"
+  },
+  "primeira_liga|2026-12-20|FC Famalicao|FC Porto": {
+    "text": "FC Famalicao host FC Porto in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T21:58:51.700Z"
+  },
+  "primeira_liga|2026-12-20|Rio Ave|Benfica": {
+    "text": "Rio Ave host Benfica in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 0-3 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T21:58:52.382Z"
+  },
+  "primeira_liga|2026-12-20|Santa Clara|Vitória de Guimaraes": {
+    "text": "Santa Clara host Vitória de Guimaraes in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T21:58:53.162Z"
+  },
+  "primeira_liga|2026-12-20|Sporting CP|Estoril": {
+    "text": "Sporting CP host Estoril in the Primeira Liga on 2026-12-20. The statistical model's forecast for this match is a 3-0 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T21:58:53.990Z"
+  },
+  "primeira_liga|2026-12-21|Rio Ave|Benfica": {
+    "text": "Rio Ave host Benfica in the Primeira Liga on 2026-12-21. The statistical model's forecast for this match is a 0-3 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-11T21:58:54.582Z"
+  },
+  "primeira_liga|2026-12-21|FC Famalicao|FC Porto": {
+    "text": "FC Famalicao host FC Porto in the Primeira Liga on 2026-12-21. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-11T21:58:55.204Z"
+  },
+  "eredivisie|2026-12-19|Excelsior|AZ Alkmaar": {
+    "text": "Excelsior host AZ Alkmaar in the Eredivisie on 2026-12-19. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-11T21:58:55.832Z"
+  },
+  "eredivisie|2026-12-19|Fortuna Sittard|Sparta Rotterdam": {
+    "text": "Fortuna Sittard host Sparta Rotterdam in the Eredivisie on 2026-12-19. A statistical model forecasts a 2-1 scoreline for this fixture, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-11T21:58:56.443Z"
+  },
+  "eredivisie|2026-12-19|FC Utrecht|Heerenveen": {
+    "text": "FC Utrecht host Heerenveen in the Eredivisie on 2026-12-19. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-11T21:58:57.301Z"
+  },
+  "eredivisie|2026-12-20|NEC Nijmegen|ADO Den Haag": {
+    "text": "NEC Nijmegen host ADO Den Haag in the Eredivisie on 2026-12-20. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-11T21:58:58.183Z"
   }
 }

@@ -1469,7 +1469,13 @@
       "date": "2026-12-11",
       "team1": "AJ Auxerre",
       "team2": "Toulouse FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-12",

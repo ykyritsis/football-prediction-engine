@@ -1518,7 +1518,13 @@
       "date": "2026-12-11",
       "team1": "Çorum FK",
       "team2": "Amed SFK",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-12",
