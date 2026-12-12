@@ -4267,6 +4267,14 @@
     "super_lig|2026-12-21|Trabzonspor|Kocaelispor": {
       "text": "Trabzonspor's five-match winning streak with four clean sheets drives the lean toward a home win.",
       "generated_at": "2026-12-11T21:58:58.110Z"
+    },
+    "primeira_liga|2026-12-22|Braga|Académico de Viseu": {
+      "text": "Braga's strong home form and Académico de Viseu's poor recent run drive the lean toward a Braga win.",
+      "generated_at": "2026-12-12T08:46:21.984Z"
+    },
+    "primeira_liga|2026-12-22|Sporting CP|Estoril": {
+      "text": "Sporting CP's strong home wins and Estoril's poor recent form drive the forecast for a home victory.",
+      "generated_at": "2026-12-12T08:46:22.635Z"
     }
   },
   "storylines": {
@@ -7104,6 +7112,16 @@
       "text": "Kauno Zalgiris sits 35th of 36 in the Conference League with 3 points, a goal difference of -10, and a record of 1W 0D 4L. The team has lost four of its last five matches, most recently 1-3 away to Egnatia, and next faces SC Freiburg on 2026-12-17.",
       "kind": "cold",
       "generated_at": "2026-12-11T08:33:18.351Z"
+    },
+    "la_liga|RC Celta de Vigo|2026-12-07": {
+      "text": "RC Celta de Vigo sits 16th of 20 in La Liga with 13 points, a goal difference of -5, and a record of 2W 7D 6L. The team's last five results were a 0-3 loss at Rayo Vallecano, a 0-0 draw with Levante, a 1-2 loss at Real Madrid, a 1-2 loss to Villarreal, and a 1-4 loss at Barcelona, ahead of a 2026-12-13 fixture at Espanyol.",
+      "kind": "cold",
+      "generated_at": "2026-12-12T08:46:24.372Z"
+    },
+    "super_lig|Çorum FK|2026-12-07": {
+      "text": "Çorum FK sit 11th of 18 in the Süper Lig with 16 points, a goal difference of -10, and a record of 5 wins, 1 draw, and 9 losses. The team has lost each of their last five matches, most recently 0-4 at home to Amed SFK, ahead of their next fixture away to Genclerbirligi on 2026-12-20.",
+      "kind": "cold",
+      "generated_at": "2026-12-12T08:46:25.509Z"
     }
   }
 }
