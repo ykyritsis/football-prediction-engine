@@ -2059,25 +2059,37 @@
       "date": "2026-12-12",
       "team1": "Levante UD",
       "team2": "Deportivo Alavés",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-12",
       "team1": "Villarreal CF",
       "team2": "Rayo Vallecano de Madrid",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-12",
       "team1": "Málaga CF",
       "team2": "FC Barcelona",
-      "neutral": false
-    },
-    {
-      "date": "2026-12-12",
-      "team1": "Real Betis Balompié",
-      "team2": "Real Racing Club de Santander",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          6
+        ]
+      }
     },
     {
       "round": "Matchday 16",

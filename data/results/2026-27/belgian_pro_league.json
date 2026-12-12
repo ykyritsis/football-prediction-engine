@@ -1428,13 +1428,25 @@
       "date": "2026-12-12",
       "team1": "KV Kortrijk",
       "team2": "Lommel SK",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-12",
       "team1": "RAAL La Louvière",
       "team2": "Antwerp",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-12",

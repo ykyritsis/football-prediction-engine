@@ -5233,5 +5233,60 @@
     "text": "Sint-Truidense host KV Kortrijk in the Belgian Pro League on 2026-12-20. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-20",
     "generated_at": "2026-12-12T08:46:31.979Z"
+  },
+  "belgian_pro_league|2026-12-20|Union St.-Gilloise|Club Brugge": {
+    "text": "Union St.-Gilloise host Club Brugge in the Belgian Pro League on 2026-12-20. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-12T20:45:20.878Z"
+  },
+  "belgian_pro_league|2026-12-20|KVC Westerlo|KAA Gent": {
+    "text": "KVC Westerlo host KAA Gent in the Belgian Pro League on 2026-12-20. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-12T20:45:21.379Z"
+  },
+  "super_lig|2026-12-19|Konyaspor|Eyupspor": {
+    "text": "Konyaspor host Eyupspor in the Süper Lig on 2026-12-19. The statistical model forecasts a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-12T20:45:21.972Z"
+  },
+  "super_lig|2026-12-19|Istanbul Basaksehir|Erzurum BB": {
+    "text": "Istanbul Basaksehir host Erzurum BB in the Süper Lig on 2026-12-19. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-12T20:45:22.921Z"
+  },
+  "super_lig|2026-12-19|Galatasaray|Alanyaspor": {
+    "text": "Galatasaray host Alanyaspor in the Süper Lig on 2026-12-19. The statistical model's forecast for this match is a 3-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-19",
+    "generated_at": "2026-12-12T20:45:23.624Z"
+  },
+  "super_lig|2026-12-20|Genclerbirligi|Çorum FK": {
+    "text": "Genclerbirligi host Çorum FK in the Süper Lig on 2026-12-20. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-12T20:45:24.181Z"
+  },
+  "super_lig|2026-12-20|Samsunspor|Gaziantep FK": {
+    "text": "Samsunspor host Gaziantep FK in the Süper Lig on 2026-12-20. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-12T20:45:24.715Z"
+  },
+  "super_lig|2026-12-20|Besiktas|Caykur Rizespor": {
+    "text": "Besiktas host Caykur Rizespor in the Süper Lig on 2026-12-20. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-20",
+    "generated_at": "2026-12-12T20:45:25.276Z"
+  },
+  "super_lig|2026-12-21|Trabzonspor|Kocaelispor": {
+    "text": "Trabzonspor host Kocaelispor in the Süper Lig on 2026-12-21. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-21",
+    "generated_at": "2026-12-12T20:45:26.266Z"
+  },
+  "conference_league|2026-12-17|Panathinaikos|Brighton & Hove Albion FC": {
+    "text": "Panathinaikos host Brighton & Hove Albion FC in the Conference League on 2026-12-17. The statistical model forecasts a 0-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-12T20:45:26.775Z"
+  },
+  "conference_league|2026-12-17|Red Star Belgrade|Trabzonspor": {
+    "text": "Red Star Belgrade host Trabzonspor in the Conference League on 2026-12-17. The statistical model's forecast for this match is a 0-1 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-17",
+    "generated_at": "2026-12-12T20:45:27.262Z"
   }
 }
