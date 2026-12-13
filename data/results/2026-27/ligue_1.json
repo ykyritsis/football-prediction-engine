@@ -1478,10 +1478,16 @@
       }
     },
     {
-      "round": "Matchday 14",
       "date": "2026-12-12",
       "team1": "OGC Nice",
-      "team2": "Racing Club de Lens"
+      "team2": "Racing Club de Lens",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-12",
@@ -1496,22 +1502,40 @@
       }
     },
     {
-      "round": "Matchday 14",
       "date": "2026-12-12",
       "team1": "Angers SCO",
-      "team2": "RC Strasbourg Alsace"
+      "team2": "RC Strasbourg Alsace",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
-      "round": "Matchday 14",
       "date": "2026-12-12",
       "team1": "Stade Brestois 29",
-      "team2": "ES Troyes AC"
+      "team2": "ES Troyes AC",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
-      "round": "Matchday 14",
       "date": "2026-12-12",
       "team1": "Le Havre AC",
-      "team2": "Le Mans FC"
+      "team2": "Le Mans FC",
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 14",

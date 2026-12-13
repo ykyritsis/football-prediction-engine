@@ -2092,6 +2092,18 @@
       }
     },
     {
+      "date": "2026-12-12",
+      "team1": "Real Betis Balompié",
+      "team2": "Real Racing Club de Santander",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
+    },
+    {
       "round": "Matchday 16",
       "date": "2026-12-13",
       "team1": "RCD Espanyol de Barcelona",

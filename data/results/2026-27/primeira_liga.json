@@ -1476,7 +1476,13 @@
       "date": "2026-12-12",
       "team1": "Gil Vicente",
       "team2": "Sporting CP",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-13",

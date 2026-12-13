@@ -7122,6 +7122,26 @@
       "text": "Çorum FK sit 11th of 18 in the Süper Lig with 16 points, a goal difference of -10, and a record of 5 wins, 1 draw, and 9 losses. The team has lost each of their last five matches, most recently 0-4 at home to Amed SFK, ahead of their next fixture away to Genclerbirligi on 2026-12-20.",
       "kind": "cold",
       "generated_at": "2026-12-12T08:46:25.509Z"
+    },
+    "bundesliga|Borussia Dortmund|2026-12-07": {
+      "text": "Borussia Dortmund sit first in the 18-team Bundesliga with 30 points from a record of 9 wins, 3 draws and 1 loss, giving them a goal difference of +12. They have won four of their last five matches, most recently a 4-2 home win over FC Augsburg, and next face RB Leipzig away on 2026-12-19.",
+      "kind": "hot",
+      "generated_at": "2026-12-13T06:52:19.528Z"
+    },
+    "ligue_1|Olympique de Marseille|2026-12-07": {
+      "text": "Olympique de Marseille sit second of 18 in Ligue 1 with 24 points, a goal difference of +10 and a record of 8 wins, 0 draws and 5 losses. They have won four of their last five matches, most recently a 1-0 home win over OGC Nice, and next face Olympique Lyonnais away on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-13T06:52:20.253Z"
+    },
+    "primeira_liga|FC Porto|2026-12-07": {
+      "text": "FC Porto sit first in the Primeira Liga with 37 points from a record of 12 wins, 1 draw and 0 losses, and a goal difference of +24. Their last five results were wins over Gil Vicente, Estoril, Vitória de Guimaraes and Sporting CP, followed by a draw against Santa Clara, ahead of their next fixture against Estrela on 2026-12-13.",
+      "kind": "hot",
+      "generated_at": "2026-12-13T06:52:20.979Z"
+    },
+    "champions_league|Villarreal CF|2026-12-07": {
+      "text": "Villarreal CF sit 16th of 36 in the Champions League with 9 points and a goal difference of -3, having recorded 3 wins and 3 losses. The team has won each of their last five matches, most recently a 2-0 home win over Rayo Vallecano de Madrid, ahead of their next fixture away to Fenerbahce on 2027-01-20.",
+      "kind": "hot",
+      "generated_at": "2026-12-13T06:52:21.640Z"
     }
   }
 }

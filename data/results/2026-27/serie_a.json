@@ -1798,6 +1798,18 @@
       }
     },
     {
+      "date": "2026-12-12",
+      "team1": "Como 1907",
+      "team2": "Bologna FC 1909",
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
+    },
+    {
       "date": "2026-12-13",
       "team1": "SSC Napoli",
       "team2": "AC Milan",

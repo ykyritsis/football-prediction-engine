@@ -1644,7 +1644,13 @@
       "date": "2026-12-12",
       "team1": "PEC Zwolle",
       "team2": "Excelsior",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-13",
