@@ -2125,7 +2125,13 @@
       "date": "2026-12-13",
       "team1": "RC Deportivo La Coruña",
       "team2": "Athletic Club",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "round": "Matchday 16",
@@ -2155,13 +2161,25 @@
       "date": "2026-12-13",
       "team1": "Real Sociedad de Fútbol",
       "team2": "Getafe CF",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-13",
       "team1": "Club Atlético de Madrid",
       "team2": "Valencia CF",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-14",

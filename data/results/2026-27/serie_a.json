@@ -1810,10 +1810,10 @@
       }
     },
     {
+      "round": "Matchday 15",
       "date": "2026-12-13",
       "team1": "SSC Napoli",
-      "team2": "AC Milan",
-      "neutral": false
+      "team2": "AC Milan"
     },
     {
       "round": "Matchday 15",
@@ -1837,7 +1837,13 @@
       "date": "2026-12-13",
       "team1": "Parma Calcio 1913",
       "team2": "ACF Fiorentina",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 15",
@@ -1849,7 +1855,13 @@
       "date": "2026-12-13",
       "team1": "FC Internazionale Milano",
       "team2": "Torino FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          3
+        ]
+      }
     },
     {
       "round": "Matchday 15",
@@ -1867,7 +1879,13 @@
       "date": "2026-12-13",
       "team1": "SS Lazio",
       "team2": "AS Roma",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-14",

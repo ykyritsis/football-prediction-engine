@@ -1476,19 +1476,37 @@
       "date": "2026-12-13",
       "team1": "Anderlecht",
       "team2": "Royal Charleroi SC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-13",
       "team1": "Club Brugge",
       "team2": "KVC Westerlo",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-13",
       "team1": "KV Mechelen",
       "team2": "Union St.-Gilloise",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-13",

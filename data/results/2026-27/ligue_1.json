@@ -1556,22 +1556,35 @@
       "team2": "Toulouse FC"
     },
     {
+      "round": "Matchday 14",
       "date": "2026-12-13",
+      "time": "20:45",
       "team1": "Olympique Lyonnais",
-      "team2": "Olympique de Marseille",
-      "neutral": false
+      "team2": "Olympique de Marseille"
     },
     {
       "date": "2026-12-13",
       "team1": "FC Lorient",
       "team2": "Lille OSC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-13",
       "team1": "Stade Rennais FC 1901",
       "team2": "AS Monaco FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          2
+        ]
+      }
     },
     {
       "round": "Matchday 15",

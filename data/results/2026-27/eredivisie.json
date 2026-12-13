@@ -1656,25 +1656,49 @@
       "date": "2026-12-13",
       "team1": "PSV Eindhoven",
       "team2": "Telstar",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-13",
       "team1": "FC Groningen",
       "team2": "Feyenoord Rotterdam",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          6,
+          5
+        ]
+      }
     },
     {
       "date": "2026-12-13",
       "team1": "Willem II",
       "team2": "ADO Den Haag",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-13",
       "team1": "AZ Alkmaar",
       "team2": "NEC Nijmegen",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-13",
