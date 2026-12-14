@@ -1614,7 +1614,13 @@
       "date": "2026-12-14",
       "team1": "Gaziantep FK",
       "team2": "Besiktas",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-18",

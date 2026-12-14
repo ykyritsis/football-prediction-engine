@@ -1983,7 +1983,13 @@
       "date": "2026-12-14",
       "team1": "Hull City AFC",
       "team2": "Tottenham Hotspur FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-19",

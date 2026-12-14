@@ -1566,7 +1566,13 @@
       "date": "2026-12-14",
       "team1": "Benfica",
       "team2": "Braga",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-19",

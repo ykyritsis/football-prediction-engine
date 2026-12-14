@@ -1897,13 +1897,25 @@
       "date": "2026-12-14",
       "team1": "Atalanta BC",
       "team2": "Genoa CFC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-14",
       "team1": "Juventus FC",
       "team2": "AC Monza",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-18",
