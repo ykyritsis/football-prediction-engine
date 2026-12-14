@@ -1437,6 +1437,18 @@
       }
     },
     {
+      "date": "2026-12-13",
+      "team1": "SV Werder Bremen",
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
+    },
+    {
       "date": "2026-12-18",
       "team1": "FC Bayern München",
       "team2": "SV Werder Bremen",

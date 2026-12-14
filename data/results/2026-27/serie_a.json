@@ -1810,10 +1810,16 @@
       }
     },
     {
-      "round": "Matchday 15",
       "date": "2026-12-13",
       "team1": "SSC Napoli",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "round": "Matchday 15",

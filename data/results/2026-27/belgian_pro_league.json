@@ -1512,7 +1512,13 @@
       "date": "2026-12-13",
       "team1": "KAA Gent",
       "team2": "Sint-Truidense",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-18",

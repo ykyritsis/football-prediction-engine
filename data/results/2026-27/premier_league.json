@@ -1968,6 +1968,18 @@
       }
     },
     {
+      "date": "2026-12-13",
+      "team1": "Crystal Palace FC",
+      "team2": "Manchester United FC",
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
+    },
+    {
       "date": "2026-12-14",
       "team1": "Hull City AFC",
       "team2": "Tottenham Hotspur FC",

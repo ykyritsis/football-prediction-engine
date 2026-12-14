@@ -1556,11 +1556,16 @@
       "team2": "Toulouse FC"
     },
     {
-      "round": "Matchday 14",
       "date": "2026-12-13",
-      "time": "20:45",
       "team1": "Olympique Lyonnais",
-      "team2": "Olympique de Marseille"
+      "team2": "Olympique de Marseille",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-13",

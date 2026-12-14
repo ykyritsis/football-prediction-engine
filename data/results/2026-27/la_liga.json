@@ -2119,7 +2119,13 @@
       "date": "2026-12-13",
       "team1": "Real Madrid CF",
       "team2": "CA Osasuna",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          5,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-13",
