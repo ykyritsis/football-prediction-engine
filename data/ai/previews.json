@@ -5288,5 +5288,65 @@
     "text": "Red Star Belgrade host Trabzonspor in the Conference League on 2026-12-17. The statistical model's forecast for this match is a 0-1 scoreline, which is not a prediction of the result.",
     "date": "2026-12-17",
     "generated_at": "2026-12-12T20:45:27.262Z"
+  },
+  "premier_league|2026-12-26|Aston Villa FC|Leeds United FC": {
+    "text": "Aston Villa FC host Leeds United FC in the Premier League on 2026-12-26. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:11:59.418Z"
+  },
+  "premier_league|2026-12-26|Everton FC|Sunderland AFC": {
+    "text": "Everton FC host Sunderland AFC in the Premier League on 2026-12-26. A statistical model forecasts a 1-0 scoreline for the match, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:00.166Z"
+  },
+  "premier_league|2026-12-26|Fulham FC|Brighton & Hove Albion FC": {
+    "text": "Fulham FC host Brighton & Hove Albion FC in the Premier League on 2026-12-26. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:00.921Z"
+  },
+  "premier_league|2026-12-26|Tottenham Hotspur FC|AFC Bournemouth": {
+    "text": "Tottenham Hotspur FC host AFC Bournemouth in the Premier League on 2026-12-26. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:01.521Z"
+  },
+  "premier_league|2026-12-26|Ipswich Town FC|Brentford FC": {
+    "text": "Ipswich Town FC host Brentford FC in the Premier League on 2026-12-26. The statistical model's forecast for the match is a 0-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:02.106Z"
+  },
+  "premier_league|2026-12-26|Hull City AFC|Liverpool FC": {
+    "text": "Hull City AFC host Liverpool FC in the Premier League on 2026-12-26. A statistical model forecasts a 1-0 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:02.699Z"
+  },
+  "premier_league|2026-12-26|Newcastle United FC|Manchester City FC": {
+    "text": "Newcastle United FC host Manchester City FC in the Premier League on 2026-12-26. A statistical model forecast for the match is a 1-2 scoreline, which is not a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:03.311Z"
+  },
+  "belgian_pro_league|2026-12-26|Club Brugge|Royal Charleroi SC": {
+    "text": "Club Brugge host Royal Charleroi SC in the Belgian Pro League on 2026-12-26. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:04.081Z"
+  },
+  "belgian_pro_league|2026-12-26|KV Kortrijk|Cercle Brugge KSV": {
+    "text": "KV Kortrijk host Cercle Brugge KSV in the Belgian Pro League on 2026-12-26. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:04.807Z"
+  },
+  "belgian_pro_league|2026-12-26|OH Leuven|KVC Westerlo": {
+    "text": "OH Leuven host KVC Westerlo in the Belgian Pro League on 2026-12-26. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:05.410Z"
+  },
+  "belgian_pro_league|2026-12-26|RAAL La Louvière|Waasland-Beveren": {
+    "text": "RAAL La Louvière host Waasland-Beveren in the Belgian Pro League on 2026-12-26. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:06.029Z"
+  },
+  "belgian_pro_league|2026-12-26|Standard Liege|Union St.-Gilloise": {
+    "text": "Standard Liege host Union St.-Gilloise in the Belgian Pro League on 2026-12-26. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-26",
+    "generated_at": "2026-12-16T01:12:06.635Z"
   }
 }

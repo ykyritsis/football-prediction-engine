@@ -4275,6 +4275,54 @@
     "primeira_liga|2026-12-22|Sporting CP|Estoril": {
       "text": "Sporting CP's strong home wins and Estoril's poor recent form drive the forecast for a home victory.",
       "generated_at": "2026-12-12T08:46:22.635Z"
+    },
+    "premier_league|2026-12-26|Aston Villa FC|Leeds United FC": {
+      "text": "Aston Villa's recent home wins and unbeaten run, including a 6-0 away win, drive the lean toward a narrow home victory.",
+      "generated_at": "2026-12-16T01:11:59.531Z"
+    },
+    "premier_league|2026-12-26|Everton FC|Sunderland AFC": {
+      "text": "Everton's home advantage and Sunderland's recent struggles away from home drive the lean toward an Everton win.",
+      "generated_at": "2026-12-16T01:12:00.070Z"
+    },
+    "premier_league|2026-12-26|Fulham FC|Brighton & Hove Albion FC": {
+      "text": "Brighton's recent win over Everton and Fulham's home defeats to Bournemouth and Brentford drive the lean toward an away win.",
+      "generated_at": "2026-12-16T01:12:00.592Z"
+    },
+    "premier_league|2026-12-26|Tottenham Hotspur FC|AFC Bournemouth": {
+      "text": "Tottenham’s stronger recent form and home advantage drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-16T01:12:01.066Z"
+    },
+    "premier_league|2026-12-26|Ipswich Town FC|Brentford FC": {
+      "text": "Brentford's unbeaten run with three wins and two draws, including 4-0 away at Manchester United, against Ipswich's four losses in five, drives the away-win lean.",
+      "generated_at": "2026-12-16T01:12:01.774Z"
+    },
+    "premier_league|2026-12-26|Hull City AFC|Liverpool FC": {
+      "text": "Hull City’s strong recent form, including four wins and a clean sheet against Tottenham, drives the lean toward a 1-0 home win over Liverpool.",
+      "generated_at": "2026-12-16T01:12:02.323Z"
+    },
+    "premier_league|2026-12-26|Newcastle United FC|Manchester City FC": {
+      "text": "Manchester City’s stronger overall form and higher away-win probability drive the lean toward an away victory.",
+      "generated_at": "2026-12-16T01:12:02.903Z"
+    },
+    "belgian_pro_league|2026-12-26|Club Brugge|Royal Charleroi SC": {
+      "text": "Club Brugge's strong home form and superior recent attacking output drive the lean toward a home win.",
+      "generated_at": "2026-12-16T01:12:03.492Z"
+    },
+    "belgian_pro_league|2026-12-26|KV Kortrijk|Cercle Brugge KSV": {
+      "text": "Cercle Brugge's four wins in five recent matches against Kortrijk's winless run drive the lean toward an away victory.",
+      "generated_at": "2026-12-16T01:12:04.262Z"
+    },
+    "belgian_pro_league|2026-12-26|OH Leuven|KVC Westerlo": {
+      "text": "OH Leuven's strong recent form, including three wins in five, against Westerlo's five straight losses drives the lean to a home win.",
+      "generated_at": "2026-12-16T01:12:04.941Z"
+    },
+    "belgian_pro_league|2026-12-26|RAAL La Louvière|Waasland-Beveren": {
+      "text": "Waasland-Beveren's recent wins and clean sheets, plus La Louvière's three straight losses, drive the lean toward an away win.",
+      "generated_at": "2026-12-16T01:12:05.508Z"
+    },
+    "belgian_pro_league|2026-12-26|Standard Liege|Union St.-Gilloise": {
+      "text": "Union St.-Gilloise's five straight wins and Standard Liege's recent 2-4 away loss drive the lean toward an away win.",
+      "generated_at": "2026-12-16T01:12:06.056Z"
     }
   },
   "storylines": {
