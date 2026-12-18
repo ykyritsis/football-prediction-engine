@@ -1921,13 +1921,13 @@
       "date": "2026-12-18",
       "team1": "Frosinone Calcio",
       "team2": "SS Lazio",
-      "neutral": false
-    },
-    {
-      "date": "2026-12-18",
-      "team1": "US Lecce",
-      "team2": "FC Internazionale Milano",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          6
+        ]
+      }
     },
     {
       "date": "2026-12-19",

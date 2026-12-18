@@ -1716,7 +1716,13 @@
       "date": "2026-12-18",
       "team1": "Telstar",
       "team2": "Willem II",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-19",
