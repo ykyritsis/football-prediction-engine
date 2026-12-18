@@ -2823,5 +2823,55 @@
     "text": "Recent Süper Lig results saw Çorum FK lose 0-4 to Amed SFK and Eyupspor fall 0-4 to Galatasaray, the biggest margins of the round. There were no draws, with Erzurum BB 0-1 Kasimpasa, Alanyaspor 1-2 Samsunspor, Kocaelispor 2-1 Genclerbirligi, Caykur Rizespor 2-0 Istanbul Basaksehir, Goztepe 3-1 Konyaspor, Fenerbahce 3-1 Trabzonspor, and Gaziantep FK 1-3 Besiktas.",
     "name": "Süper Lig",
     "generated_at": "2026-12-17T11:42:03.467Z"
+  },
+  "belgian_pro_league|2026-12-18": {
+    "text": "Union St.-Gilloise recorded the biggest margin of the recent Belgian Pro League results with a 4-0 win at KV Mechelen. There were draws for KV Kortrijk and Lommel SK (1-1), RAAL La Louvière and Antwerp (2-2), and KAA Gent and Sint-Truidense (2-2).",
+    "name": "Belgian Pro League",
+    "generated_at": "2026-12-18T11:19:00.768Z"
+  },
+  "bundesliga|2026-12-18": {
+    "text": "SC Paderborn 07 fell 1-4 to SV 07 Elversberg and 1. FSV Mainz 05 lost 1-4 to SC Freiburg, sharing the biggest margin of the recent results. Borussia Mönchengladbach and Eintracht Frankfurt played out a 2-2 draw, the only draw in the slate. Elsewhere, Borussia Dortmund beat FC Augsburg 4-2, 1. FC Köln defeated RB Leipzig 4-1, and TSG 1899 Hoffenheim beat FC Bayern München 3-1.",
+    "name": "Bundesliga",
+    "generated_at": "2026-12-18T11:19:01.861Z"
+  },
+  "conference_league|2026-12-18": {
+    "text": "The biggest margin in the recent Conference League results was AS Monaco FC's 6-0 win over Lincoln Red Imps, matched by Borac Banja Luka's 0-6 loss to Riga FC. There were three draws: FC Midtjylland 0-0 Hajduk Split, Inter D'Escaldes 0-0 AGF, and Panathinaikos 1-1 Brighton & Hove Albion FC.",
+    "name": "Conference League",
+    "generated_at": "2026-12-18T11:19:02.604Z"
+  },
+  "eredivisie|2026-12-18": {
+    "text": "FC Groningen's 6-5 win over Feyenoord Rotterdam was the biggest margin of the recent Eredivisie results, while Willem II and ADO Den Haag played out a 0-0 draw. PSV Eindhoven beat Telstar 4-1, Heerenveen defeated Go Ahead Eagles 3-0, and Ajax Amsterdam edged SC Cambuur 2-1.",
+    "name": "Eredivisie",
+    "generated_at": "2026-12-18T11:19:03.418Z"
+  },
+  "la_liga|2026-12-18": {
+    "text": "FC Barcelona recorded the biggest margin of the recent La Liga fixtures with a 6-0 win at Málaga CF, while Real Madrid CF beat CA Osasuna 5-0. Draws included Elche CF 0-0 Sevilla FC, Levante UD 3-3 Deportivo Alavés, Real Betis Balompié 1-1 Real Racing Club de Santander, RC Deportivo La Coruña 1-1 Athletic Club, Club Atlético de Madrid 2-2 Valencia CF and RCD Espanyol de Barcelona 1-1 RC Celta de Vigo.",
+    "name": "La Liga",
+    "generated_at": "2026-12-18T11:19:04.319Z"
+  },
+  "ligue_1|2026-12-18": {
+    "text": "Stade Rennais FC 1901 beat AS Monaco FC 4-2 for the biggest margin of the recent Ligue 1 results, while AJ Auxerre and Toulouse FC drew 1-1. Paris Saint-Germain FC beat Paris FC 2-0, and Olympique de Marseille won 2-1 at Olympique Lyonnais.",
+    "name": "Ligue 1",
+    "generated_at": "2026-12-18T11:19:05.047Z"
+  },
+  "premier_league|2026-12-18": {
+    "text": "Aston Villa's 6-0 win at Coventry City was the biggest margin of the recent Premier League results, while Manchester City and Chelsea drew 3-3, Liverpool and Leeds drew 0-0, and Sunderland and Nottingham Forest drew 2-2. Arsenal beat AFC Bournemouth 4-1, Newcastle United won 3-0 at Ipswich Town, Brentford won 2-0 at Fulham, Brighton & Hove Albion beat Everton 2-1, Crystal Palace beat Manchester United 2-1, and Hull City beat Tottenham Hotspur 2-0.",
+    "name": "Premier League",
+    "generated_at": "2026-12-18T11:19:06.271Z"
+  },
+  "primeira_liga|2026-12-18": {
+    "text": "Recent Primeira Liga action saw Gil Vicente fall 0-4 to Sporting CP, the biggest margin of the round. Académico de Viseu drew 1-1 with Arouca, and Moreirense drew 2-2 with FC Famalicao.",
+    "name": "Primeira Liga",
+    "generated_at": "2026-12-18T11:19:07.054Z"
+  },
+  "serie_a|2026-12-18": {
+    "text": "Atalanta BC's 3-0 win over Genoa CFC was the biggest margin of the recent Serie A round. Cagliari Calcio and Venezia FC played out a 0-0 draw, while SSC Napoli and AC Milan drew 1-1 and FC Internazionale Milano and Torino FC shared a 3-3 draw.",
+    "name": "Serie A",
+    "generated_at": "2026-12-18T11:19:07.878Z"
+  },
+  "super_lig|2026-12-18": {
+    "text": "Recent Süper Lig results saw Çorum FK lose 0-4 to Amed SFK and Eyupspor fall 0-4 to Galatasaray, the joint biggest margins of the round. There were no draws, with Kasimpasa, Samsunspor, Kocaelispor, Caykur Rizespor, Goztepe, Fenerbahce and Besiktas all winning.",
+    "name": "Süper Lig",
+    "generated_at": "2026-12-18T11:19:08.629Z"
   }
 }
