@@ -1449,6 +1449,18 @@
       }
     },
     {
+      "date": "2026-12-18",
+      "team1": "FC Bayern München",
+      "team2": "SV Werder Bremen",
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
+    },
+    {
       "round": "Matchday 14",
       "date": "2026-12-19",
       "team1": "FC Schalke 04",

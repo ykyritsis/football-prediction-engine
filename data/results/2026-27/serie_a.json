@@ -1930,6 +1930,18 @@
       }
     },
     {
+      "date": "2026-12-18",
+      "team1": "US Lecce",
+      "team2": "FC Internazionale Milano",
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          5
+        ]
+      }
+    },
+    {
       "date": "2026-12-19",
       "team1": "US Sassuolo Calcio",
       "team2": "Parma Calcio 1913",

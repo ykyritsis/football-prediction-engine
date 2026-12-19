@@ -4399,6 +4399,26 @@
     "primeira_liga|2026-12-28|FC Porto|C.D. Nacional": {
       "text": "FC Porto's strong recent form, including wins over Sporting CP and Estoril, drives the lean toward a home win over Nacional.",
       "generated_at": "2026-12-18T11:19:01.854Z"
+    },
+    "premier_league|2026-12-29|Hull City AFC|Leeds United FC": {
+      "text": "Hull City's four wins and a draw in their last five, including three clean sheets, drive the lean toward a home win.",
+      "generated_at": "2026-12-19T10:47:24.488Z"
+    },
+    "premier_league|2026-12-29|Tottenham Hotspur FC|Brighton & Hove Albion FC": {
+      "text": "Brighton’s recent win over Everton and Tottenham’s loss to Hull City drive the lean toward an away win.",
+      "generated_at": "2026-12-19T10:47:25.229Z"
+    },
+    "premier_league|2026-12-29|Everton FC|Manchester City FC": {
+      "text": "Manchester City's stronger recent form against Everton's winless run drives the lean toward an away win.",
+      "generated_at": "2026-12-19T10:47:25.920Z"
+    },
+    "primeira_liga|2026-12-29|Casa Pia|FC Famalicao": {
+      "text": "Famalicao's stronger recent form, including two wins, drives the lean toward an away victory over a Casa Pia side without a win in five.",
+      "generated_at": "2026-12-19T10:47:26.575Z"
+    },
+    "primeira_liga|2026-12-29|Benfica|Sporting CP": {
+      "text": "Benfica’s five straight wins and strong home scoring drive the lean toward a home victory over Sporting CP.",
+      "generated_at": "2026-12-19T10:47:27.388Z"
     }
   },
   "storylines": {
@@ -7576,6 +7596,11 @@
       "text": "Guyana sit first of 37 teams in the Concacaf Nations League with 18 points and a goal difference of +22, having won all six of their matches. Their last five results were wins over the Cayman Islands (2-0 at home), Dominica (5-1 away), Dominica (8-1 at home), the Cayman Islands (6-0 away) and Puerto Rico (4-2 at home).",
       "kind": "hot",
       "generated_at": "2026-12-15T13:19:20.516Z"
+    },
+    "serie_a|SS Lazio|2026-12-14": {
+      "text": "SS Lazio sit first in Serie A with 42 points, a goal difference of +25, and a record of 13 wins, 3 draws, and 0 losses. Their last five results are a 3-0 home win over US Lecce, a 2-1 away win at Torino FC, a 2-2 home draw with Atalanta BC, a 2-1 home win over AS Roma, and a 6-2 away win at Frosinone Calcio, with Frosinone Calcio v SS Lazio next on 2026-12-20.",
+      "kind": "hot",
+      "generated_at": "2026-12-19T10:47:28.232Z"
     }
   }
 }
