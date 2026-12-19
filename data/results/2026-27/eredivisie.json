@@ -1728,13 +1728,25 @@
       "date": "2026-12-19",
       "team1": "Excelsior",
       "team2": "AZ Alkmaar",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-19",
       "team1": "Fortuna Sittard",
       "team2": "Sparta Rotterdam",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-19",

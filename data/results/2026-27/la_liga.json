@@ -2203,25 +2203,37 @@
       "date": "2026-12-19",
       "team1": "Sevilla FC",
       "team2": "Real Racing Club de Santander",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-19",
       "team1": "Valencia CF",
       "team2": "RCD Espanyol de Barcelona",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-19",
       "team1": "CA Osasuna",
       "team2": "Villarreal CF",
-      "neutral": false
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "FC Barcelona",
-      "team2": "Real Sociedad de Fútbol",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "round": "Matchday 17",

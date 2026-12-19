@@ -1945,19 +1945,25 @@
       "date": "2026-12-19",
       "team1": "US Sassuolo Calcio",
       "team2": "Parma Calcio 1913",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-19",
       "team1": "AC Milan",
       "team2": "Como 1907",
-      "neutral": false
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "AS Roma",
-      "team2": "Juventus FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "round": "Matchday 16",
