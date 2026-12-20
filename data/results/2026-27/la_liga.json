@@ -2257,13 +2257,25 @@
       "date": "2026-12-20",
       "team1": "Getafe CF",
       "team2": "Levante UD",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-20",
       "team1": "Deportivo Alavés",
       "team2": "Elche CF",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "round": "Matchday 17",
@@ -2287,19 +2299,31 @@
       "date": "2026-12-20",
       "team1": "RC Celta de Vigo",
       "team2": "Club Atlético de Madrid",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-20",
       "team1": "Rayo Vallecano de Madrid",
       "team2": "Málaga CF",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
+      "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "RC Deportivo La Coruña",
-      "team2": "Real Madrid CF",
-      "neutral": false
+      "team2": "Real Madrid CF"
     },
     {
       "round": "Matchday 17",

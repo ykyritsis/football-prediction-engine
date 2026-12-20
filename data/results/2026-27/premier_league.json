@@ -2090,25 +2090,49 @@
       "date": "2026-12-20",
       "team1": "Brighton & Hove Albion FC",
       "team2": "Ipswich Town FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-20",
       "team1": "Nottingham Forest FC",
       "team2": "Everton FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-20",
       "team1": "Sunderland AFC",
       "team2": "Crystal Palace FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-20",
       "team1": "Arsenal FC",
       "team2": "Manchester United FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-21",

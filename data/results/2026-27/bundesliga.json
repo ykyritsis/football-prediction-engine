@@ -1548,19 +1548,37 @@
       "date": "2026-12-20",
       "team1": "SC Freiburg",
       "team2": "VfB Stuttgart",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-20",
       "team1": "1. FC Union Berlin",
       "team2": "TSG 1899 Hoffenheim",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          5
+        ]
+      }
     },
     {
       "date": "2026-12-20",
       "team1": "FC Schalke 04",
       "team2": "Borussia Mönchengladbach",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "round": "Matchday 15",
