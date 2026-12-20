@@ -5468,5 +5468,45 @@
     "text": "Benfica host Sporting CP in the Primeira Liga on 2026-12-29. A statistical model forecasts a 2-1 scoreline for this fixture, which is a model forecast rather than a prediction of the result.",
     "date": "2026-12-29",
     "generated_at": "2026-12-19T10:47:26.568Z"
+  },
+  "premier_league|2026-12-30|Fulham FC|Arsenal FC": {
+    "text": "Fulham FC host Arsenal FC in the Premier League on 2026-12-30. A statistical model forecasts a 0-1 scoreline for the match.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:51:54.025Z"
+  },
+  "premier_league|2026-12-30|Coventry City FC|Brentford FC": {
+    "text": "Coventry City FC host Brentford FC in the Premier League on 2026-12-30. A statistical model forecasts a 1-2 scoreline for this fixture, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:51:54.634Z"
+  },
+  "premier_league|2026-12-30|Newcastle United FC|Nottingham Forest FC": {
+    "text": "Newcastle United FC host Nottingham Forest FC in the Premier League on 2026-12-30. A statistical model forecasts a 1-0 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:51:55.656Z"
+  },
+  "premier_league|2026-12-30|Manchester United FC|Sunderland AFC": {
+    "text": "Manchester United FC host Sunderland AFC in the Premier League on 2026-12-30. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:51:56.531Z"
+  },
+  "premier_league|2026-12-30|Crystal Palace FC|AFC Bournemouth": {
+    "text": "Crystal Palace FC host AFC Bournemouth in the Premier League on 2026-12-30. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:51:57.117Z"
+  },
+  "premier_league|2026-12-30|Aston Villa FC|Liverpool FC": {
+    "text": "Aston Villa FC host Liverpool FC in the Premier League on 2026-12-30. A statistical model forecasts a 2-1 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:51:58.590Z"
+  },
+  "premier_league|2026-12-30|Ipswich Town FC|Chelsea FC": {
+    "text": "Ipswich Town FC host Chelsea FC in the Premier League on 2026-12-30. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:51:59.398Z"
+  },
+  "primeira_liga|2026-12-30|Estoril|Alverca": {
+    "text": "Estoril host Alverca in the Primeira Liga on 2026-12-30. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2026-12-30",
+    "generated_at": "2026-12-20T10:52:00.388Z"
   }
 }

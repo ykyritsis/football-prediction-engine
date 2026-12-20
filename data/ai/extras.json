@@ -4419,6 +4419,38 @@
     "primeira_liga|2026-12-29|Benfica|Sporting CP": {
       "text": "Benfica’s five straight wins and strong home scoring drive the lean toward a home victory over Sporting CP.",
       "generated_at": "2026-12-19T10:47:27.388Z"
+    },
+    "premier_league|2026-12-30|Fulham FC|Arsenal FC": {
+      "text": "Arsenal’s stronger recent form, including a 4-1 win, against Fulham’s three losses in five drives the lean to an Arsenal win.",
+      "generated_at": "2026-12-20T10:51:54.342Z"
+    },
+    "premier_league|2026-12-30|Coventry City FC|Brentford FC": {
+      "text": "Brentford’s stronger recent form, including wins over Manchester United and Fulham, drives the lean toward an away win against struggling Coventry.",
+      "generated_at": "2026-12-20T10:51:54.952Z"
+    },
+    "premier_league|2026-12-30|Newcastle United FC|Nottingham Forest FC": {
+      "text": "Newcastle's strong recent form, with four wins in five, drives the lean toward a home win over a Forest side that has drawn three straight.",
+      "generated_at": "2026-12-20T10:51:55.694Z"
+    },
+    "premier_league|2026-12-30|Manchester United FC|Sunderland AFC": {
+      "text": "Manchester United's recent home win over Coventry and Sunderland's winless run of two losses and two draws drive the lean to a narrow home win.",
+      "generated_at": "2026-12-20T10:51:56.374Z"
+    },
+    "premier_league|2026-12-30|Crystal Palace FC|AFC Bournemouth": {
+      "text": "Bournemouth’s stronger recent form and Crystal Palace’s defensive struggles drive the lean toward an away win.",
+      "generated_at": "2026-12-20T10:51:57.053Z"
+    },
+    "premier_league|2026-12-30|Aston Villa FC|Liverpool FC": {
+      "text": "Aston Villa’s strong recent home form and six-goal away win, against Liverpool’s inconsistent away results, drive the lean to an Aston Villa win.",
+      "generated_at": "2026-12-20T10:51:58.405Z"
+    },
+    "premier_league|2026-12-30|Ipswich Town FC|Chelsea FC": {
+      "text": "Chelsea's stronger recent form, including wins over Crystal Palace and Liverpool, drives the lean toward an away win against struggling Ipswich.",
+      "generated_at": "2026-12-20T10:52:00.349Z"
+    },
+    "primeira_liga|2026-12-30|Estoril|Alverca": {
+      "text": "Alverca’s stronger recent form, including two wins in their last five, drives the lean toward an away win despite Estoril’s home victory last time out.",
+      "generated_at": "2026-12-20T10:52:01.560Z"
     }
   },
   "storylines": {
@@ -7601,6 +7633,21 @@
       "text": "SS Lazio sit first in Serie A with 42 points, a goal difference of +25, and a record of 13 wins, 3 draws, and 0 losses. Their last five results are a 3-0 home win over US Lecce, a 2-1 away win at Torino FC, a 2-2 home draw with Atalanta BC, a 2-1 home win over AS Roma, and a 6-2 away win at Frosinone Calcio, with Frosinone Calcio v SS Lazio next on 2026-12-20.",
       "kind": "hot",
       "generated_at": "2026-12-19T10:47:28.232Z"
+    },
+    "premier_league|Newcastle United FC|2026-12-14": {
+      "text": "Newcastle United FC sit seventh in the Premier League with 25 points, a goal difference of +4 and a record of 7W 4D 5L. They have won four of their last five matches, most recently 4-1 away at Brentford FC, and next face Manchester City FC at home on 2026-12-26.",
+      "kind": "hot",
+      "generated_at": "2026-12-20T10:52:02.577Z"
+    },
+    "serie_a|US Lecce|2026-12-14": {
+      "text": "US Lecce sit 16th of 20 in Serie A with 13 points, a goal difference of -18 and a record of 4W 1D 11L. Their last five results were a 0-3 loss at SS Lazio, a 1-2 home loss to Atalanta BC, a 1-0 win at SSC Napoli, a 0-1 home loss to US Sassuolo Calcio and a 1-5 home loss to FC Internazionale Milano, with US Lecce v FC Internazionale Milano next on 2026-12-20.",
+      "kind": "cold",
+      "generated_at": "2026-12-20T10:52:03.880Z"
+    },
+    "bundesliga|SC Paderborn 07|2026-12-14": {
+      "text": "SC Paderborn 07 sit 15th of 18 in the Bundesliga with 13 points, a goal difference of -5 and a record of 3W 4D 7L. Their last five results were a 0-4 loss at Bayer 04 Leverkusen, an 8-1 home win over FC Schalke 04, a 0-1 loss at FC Bayern München, a 1-4 home loss to SV 07 Elversberg and a 2-3 loss at FC Augsburg, ahead of a home fixture against RB Leipzig on 2027-01-09.",
+      "kind": "cold",
+      "generated_at": "2026-12-20T10:52:05.056Z"
     }
   }
 }

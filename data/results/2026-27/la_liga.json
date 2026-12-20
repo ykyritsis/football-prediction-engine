@@ -2236,6 +2236,18 @@
       }
     },
     {
+      "date": "2026-12-19",
+      "team1": "FC Barcelona",
+      "team2": "Real Sociedad de Fútbol",
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
+    },
+    {
       "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "Athletic Club",

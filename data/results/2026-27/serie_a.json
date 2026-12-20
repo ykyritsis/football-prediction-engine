@@ -1966,6 +1966,18 @@
       }
     },
     {
+      "date": "2026-12-19",
+      "team1": "AS Roma",
+      "team2": "Juventus FC",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
+    },
+    {
       "round": "Matchday 16",
       "date": "2026-12-20",
       "team1": "AC Milan",
