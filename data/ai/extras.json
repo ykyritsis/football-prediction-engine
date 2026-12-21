@@ -7648,6 +7648,126 @@
       "text": "SC Paderborn 07 sit 15th of 18 in the Bundesliga with 13 points, a goal difference of -5 and a record of 3W 4D 7L. Their last five results were a 0-4 loss at Bayer 04 Leverkusen, an 8-1 home win over FC Schalke 04, a 0-1 loss at FC Bayern München, a 1-4 home loss to SV 07 Elversberg and a 2-3 loss at FC Augsburg, ahead of a home fixture against RB Leipzig on 2027-01-09.",
       "kind": "cold",
       "generated_at": "2026-12-20T10:52:05.056Z"
+    },
+    "premier_league|Manchester United FC|2026-12-21": {
+      "text": "Manchester United FC are currently 20th of 20 in the Premier League with 11 points, a goal difference of -14, and a record of 2W 5D 9L. Their last five results were a 0-4 home loss to Brentford FC, a 1-2 away loss to Newcastle United FC, a 3-1 home win over Coventry City FC, a 1-2 away loss to Crystal Palace FC, and a 2-3 away loss to Arsenal FC, with Nottingham Forest FC next at home on 2026-12-27.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:38.982Z"
+    },
+    "premier_league|Ipswich Town FC|2026-12-21": {
+      "text": "Ipswich Town FC sit 19th of 20 in the Premier League with 12 points, a goal difference of -17 and a record of 3W 3D 10L. Their last five results were a 2-2 home draw with Aston Villa FC, a 0-2 away loss to Coventry City FC, a 1-2 away loss to Leeds United FC, a 0-3 home loss to Newcastle United FC and a 0-4 away loss to Brighton & Hove Albion FC, with Brentford FC next at home on 2026-12-26.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:39.841Z"
+    },
+    "premier_league|Newcastle United FC|2026-12-21": {
+      "text": "Newcastle United FC are seventh in the Premier League with 25 points, a goal difference of +4 and a record of 7W 4D 5L. They have won four of their last five matches, including a 4-1 away win at Brentford FC, and next face Manchester City FC at home on 2026-12-26.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:40.653Z"
+    },
+    "la_liga|Málaga CF|2026-12-21": {
+      "text": "Málaga CF sit 20th of 20 in La Liga with 5 points, a goal difference of -28 and a record of 0W 5D 12L. The team has lost each of its last five matches and next faces Elche CF on 2027-01-03.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:41.437Z"
+    },
+    "la_liga|FC Barcelona|2026-12-21": {
+      "text": "FC Barcelona sit first in La Liga with 51 points, a goal difference of +53 and a record of 17 wins, 0 draws and 1 loss. The team has won its last five matches, most recently 3-0 at home against Real Sociedad, and next faces RCD Espanyol away on 3 January 2027.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:42.346Z"
+    },
+    "la_liga|RC Celta de Vigo|2026-12-21": {
+      "text": "RC Celta de Vigo sit 17th of 20 in La Liga with 14 points, a goal difference of -7 and a record of 2W 8D 7L. Their last five results were four losses and one draw, and their next fixture is against RC Deportivo La Coruña on 2027-01-03.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:43.039Z"
+    },
+    "serie_a|Parma Calcio 1913|2026-12-21": {
+      "text": "Parma Calcio 1913 sit 20th of 20 in Serie A with 11 points, a goal difference of -18 and a record of 3W 2D 11L. Their last five results were a 1-5 home loss to AS Roma, a 0-3 away loss to Frosinone Calcio, a 0-1 away loss to AC Milan, a 1-0 home win over ACF Fiorentina and a 1-4 away loss to US Sassuolo Calcio, ahead of their fixture against SSC Napoli on 2027-01-03.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:43.997Z"
+    },
+    "serie_a|SS Lazio|2026-12-21": {
+      "text": "SS Lazio sit first in Serie A with 42 points, a goal difference of +25 and a record of 13 wins, 3 draws and 0 losses. Their last five results were a 3-0 home win over US Lecce, a 2-1 away win at Torino FC, a 2-2 home draw with Atalanta BC, a 2-1 home win over AS Roma and a 6-2 away win at Frosinone Calcio, with ACF Fiorentina next on 2027-01-03.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:44.826Z"
+    },
+    "serie_a|ACF Fiorentina|2026-12-21": {
+      "text": "ACF Fiorentina sit 17th of 20 in Serie A with 12 points, a goal difference of -13, and a record of 3W 3D 10L. Their last five results were a 0-3 loss at AC Monza, a 0-1 loss at Udinese Calcio, a 3-1 home win over Cagliari Calcio, a 0-1 loss at Parma Calcio 1913, and a 1-3 home loss to Bologna FC 1909, with SS Lazio next at home on 2027-01-03.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:45.698Z"
+    },
+    "bundesliga|1. FC Union Berlin|2026-12-21": {
+      "text": "1. FC Union Berlin sit 17th of 18 in the Bundesliga with 7 points, a goal difference of -25, and a record of 1W 4D 9L. They have lost each of their last five matches, most recently 1-5 at home to TSG 1899 Hoffenheim, and next face SV Werder Bremen away on 2027-01-09.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:46.445Z"
+    },
+    "bundesliga|Bayer 04 Leverkusen|2026-12-21": {
+      "text": "Bayer 04 Leverkusen sit first in the Bundesliga with 31 points, a goal difference of +16 and a record of 10W 1D 3L. They have won their last five matches, most recently 4-1 at home against Eintracht Frankfurt, and next face Hamburger SV away on 2027-01-09.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:47.180Z"
+    },
+    "bundesliga|SC Paderborn 07|2026-12-21": {
+      "text": "SC Paderborn 07 sit 15th of 18 in the Bundesliga with 13 points, a goal difference of -5 and a record of 3W 4D 7L. They have lost four of their last five matches, including a 0-4 defeat at Bayer 04 Leverkusen and a 1-4 home loss to SV 07 Elversberg, and next face RB Leipzig on 2027-01-09.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:48.085Z"
+    },
+    "ligue_1|Paris Saint-Germain FC|2026-12-21": {
+      "text": "Paris Saint-Germain FC are top of Ligue 1 with 35 points from 14 matches, a goal difference of +19 and a record of 11 wins, 2 draws and 1 loss. The team have won each of their last five league matches, most recently 2-0 at home against Paris FC, and next face Racing Club de Lens away on 2027-01-03.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:48.898Z"
+    },
+    "ligue_1|Angers SCO|2026-12-21": {
+      "text": "Angers SCO sit 17th of 18 in Ligue 1 with 11 points, a goal difference of -17 and a record of 3W 2D 9L. They lost four of their last five matches before a 1-0 home win over RC Strasbourg Alsace, and next face Toulouse FC away on 2027-01-02.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:49.829Z"
+    },
+    "ligue_1|Olympique de Marseille|2026-12-21": {
+      "text": "Olympique de Marseille sit second in Ligue 1 with 27 points, a goal difference of +11, and a record of nine wins, no draws, and five losses. They have won four of their last five matches, most recently 2-1 away to Olympique Lyonnais, and next face Stade Brestois 29 away on 2027-01-02.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:50.568Z"
+    },
+    "primeira_liga|Benfica|2026-12-21": {
+      "text": "Benfica sit second of 18 in the Primeira Liga with 37 points, a goal difference of +29 and a record of 12 wins, 1 draw and 1 loss. They have won each of their last five matches, most recently 3-2 at home against Braga, and next face Rio Ave away on 2026-12-21.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:51.326Z"
+    },
+    "primeira_liga|FC Porto|2026-12-21": {
+      "text": "FC Porto are top of the Primeira Liga with 40 points from 13 wins and 1 draw, and a goal difference of +25. Their last five results were a 4-0 home win over Estoril, a 2-1 away win at Vitória de Guimaraes, a 2-0 home win over Sporting CP, a 2-2 away draw at Santa Clara, and a 3-2 home win over Estrela, with FC Famalicao v FC Porto next on 2026-12-21.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:52.179Z"
+    },
+    "primeira_liga|Maritimo|2026-12-21": {
+      "text": "Maritimo sit 17th of 18 in the Primeira Liga with 9 points, a goal difference of -15, and a record of 2W 3D 9L. Their last five results were four losses and a draw, and their next fixture is against Braga on 2026-12-27.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:52.888Z"
+    },
+    "eredivisie|PSV Eindhoven|2026-12-21": {
+      "text": "PSV Eindhoven sit first in the Eredivisie with 41 points from 13 wins, 2 draws and 2 losses, and a goal difference of +37. They have won their last five matches, most recently 1-0 at home against PEC Zwolle, and next face Feyenoord Rotterdam away on 2027-01-10.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:53.630Z"
+    },
+    "eredivisie|Heerenveen|2026-12-21": {
+      "text": "Heerenveen sit third in the Eredivisie with 34 points, a goal difference of +15 and a record of 10W 4D 3L. They have won four of their last five matches, drawing the most recent 0-0 away to FC Utrecht, and next face AZ Alkmaar away on 2027-01-09.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:54.383Z"
+    },
+    "eredivisie|Feyenoord Rotterdam|2026-12-21": {
+      "text": "Feyenoord Rotterdam sit sixth of 18 in the Eredivisie with 26 points, a goal difference of +13 and a record of 7W 5D 5L. Their last five matches produced one draw and four defeats, and their next fixture is at home to PSV Eindhoven on 2027-01-10.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:55.298Z"
+    },
+    "belgian_pro_league|Union St.-Gilloise|2026-12-21": {
+      "text": "Union St.-Gilloise sit first in the Belgian Pro League with 39 points, a goal difference of +30 and a record of 12 wins, 3 draws and 0 losses. Their last five matches produced four wins and a draw, and their next fixture is away to Standard Liege on 2026-12-26.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:56.096Z"
+    },
+    "belgian_pro_league|KV Mechelen|2026-12-21": {
+      "text": "KV Mechelen sit 16th of 18 in the Belgian Pro League with 13 points, a goal difference of -17, and a record of 3W 4D 8L. Their last five results were four defeats and a 1-1 draw at Waasland-Beveren, and they next face Zulte-Waregem on 2026-12-27.",
+      "kind": "cold",
+      "generated_at": "2026-12-21T12:59:56.902Z"
+    },
+    "belgian_pro_league|Anderlecht|2026-12-21": {
+      "text": "Anderlecht sit third in the Belgian Pro League with 32 points, a goal difference of +9 and a record of 10W 2D 3L. They have won their last four matches, including a 2-0 away win over Standard Liege, and next face Sint-Truidense on 2026-12-27.",
+      "kind": "hot",
+      "generated_at": "2026-12-21T12:59:57.781Z"
     }
   }
 }

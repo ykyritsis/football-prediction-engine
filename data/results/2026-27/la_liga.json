@@ -2320,10 +2320,16 @@
       }
     },
     {
-      "round": "Matchday 17",
       "date": "2026-12-20",
       "team1": "RC Deportivo La Coruña",
-      "team2": "Real Madrid CF"
+      "team2": "Real Madrid CF",
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          3
+        ]
+      }
     },
     {
       "round": "Matchday 17",

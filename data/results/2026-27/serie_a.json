@@ -2002,10 +2002,16 @@
       "team2": "SS Lazio"
     },
     {
-      "round": "Matchday 16",
       "date": "2026-12-20",
       "team1": "Atalanta BC",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-20",

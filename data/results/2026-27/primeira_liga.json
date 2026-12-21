@@ -1656,7 +1656,13 @@
       "date": "2026-12-20",
       "team1": "Santa Clara",
       "team2": "Vitória de Guimaraes",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-20",

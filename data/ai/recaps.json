@@ -2973,5 +2973,50 @@
     "text": "Recent Süper Lig results saw Kocaelispor beat Genclerbirligi 2-1, Caykur Rizespor defeat Istanbul Basaksehir 2-0, Goztepe beat Konyaspor 3-1, Fenerbahce beat Trabzonspor 3-1, and Besiktas win 3-1 at Gaziantep FK. Amed SFK's 3-0 win over Goztepe was the biggest margin, while Kasimpasa 0-0 Fenerbahce, Istanbul Basaksehir 1-1 Erzurum BB, and Galatasaray 1-1 Alanyaspor were draws, with Konyaspor beating Eyupspor 1-0.",
     "name": "Süper Lig",
     "generated_at": "2026-12-20T10:52:04.010Z"
+  },
+  "belgian_pro_league|2026-12-21": {
+    "text": "Sint-Truidense's 5-1 win over KV Kortrijk was the biggest margin of the recent Belgian Pro League results. There were four draws: Waasland-Beveren 1-1 KV Mechelen, Cercle Brugge KSV 3-3 Zulte-Waregem, Lommel SK 3-3 RAAL La Louvière, and Union St.-Gilloise 2-2 Club Brugge.",
+    "name": "Belgian Pro League",
+    "generated_at": "2026-12-21T12:59:38.888Z"
+  },
+  "bundesliga|2026-12-21": {
+    "text": "The biggest margin of the recent Bundesliga round came as TSG 1899 Hoffenheim won 5-1 at 1. FC Union Berlin, while Bayer 04 Leverkusen beat Eintracht Frankfurt 4-1. There were draws between SV 07 Elversberg and Hamburger SV (1-1) and between 1. FSV Mainz 05 and 1. FC Köln (2-2).",
+    "name": "Bundesliga",
+    "generated_at": "2026-12-21T12:59:39.746Z"
+  },
+  "conference_league|2026-12-21": {
+    "text": "AS Monaco FC and Riga FC both recorded 6-0 wins, the biggest margins of the recent Conference League results. FC Midtjylland drew 0-0 with Hajduk Split, Inter D'Escaldes drew 0-0 with AGF, and Panathinaikos drew 1-1 with Brighton & Hove Albion FC.",
+    "name": "Conference League",
+    "generated_at": "2026-12-21T12:59:40.578Z"
+  },
+  "eredivisie|2026-12-21": {
+    "text": "FC Twente's 4-1 win at Feyenoord Rotterdam was the biggest margin of the recent Eredivisie round, while NEC Nijmegen also won 3-0 against ADO Den Haag. There were two draws: FC Utrecht 0-0 Heerenveen and Go Ahead Eagles 0-0 Ajax Amsterdam.",
+    "name": "Eredivisie",
+    "generated_at": "2026-12-21T12:59:41.377Z"
+  },
+  "la_liga|2026-12-21": {
+    "text": "Sevilla FC recorded the biggest margin of the recent La Liga round with a 4-0 win over Real Racing Club de Santander, while Real Madrid CF also impressed with a 3-0 victory at RC Deportivo La Coruña. The only draw came as RCD Espanyol de Barcelona and RC Celta de Vigo finished 1-1, with Espanyol later beating Valencia CF 2-0.",
+    "name": "La Liga",
+    "generated_at": "2026-12-21T12:59:42.220Z"
+  },
+  "premier_league|2026-12-21": {
+    "text": "Brighton & Hove Albion FC recorded the biggest margin of the recent Premier League results with a 4-0 win over Ipswich Town FC. AFC Bournemouth and Coventry City FC drew 1-1, while Sunderland AFC and Crystal Palace FC played out a 2-2 draw.",
+    "name": "Premier League",
+    "generated_at": "2026-12-21T12:59:42.890Z"
+  },
+  "primeira_liga|2026-12-21": {
+    "text": "Benfica beat Braga 3-2 in the standout result, while Alverca lost 0-1 to Gil Vicente. The round also produced four draws: Arouca 1-1 Casa Pia, C.D. Nacional 1-1 Moreirense, Estrela 1-1 Maritimo, and Santa Clara 1-1 Vitória de Guimaraes.",
+    "name": "Primeira Liga",
+    "generated_at": "2026-12-21T12:59:43.760Z"
+  },
+  "serie_a|2026-12-21": {
+    "text": "Frosinone Calcio fell 2-6 to SS Lazio, the biggest margin in the recent Serie A results, while US Lecce lost 1-5 to FC Internazionale Milano. AC Milan drew 1-1 with Como 1907 and Atalanta BC drew 2-2 with SSC Napoli.",
+    "name": "Serie A",
+    "generated_at": "2026-12-21T12:59:44.571Z"
+  },
+  "super_lig|2026-12-21": {
+    "text": "Recent Süper Lig results saw Besiktas beat Gaziantep FK 3-1 and Caykur Rizespor 3-0, while Amed SFK's 3-0 win over Goztepe matched the biggest margin. Draws came from Kasimpasa 0-0 Fenerbahce, Istanbul Basaksehir 1-1 Erzurum BB, Galatasaray 1-1 Alanyaspor, and Samsunspor 1-1 Gaziantep FK. Konyaspor beat Eyupspor 1-0 and Genclerbirligi beat Çorum FK 2-1.",
+    "name": "Süper Lig",
+    "generated_at": "2026-12-21T12:59:45.536Z"
   }
 }
