@@ -1698,7 +1698,13 @@
       "date": "2026-12-22",
       "team1": "Braga",
       "team2": "Académico de Viseu",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-22",
