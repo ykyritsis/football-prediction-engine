@@ -5573,5 +5573,20 @@
     "text": "AS Monaco FC host OGC Nice in Ligue 1 on 2027-01-02. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2027-01-02",
     "generated_at": "2026-12-23T12:20:22.892Z"
+  },
+  "ligue_1|2027-01-02|Paris FC|Le Havre AC": {
+    "text": "Paris FC host Le Havre AC in Ligue 1 on 2027-01-02. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2026-12-23T21:57:18.513Z"
+  },
+  "ligue_1|2027-01-02|FC Lorient|AJ Auxerre": {
+    "text": "FC Lorient host AJ Auxerre in Ligue 1 on 2027-01-02. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2026-12-23T21:57:19.145Z"
+  },
+  "ligue_1|2027-01-02|Lille OSC|RC Strasbourg Alsace": {
+    "text": "Lille OSC host RC Strasbourg Alsace in Ligue 1 on 2027-01-02. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2026-12-23T21:57:19.773Z"
   }
 }
