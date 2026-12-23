@@ -1710,7 +1710,13 @@
       "date": "2026-12-22",
       "team1": "Sporting CP",
       "team2": "Estoril",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-27",

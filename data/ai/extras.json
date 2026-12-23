@@ -4455,6 +4455,66 @@
     "premier_league|2027-01-01|Leeds United FC|Everton FC": {
       "text": "Leeds United's strong home form, including three home wins, drives the lean toward a Leeds win against an Everton side winless in five.",
       "generated_at": "2026-12-22T12:42:27.037Z"
+    },
+    "premier_league|2027-01-02|Brighton & Hove Albion FC|Manchester United FC": {
+      "text": "Brighton's recent home wins and Manchester United's poor away form drive the lean toward a Brighton victory.",
+      "generated_at": "2026-12-23T12:20:13.417Z"
+    },
+    "premier_league|2027-01-02|Brentford FC|Crystal Palace FC": {
+      "text": "Brentford's strong recent form, including wins over Manchester United and Fulham, plus Crystal Palace's leaky defence, drives the lean to a Brentford home win.",
+      "generated_at": "2026-12-23T12:20:14.255Z"
+    },
+    "premier_league|2027-01-02|Arsenal FC|Ipswich Town FC": {
+      "text": "Arsenal's recent home wins and Ipswich's four straight defeats drive the lean toward an Arsenal victory.",
+      "generated_at": "2026-12-23T12:20:14.837Z"
+    },
+    "premier_league|2027-01-02|Sunderland AFC|Hull City AFC": {
+      "text": "Hull City's strong recent form, including three wins in five, drives the lean toward an away win over Sunderland.",
+      "generated_at": "2026-12-23T12:20:15.529Z"
+    },
+    "premier_league|2027-01-02|Liverpool FC|Coventry City FC": {
+      "text": "Liverpool’s stronger recent home form and Coventry’s heavy recent defeats drive the lean toward a Liverpool win.",
+      "generated_at": "2026-12-23T12:20:16.129Z"
+    },
+    "premier_league|2027-01-02|Nottingham Forest FC|Fulham FC": {
+      "text": "Nottingham Forest's unbeaten recent run and home wins, against Fulham's three straight defeats, drive the lean to a Forest win.",
+      "generated_at": "2026-12-23T12:20:16.899Z"
+    },
+    "premier_league|2027-01-02|AFC Bournemouth|Aston Villa FC": {
+      "text": "Aston Villa's strong recent form, including three wins in their last five, drives the lean toward an away win at Bournemouth.",
+      "generated_at": "2026-12-23T12:20:17.540Z"
+    },
+    "ligue_1|2027-01-02|Le Mans FC|Olympique Lyonnais": {
+      "text": "Lyon’s stronger overall profile and Le Mans’ recent home draw and loss support a narrow away win.",
+      "generated_at": "2026-12-23T12:20:18.159Z"
+    },
+    "ligue_1|2027-01-02|Stade Brestois 29|Olympique de Marseille": {
+      "text": "Marseille's four wins in five, including away victories, outweigh Brest's recent back-to-back home and away defeats.",
+      "generated_at": "2026-12-23T12:20:18.924Z"
+    },
+    "ligue_1|2027-01-02|ES Troyes AC|Stade Rennais FC 1901": {
+      "text": "Rennes' back-to-back high-scoring wins and Troyes' three losses in five recent matches drive the lean toward an away win.",
+      "generated_at": "2026-12-23T12:20:19.615Z"
+    },
+    "ligue_1|2027-01-02|Toulouse FC|Angers SCO": {
+      "text": "Toulouse’s stronger recent form and home advantage against an Angers side with four losses in five drive the lean to a Toulouse win.",
+      "generated_at": "2026-12-23T12:20:20.354Z"
+    },
+    "ligue_1|2027-01-02|AS Monaco FC|OGC Nice": {
+      "text": "Monaco's two recent wins and home advantage, against Nice's three straight losses, drive the lean toward a Monaco victory.",
+      "generated_at": "2026-12-23T12:20:21.097Z"
+    },
+    "ligue_1|2027-01-02|Paris FC|Le Havre AC": {
+      "text": "Paris FC's stronger recent home form and Le Havre's poor away record drive the lean toward a narrow Paris FC win.",
+      "generated_at": "2026-12-23T12:20:21.987Z"
+    },
+    "ligue_1|2027-01-02|FC Lorient|AJ Auxerre": {
+      "text": "Lorient's three wins in their last five, including two 2-0 home victories, outweigh Auxerre's winless run of draws and defeats.",
+      "generated_at": "2026-12-23T12:20:22.742Z"
+    },
+    "ligue_1|2027-01-02|Lille OSC|RC Strasbourg Alsace": {
+      "text": "Lille's home advantage and Strasbourg's poor recent form, with four losses in five, drive the lean toward a narrow Lille win.",
+      "generated_at": "2026-12-23T12:20:23.649Z"
     }
   },
   "storylines": {
