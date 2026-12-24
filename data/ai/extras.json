@@ -4515,6 +4515,70 @@
     "ligue_1|2027-01-02|Lille OSC|RC Strasbourg Alsace": {
       "text": "Lille's home advantage and Strasbourg's poor recent form, with four losses in five, drive the lean toward a narrow Lille win.",
       "generated_at": "2026-12-23T12:20:23.649Z"
+    },
+    "premier_league|2027-01-03|Chelsea FC|Newcastle United FC": {
+      "text": "Chelsea's strong recent home wins over Crystal Palace and Liverpool, plus a 3-3 draw at Manchester City, drive the lean to a narrow Chelsea win.",
+      "generated_at": "2026-12-24T12:29:01.009Z"
+    },
+    "premier_league|2027-01-03|Manchester City FC|Tottenham Hotspur FC": {
+      "text": "Manchester City’s home wins and Tottenham’s recent away defeats drive the lean toward a City victory.",
+      "generated_at": "2026-12-24T12:29:01.545Z"
+    },
+    "la_liga|2027-01-03|Real Madrid CF|Getafe CF": {
+      "text": "Real Madrid's strong recent scoring form against Getafe's struggles to score drives the lean toward a home win.",
+      "generated_at": "2026-12-24T12:29:02.293Z"
+    },
+    "la_liga|2027-01-03|Real Sociedad de Fútbol|CA Osasuna": {
+      "text": "Real Sociedad's home advantage and recent 2-0 win over Getafe, against Osasuna's two straight losses, drive the lean to a home win.",
+      "generated_at": "2026-12-24T12:29:02.864Z"
+    },
+    "la_liga|2027-01-03|Levante UD|Valencia CF": {
+      "text": "Valencia’s stronger recent form and Levante’s winless run drive the lean toward an away win.",
+      "generated_at": "2026-12-24T12:29:03.441Z"
+    },
+    "la_liga|2027-01-03|Real Racing Club de Santander|Athletic Club": {
+      "text": "Athletic Club’s stronger recent form, including three wins and two draws, drives the lean toward an away win against Racing’s two losses in their last three.",
+      "generated_at": "2026-12-24T12:29:04.113Z"
+    },
+    "la_liga|2027-01-03|Málaga CF|Elche CF": {
+      "text": "Málaga's five straight losses, including heavy home defeats, drive the lean toward an Elche win despite Elche's own poor form.",
+      "generated_at": "2026-12-24T12:29:04.667Z"
+    },
+    "la_liga|2027-01-03|Real Betis Balompié|Deportivo Alavés": {
+      "text": "Real Betis Balompié's home advantage and attacking output, including a 6-5 win, drive the lean despite Alavés' strong recent form.",
+      "generated_at": "2026-12-24T12:29:05.335Z"
+    },
+    "la_liga|2027-01-03|RC Celta de Vigo|RC Deportivo La Coruña": {
+      "text": "Celta's home edge and Deportivo's poor recent form, including heavy losses, drive the lean toward a narrow Celta win.",
+      "generated_at": "2026-12-24T12:29:05.867Z"
+    },
+    "la_liga|2027-01-03|RCD Espanyol de Barcelona|FC Barcelona": {
+      "text": "Barcelona's five straight wins and prolific scoring, against Espanyol's run of draws, drive the lean to an away win.",
+      "generated_at": "2026-12-24T12:29:06.507Z"
+    },
+    "la_liga|2027-01-03|Villarreal CF|Sevilla FC": {
+      "text": "Villarreal's four straight wins and strong home form drive the lean toward a home victory over Sevilla.",
+      "generated_at": "2026-12-24T12:29:07.047Z"
+    },
+    "la_liga|2027-01-03|Rayo Vallecano de Madrid|Club Atlético de Madrid": {
+      "text": "Atlético’s stronger recent form and Rayo’s heavy home loss to Athletic drive the lean toward an away win.",
+      "generated_at": "2026-12-24T12:29:07.738Z"
+    },
+    "serie_a|2027-01-03|Udinese Calcio|Atalanta BC": {
+      "text": "Atalanta’s stronger recent form and higher scoring output drive the lean toward an away win at Udinese.",
+      "generated_at": "2026-12-24T12:29:08.270Z"
+    },
+    "serie_a|2027-01-03|Como 1907|US Lecce": {
+      "text": "Como’s strong home form and Lecce’s poor recent away and overall results drive the lean toward a Como win.",
+      "generated_at": "2026-12-24T12:29:09.004Z"
+    },
+    "serie_a|2027-01-03|AS Roma|Frosinone Calcio": {
+      "text": "Roma’s strong home scoring and Frosinone’s leaky defense drive the lean toward a Roma win.",
+      "generated_at": "2026-12-24T12:29:09.619Z"
+    },
+    "serie_a|2027-01-03|Parma Calcio 1913|SSC Napoli": {
+      "text": "Napoli’s stronger recent form and Parma’s heavy recent defeats drive the lean toward an away win.",
+      "generated_at": "2026-12-24T12:29:10.157Z"
     }
   },
   "storylines": {

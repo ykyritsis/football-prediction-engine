@@ -5588,5 +5588,65 @@
     "text": "Lille OSC host RC Strasbourg Alsace in Ligue 1 on 2027-01-02. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2027-01-02",
     "generated_at": "2026-12-23T21:57:19.773Z"
+  },
+  "premier_league|2027-01-03|Chelsea FC|Newcastle United FC": {
+    "text": "Chelsea FC host Newcastle United FC in the Premier League on 2027-01-03. A statistical model forecast for the match is a 2-1 scoreline, which is not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:00.975Z"
+  },
+  "premier_league|2027-01-03|Manchester City FC|Tottenham Hotspur FC": {
+    "text": "Manchester City FC host Tottenham Hotspur FC in the Premier League on 2027-01-03. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:01.682Z"
+  },
+  "la_liga|2027-01-03|Real Madrid CF|Getafe CF": {
+    "text": "Real Madrid CF host Getafe CF in La Liga on 2027-01-03. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:02.259Z"
+  },
+  "la_liga|2027-01-03|Real Sociedad de Fútbol|CA Osasuna": {
+    "text": "Real Sociedad de Fútbol host CA Osasuna in La Liga on 2027-01-03. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:02.887Z"
+  },
+  "la_liga|2027-01-03|Levante UD|Valencia CF": {
+    "text": "Levante UD host Valencia CF in La Liga on 2027-01-03. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:03.684Z"
+  },
+  "la_liga|2027-01-03|Real Racing Club de Santander|Athletic Club": {
+    "text": "Real Racing Club de Santander host Athletic Club in La Liga on 2027-01-03. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:04.272Z"
+  },
+  "la_liga|2027-01-03|Málaga CF|Elche CF": {
+    "text": "Málaga CF host Elche CF in La Liga on 2027-01-03. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:04.888Z"
+  },
+  "la_liga|2027-01-03|Real Betis Balompié|Deportivo Alavés": {
+    "text": "Real Betis Balompié host Deportivo Alavés in La Liga on 2027-01-03. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:05.481Z"
+  },
+  "la_liga|2027-01-03|RC Celta de Vigo|RC Deportivo La Coruña": {
+    "text": "RC Celta de Vigo host RC Deportivo La Coruña in La Liga on 2027-01-03. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:06.142Z"
+  },
+  "la_liga|2027-01-03|RCD Espanyol de Barcelona|FC Barcelona": {
+    "text": "RCD Espanyol de Barcelona host FC Barcelona in La Liga on 2027-01-03. The statistical model's forecast for the match is a 0-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:06.795Z"
+  },
+  "la_liga|2027-01-03|Villarreal CF|Sevilla FC": {
+    "text": "Villarreal CF host Sevilla FC in La Liga on 2027-01-03. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:07.867Z"
+  },
+  "la_liga|2027-01-03|Rayo Vallecano de Madrid|Club Atlético de Madrid": {
+    "text": "Rayo Vallecano de Madrid host Club Atlético de Madrid in La Liga on 2027-01-03. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2026-12-24T12:29:08.490Z"
   }
 }
