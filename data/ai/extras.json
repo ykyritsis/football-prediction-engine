@@ -4579,6 +4579,34 @@
     "serie_a|2027-01-03|Parma Calcio 1913|SSC Napoli": {
       "text": "Napoli’s stronger recent form and Parma’s heavy recent defeats drive the lean toward an away win.",
       "generated_at": "2026-12-24T12:29:10.157Z"
+    },
+    "serie_a|2027-01-03|Cagliari Calcio|Genoa CFC": {
+      "text": "Cagliari's narrow home edge and Genoa's recent away and overall struggles drive the lean toward a low-scoring Cagliari win.",
+      "generated_at": "2026-12-24T21:59:46.836Z"
+    },
+    "serie_a|2027-01-03|Torino FC|Venezia FC": {
+      "text": "Torino’s recent home win and stronger overall form against Venezia’s away struggles drive the lean toward a narrow Torino victory.",
+      "generated_at": "2026-12-24T21:59:47.405Z"
+    },
+    "serie_a|2027-01-03|AC Monza|AC Milan": {
+      "text": "AC Milan’s stronger recent form, including three wins and two draws, drives the lean toward an away win over AC Monza.",
+      "generated_at": "2026-12-24T21:59:48.046Z"
+    },
+    "serie_a|2027-01-03|FC Internazionale Milano|US Sassuolo Calcio": {
+      "text": "Inter’s strong recent scoring form and Sassuolo’s weaker recent results drive the lean toward an Inter win.",
+      "generated_at": "2026-12-24T21:59:48.747Z"
+    },
+    "serie_a|2027-01-03|Bologna FC 1909|Juventus FC": {
+      "text": "Juventus's stronger recent form, including a 3-0 away win at Roma, drives the lean toward an away win.",
+      "generated_at": "2026-12-24T21:59:49.386Z"
+    },
+    "serie_a|2027-01-03|ACF Fiorentina|SS Lazio": {
+      "text": "Lazio’s four wins and draw in their last five, contrasted with Fiorentina’s four defeats in five, drive the away-win lean.",
+      "generated_at": "2026-12-24T21:59:50.132Z"
+    },
+    "ligue_1|2027-01-03|Racing Club de Lens|Paris Saint-Germain FC": {
+      "text": "Paris Saint-Germain's five straight wins and stronger recent form drive the lean toward an away victory at Lens.",
+      "generated_at": "2026-12-24T21:59:50.939Z"
     }
   },
   "storylines": {
