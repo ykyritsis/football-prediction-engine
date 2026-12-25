@@ -3153,5 +3153,45 @@
     "text": "Recent Süper Lig results featured draws between Kasimpasa and Fenerbahce, Istanbul Basaksehir and Erzurum BB, Galatasaray and Alanyaspor, and Samsunspor and Gaziantep FK. The biggest margin was Amed SFK's 3-0 win over Goztepe, matching Besiktas's 3-0 victory against Caykur Rizespor. Other results included Konyaspor 1-0 Eyupspor, Genclerbirligi 2-1 Çorum FK, and Kocaelispor 1-0 Trabzonspor.",
     "name": "Süper Lig",
     "generated_at": "2026-12-24T12:29:08.651Z"
+  },
+  "belgian_pro_league|2026-12-25": {
+    "text": "Recent Belgian Pro League action saw Sint-Truidense record the biggest margin with a 5-1 win over KV Kortrijk, while Anderlecht won 0-2 at Standard Liege. There were four draws: Waasland-Beveren 1-1 KV Mechelen, Cercle Brugge KSV 3-3 Zulte-Waregem, Lommel SK 3-3 RAAL La Louvière, and Union St.-Gilloise 2-2 Club Brugge.",
+    "name": "Belgian Pro League",
+    "generated_at": "2026-12-25T12:14:04.515Z"
+  },
+  "bundesliga|2026-12-25": {
+    "text": "Bayer 04 Leverkusen's 4-1 win over Eintracht Frankfurt was the biggest margin of the recent Bundesliga round, while TSG 1899 Hoffenheim also won 5-1 at 1. FC Union Berlin. SV 07 Elversberg drew 1-1 with Hamburger SV and 1. FSV Mainz 05 drew 2-2 with 1. FC Köln. FC Bayern München beat SV Werder Bremen 2-0, RB Leipzig beat Borussia Dortmund 2-0, FC Augsburg edged SC Paderborn 07 3-2, SC Freiburg beat VfB Stuttgart 2-1 and FC Schalke 04 beat Borussia Mönchengladbach 2-1.",
+    "name": "Bundesliga",
+    "generated_at": "2026-12-25T12:14:06.074Z"
+  },
+  "eredivisie|2026-12-25": {
+    "text": "FC Twente's 4-1 win at Feyenoord Rotterdam was the biggest margin of the recent Eredivisie round, while NEC Nijmegen also won 3-0 against ADO Den Haag. There were two draws: FC Utrecht 0-0 Heerenveen and Go Ahead Eagles 0-0 Ajax Amsterdam.",
+    "name": "Eredivisie",
+    "generated_at": "2026-12-25T12:14:06.918Z"
+  },
+  "la_liga|2026-12-25": {
+    "text": "Sevilla FC recorded the biggest margin of the recent La Liga round with a 4-0 win over Real Racing Club de Santander, while FC Barcelona beat Real Sociedad de Fútbol 3-0 and Real Madrid CF won 3-0 at RC Deportivo La Coruña. There were no draws in the listed results, with Rayo Vallecano de Madrid edging Málaga CF 3-2 and Athletic Club beating Real Betis Balompié 2-1.",
+    "name": "La Liga",
+    "generated_at": "2026-12-25T12:14:08.026Z"
+  },
+  "premier_league|2026-12-25": {
+    "text": "Brighton & Hove Albion FC's 4-0 win over Ipswich Town FC was the biggest margin of the recent Premier League results, while Leeds United FC also won 3-0 against Fulham FC. AFC Bournemouth drew 1-1 with Coventry City FC and Sunderland AFC drew 2-2 with Crystal Palace FC.",
+    "name": "Premier League",
+    "generated_at": "2026-12-25T12:14:08.683Z"
+  },
+  "primeira_liga|2026-12-25": {
+    "text": "Benfica's 5-2 win at Rio Ave was the biggest margin of the recent Primeira Liga round, while FC Porto edged FC Famalicao 4-3 and Sporting CP beat Estoril 3-1. Four matches ended level: Arouca 1-1 Casa Pia, C.D. Nacional 1-1 Moreirense, Estrela 1-1 Maritimo and Santa Clara 1-1 Vitória de Guimaraes. Braga also won 3-2 against Académico de Viseu, and Gil Vicente beat Alverca 1-0.",
+    "name": "Primeira Liga",
+    "generated_at": "2026-12-25T12:14:09.633Z"
+  },
+  "serie_a|2026-12-25": {
+    "text": "SS Lazio's 6-2 win over Frosinone Calcio was the biggest margin of the recent Serie A round, while FC Internazionale Milano also won comfortably 5-1 at US Lecce. AC Milan drew 1-1 with Como 1907 and Atalanta BC drew 2-2 with SSC Napoli.",
+    "name": "Serie A",
+    "generated_at": "2026-12-25T12:14:10.414Z"
+  },
+  "super_lig|2026-12-25": {
+    "text": "Amed SFK and Besiktas both recorded 3-0 wins, the biggest margins of the recent Süper Lig round. Kasimpasa vs Fenerbahce, Istanbul Basaksehir vs Erzurum BB, Galatasaray vs Alanyaspor, and Samsunspor vs Gaziantep FK all ended in draws. Konyaspor, Genclerbirligi, and Kocaelispor also picked up wins.",
+    "name": "Süper Lig",
+    "generated_at": "2026-12-25T12:14:11.223Z"
   }
 }
