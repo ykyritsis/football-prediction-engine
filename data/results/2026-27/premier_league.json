@@ -2150,43 +2150,80 @@
       "date": "2026-12-26",
       "team1": "Aston Villa FC",
       "team2": "Leeds United FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-26",
       "team1": "Everton FC",
       "team2": "Sunderland AFC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-26",
       "team1": "Fulham FC",
       "team2": "Brighton & Hove Albion FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "date": "2026-12-26",
       "team1": "Tottenham Hotspur FC",
       "team2": "AFC Bournemouth",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-26",
       "team1": "Ipswich Town FC",
       "team2": "Brentford FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-26",
       "team1": "Hull City AFC",
       "team2": "Liverpool FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
+      "round": "Matchday 17",
       "date": "2026-12-26",
+      "time": "20:00",
       "team1": "Newcastle United FC",
-      "team2": "Manchester City FC",
-      "neutral": false
+      "team2": "Manchester City FC"
     },
     {
       "date": "2026-12-27",
