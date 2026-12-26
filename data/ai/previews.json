@@ -5703,5 +5703,30 @@
     "text": "Ligue 1 action on 2027-01-03 sees Racing Club de Lens host Paris Saint-Germain FC. A statistical model forecast for the match is a 1-2 scoreline, which is not a prediction of the result.",
     "date": "2027-01-03",
     "generated_at": "2026-12-24T21:59:53.257Z"
+  },
+  "premier_league|2027-01-05|Arsenal FC|Brentford FC": {
+    "text": "Arsenal FC host Brentford FC in the Premier League on 2027-01-05. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2026-12-26T11:42:39.904Z"
+  },
+  "premier_league|2027-01-05|Brighton & Hove Albion FC|AFC Bournemouth": {
+    "text": "Brighton & Hove Albion FC host AFC Bournemouth in the Premier League on 2027-01-05. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2026-12-26T11:42:40.524Z"
+  },
+  "premier_league|2027-01-05|Nottingham Forest FC|Hull City AFC": {
+    "text": "Nottingham Forest FC host Hull City AFC in the Premier League on 2027-01-05. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2026-12-26T11:42:41.139Z"
+  },
+  "premier_league|2027-01-05|Everton FC|Aston Villa FC": {
+    "text": "Everton FC host Aston Villa FC in the Premier League on 2027-01-05. A statistical model forecast for the match is a 1-2 scoreline, which is not a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2026-12-26T11:42:41.732Z"
+  },
+  "premier_league|2027-01-05|Sunderland AFC|Liverpool FC": {
+    "text": "Sunderland AFC host Liverpool FC in the Premier League on 2027-01-05. A statistical model forecasts a 0-1 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2026-12-26T11:42:42.350Z"
   }
 }

@@ -4607,6 +4607,26 @@
     "ligue_1|2027-01-03|Racing Club de Lens|Paris Saint-Germain FC": {
       "text": "Paris Saint-Germain's five straight wins and stronger recent form drive the lean toward an away victory at Lens.",
       "generated_at": "2026-12-24T21:59:50.939Z"
+    },
+    "premier_league|2027-01-05|Arsenal FC|Brentford FC": {
+      "text": "Arsenal's back-to-back home wins and Brentford's recent 1-4 home loss drive the lean toward an Arsenal victory.",
+      "generated_at": "2026-12-26T11:42:39.750Z"
+    },
+    "premier_league|2027-01-05|Brighton & Hove Albion FC|AFC Bournemouth": {
+      "text": "Brighton's two straight home wins, including a 4-0 rout, against Bournemouth's winless run of three without victory drive the lean to a home win.",
+      "generated_at": "2026-12-26T11:42:40.342Z"
+    },
+    "premier_league|2027-01-05|Nottingham Forest FC|Hull City AFC": {
+      "text": "Hull City’s stronger recent form, including three wins in five, drives the lean toward an away win.",
+      "generated_at": "2026-12-26T11:42:40.891Z"
+    },
+    "premier_league|2027-01-05|Everton FC|Aston Villa FC": {
+      "text": "Aston Villa’s stronger recent form, including a 2-1 win over Everton, drives the lean toward an away victory.",
+      "generated_at": "2026-12-26T11:42:41.356Z"
+    },
+    "premier_league|2027-01-05|Sunderland AFC|Liverpool FC": {
+      "text": "Liverpool’s recent wins over Sunderland and Tottenham, plus Sunderland’s two home draws, support an away win.",
+      "generated_at": "2026-12-26T11:42:41.951Z"
     }
   },
   "storylines": {
