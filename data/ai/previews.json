@@ -5728,5 +5728,65 @@
     "text": "Sunderland AFC host Liverpool FC in the Premier League on 2027-01-05. A statistical model forecasts a 0-1 scoreline for the match, which is a model forecast and not a prediction of the result.",
     "date": "2027-01-05",
     "generated_at": "2026-12-26T11:42:42.350Z"
+  },
+  "premier_league|2027-01-06|Fulham FC|Tottenham Hotspur FC": {
+    "text": "Fulham FC host Tottenham Hotspur FC in the Premier League on 2027-01-06. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:44.717Z"
+  },
+  "premier_league|2027-01-06|Crystal Palace FC|Chelsea FC": {
+    "text": "Crystal Palace FC host Chelsea FC in the Premier League on 2027-01-06. A statistical model forecasts a 1-2 scoreline for the match, which is not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:45.272Z"
+  },
+  "premier_league|2027-01-06|Ipswich Town FC|Coventry City FC": {
+    "text": "Ipswich Town FC host Coventry City FC in the Premier League on 2027-01-06. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:45.895Z"
+  },
+  "premier_league|2027-01-06|Leeds United FC|Manchester City FC": {
+    "text": "Leeds United FC host Manchester City FC in the Premier League on 2027-01-06. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:46.639Z"
+  },
+  "serie_a|2027-01-06|Frosinone Calcio|Bologna FC 1909": {
+    "text": "Frosinone Calcio host Bologna FC 1909 in Serie A on 2027-01-06. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:47.366Z"
+  },
+  "serie_a|2027-01-06|US Sassuolo Calcio|Udinese Calcio": {
+    "text": "US Sassuolo Calcio host Udinese Calcio in Serie A on 2027-01-06. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:48.008Z"
+  },
+  "serie_a|2027-01-06|Genoa CFC|AC Monza": {
+    "text": "Genoa CFC host AC Monza in Serie A on 2027-01-06. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:48.645Z"
+  },
+  "serie_a|2027-01-06|Venezia FC|AS Roma": {
+    "text": "Venezia FC host AS Roma in Serie A on 2027-01-06. The statistical model's forecast for this match is a 0-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:49.322Z"
+  },
+  "serie_a|2027-01-06|SSC Napoli|Cagliari Calcio": {
+    "text": "SSC Napoli host Cagliari Calcio in Serie A on 2027-01-06. A statistical model forecasts a 1-0 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:49.988Z"
+  },
+  "serie_a|2027-01-06|AC Milan|ACF Fiorentina": {
+    "text": "AC Milan host ACF Fiorentina in Serie A on 2027-01-06. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:50.715Z"
+  },
+  "serie_a|2027-01-06|Juventus FC|Torino FC": {
+    "text": "Juventus FC host Torino FC in Serie A on 2027-01-06. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:51.430Z"
+  },
+  "serie_a|2027-01-06|Atalanta BC|Como 1907": {
+    "text": "Atalanta BC host Como 1907 in Serie A on 2027-01-06. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T11:48:52.003Z"
   }
 }

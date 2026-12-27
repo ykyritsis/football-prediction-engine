@@ -4627,6 +4627,62 @@
     "premier_league|2027-01-05|Sunderland AFC|Liverpool FC": {
       "text": "Liverpool’s recent wins over Sunderland and Tottenham, plus Sunderland’s two home draws, support an away win.",
       "generated_at": "2026-12-26T11:42:41.951Z"
+    },
+    "premier_league|2027-01-06|Fulham FC|Tottenham Hotspur FC": {
+      "text": "Tottenham's recent win over Bournemouth and Fulham's four-game losing run drive the lean toward an away win.",
+      "generated_at": "2026-12-27T11:48:44.739Z"
+    },
+    "premier_league|2027-01-06|Crystal Palace FC|Chelsea FC": {
+      "text": "Chelsea’s recent head-to-head win over Crystal Palace and stronger overall form drive the lean toward an away victory.",
+      "generated_at": "2026-12-27T11:48:45.384Z"
+    },
+    "premier_league|2027-01-06|Ipswich Town FC|Coventry City FC": {
+      "text": "Ipswich’s home edge and Coventry’s poor away form drive the lean to an Ipswich win.",
+      "generated_at": "2026-12-27T11:48:45.979Z"
+    },
+    "premier_league|2027-01-06|Leeds United FC|Manchester City FC": {
+      "text": "Manchester City’s stronger recent form and earlier 2-0 win over Leeds drive the lean toward an away victory.",
+      "generated_at": "2026-12-27T11:48:46.580Z"
+    },
+    "serie_a|2027-01-06|Frosinone Calcio|Bologna FC 1909": {
+      "text": "Bologna's recent away wins and Frosinone's leaky defense drive the lean toward an away victory.",
+      "generated_at": "2026-12-27T11:48:47.275Z"
+    },
+    "serie_a|2027-01-06|US Sassuolo Calcio|Udinese Calcio": {
+      "text": "Sassuolo’s back-to-back wins and home attacking form, plus Udinese’s recent away inconsistency, drive the lean to a Sassuolo win.",
+      "generated_at": "2026-12-27T11:48:47.908Z"
+    },
+    "serie_a|2027-01-06|Genoa CFC|AC Monza": {
+      "text": "AC Monza’s four wins in five, including away victories over Juventus and Venezia, outweigh Genoa’s three losses in four, driving the lean to an away win.",
+      "generated_at": "2026-12-27T11:48:48.566Z"
+    },
+    "serie_a|2027-01-06|Venezia FC|AS Roma": {
+      "text": "Roma’s stronger overall form and Venezia’s recent defensive struggles drive the lean toward an away win.",
+      "generated_at": "2026-12-27T11:48:49.189Z"
+    },
+    "serie_a|2027-01-06|SSC Napoli|Cagliari Calcio": {
+      "text": "Napoli’s stronger recent form and home advantage against a Cagliari side with four losses in five drive the lean toward a Napoli win.",
+      "generated_at": "2026-12-27T11:48:49.817Z"
+    },
+    "serie_a|2027-01-06|AC Milan|ACF Fiorentina": {
+      "text": "AC Milan’s unbeaten recent form and Fiorentina’s four losses in five matches drive the lean toward an AC Milan win.",
+      "generated_at": "2026-12-27T11:48:50.350Z"
+    },
+    "serie_a|2027-01-06|Juventus FC|Torino FC": {
+      "text": "Juventus's strong recent home wins and Torino's winless away run drive the lean toward a Juventus victory.",
+      "generated_at": "2026-12-27T11:48:51.063Z"
+    },
+    "serie_a|2027-01-06|Atalanta BC|Como 1907": {
+      "text": "Como’s strong recent form, including wins over Juventus and Bologna and a draw at Milan, drives the lean toward an away win.",
+      "generated_at": "2026-12-27T11:48:51.748Z"
+    },
+    "serie_a|2027-01-06|SS Lazio|FC Internazionale Milano": {
+      "text": "Inter’s stronger recent scoring form and narrow edge over Lazio drive the lean toward an away win.",
+      "generated_at": "2026-12-27T11:48:52.392Z"
+    },
+    "serie_a|2027-01-06|US Lecce|Parma Calcio 1913": {
+      "text": "Lecce's recent away win over Napoli and Parma's heavy recent defeats drive the lean toward a narrow home win.",
+      "generated_at": "2026-12-27T11:48:53.035Z"
     }
   },
   "storylines": {
@@ -8144,6 +8200,11 @@
       "text": "Guyana sit first of 37 teams in the Concacaf Nations League with 18 points, a goal difference of +22, and a record of 6W 0D 0L. Their last five results were all wins: 2-0 vs Cayman Islands (home), 5-1 vs Dominica (away), 8-1 vs Dominica (home), 6-0 vs Cayman Islands (away), and 4-2 vs Puerto Rico (home).",
       "kind": "hot",
       "generated_at": "2026-12-22T12:42:42.502Z"
+    },
+    "premier_league|Aston Villa FC|2026-12-21": {
+      "text": "Aston Villa FC are fifth in the Premier League with 28 points, a goal difference of +8 and a record of 7W 7D 3L. Their last five results were a 2-1 home win vs Everton FC, a 3-3 home draw vs Crystal Palace FC, a 6-0 away win vs Coventry City FC, a 2-0 away win vs Chelsea FC and a 2-0 home win vs Leeds United FC, with Liverpool FC next on 2026-12-30.",
+      "kind": "hot",
+      "generated_at": "2026-12-27T11:48:53.960Z"
     }
   }
 }
