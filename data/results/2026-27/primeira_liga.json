@@ -1764,7 +1764,13 @@
       "date": "2026-12-27",
       "team1": "Santa Clara",
       "team2": "Estrela",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          4,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-27",

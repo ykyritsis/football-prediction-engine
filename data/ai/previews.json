@@ -5788,5 +5788,15 @@
     "text": "Atalanta BC host Como 1907 in Serie A on 2027-01-06. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2027-01-06",
     "generated_at": "2026-12-27T11:48:52.003Z"
+  },
+  "serie_a|2027-01-06|SS Lazio|FC Internazionale Milano": {
+    "text": "SS Lazio host FC Internazionale Milano in Serie A on 2027-01-06. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T21:28:20.890Z"
+  },
+  "serie_a|2027-01-06|US Lecce|Parma Calcio 1913": {
+    "text": "US Lecce host Parma Calcio 1913 in Serie A on 2027-01-06. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-06",
+    "generated_at": "2026-12-27T21:28:21.479Z"
   }
 }

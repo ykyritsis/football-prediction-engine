@@ -1692,25 +1692,49 @@
       "date": "2026-12-27",
       "team1": "Anderlecht",
       "team2": "Sint-Truidense",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-27",
       "team1": "Racing Genk",
       "team2": "Lommel SK",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          1
+        ]
+      }
     },
     {
       "date": "2026-12-27",
       "team1": "KAA Gent",
       "team2": "Antwerp",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          3,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-27",
       "team1": "KV Mechelen",
       "team2": "Zulte-Waregem",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          1
+        ]
+      }
     },
     {
       "date": "2027-01-15",
