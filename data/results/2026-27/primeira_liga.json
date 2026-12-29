@@ -1818,7 +1818,13 @@
       "date": "2026-12-29",
       "team1": "Casa Pia",
       "team2": "FC Famalicao",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-29",
