@@ -3298,5 +3298,20 @@
     "text": "Trabzonspor fell 0-1 at home to Kocaelispor in the only recent Süper Lig result. That one-goal margin was the biggest of the round, and there were no draws.",
     "name": "Süper Lig",
     "generated_at": "2026-12-28T14:17:51.712Z"
+  },
+  "belgian_pro_league|2026-12-29": {
+    "text": "Recent Belgian Pro League action saw draws between Club Brugge and Royal Charleroi SC, OH Leuven and KVC Westerlo, and Anderlecht and Sint-Truidense. The biggest margin was Standard Liege's 0-3 loss to Union St.-Gilloise, while KAA Gent also won 3-0 against Antwerp.",
+    "name": "Belgian Pro League",
+    "generated_at": "2026-12-29T01:06:01.325Z"
+  },
+  "premier_league|2026-12-29": {
+    "text": "Fulham's 0-4 defeat to Brighton was the biggest margin of the recent Premier League results. There were draws between Ipswich Town and Brentford, Hull City and Liverpool, and Crystal Palace and Arsenal.",
+    "name": "Premier League",
+    "generated_at": "2026-12-29T01:06:01.937Z"
+  },
+  "primeira_liga|2026-12-29": {
+    "text": "Braga beat Académico de Viseu 3-2 and Maritimo 2-0, while Sporting CP defeated Estoril 3-1 and FC Porto beat C.D. Nacional 3-1. The biggest margin was Santa Clara's 4-0 win over Estrela, and Gil Vicente drew 1-1 with Arouca.",
+    "name": "Primeira Liga",
+    "generated_at": "2026-12-29T01:06:02.612Z"
   }
 }
