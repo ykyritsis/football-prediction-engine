@@ -1842,7 +1842,13 @@
       "date": "2026-12-30",
       "team1": "Estoril",
       "team2": "Alverca",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          1
+        ]
+      }
     },
     {
       "date": "2027-01-10",

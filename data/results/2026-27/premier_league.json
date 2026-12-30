@@ -2306,43 +2306,85 @@
       "date": "2026-12-30",
       "team1": "Fulham FC",
       "team2": "Arsenal FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-30",
       "team1": "Coventry City FC",
       "team2": "Brentford FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          1,
+          3
+        ]
+      }
     },
     {
       "date": "2026-12-30",
       "team1": "Newcastle United FC",
       "team2": "Nottingham Forest FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-30",
       "team1": "Manchester United FC",
       "team2": "Sunderland AFC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          0
+        ]
+      }
     },
     {
       "date": "2026-12-30",
       "team1": "Crystal Palace FC",
       "team2": "AFC Bournemouth",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          2
+        ]
+      }
     },
     {
       "date": "2026-12-30",
       "team1": "Aston Villa FC",
       "team2": "Liverpool FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          2,
+          5
+        ]
+      }
     },
     {
       "date": "2026-12-30",
       "team1": "Ipswich Town FC",
       "team2": "Chelsea FC",
-      "neutral": false
+      "neutral": false,
+      "score": {
+        "ft": [
+          0,
+          4
+        ]
+      }
     },
     {
       "round": "Matchday 19",
