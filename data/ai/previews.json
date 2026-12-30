@@ -5808,5 +5808,65 @@
     "text": "FC Twente host Fortuna Sittard in the Eredivisie on 2027-01-08. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2027-01-08",
     "generated_at": "2026-12-29T01:06:01.286Z"
+  },
+  "bundesliga|2027-01-09|VfB Stuttgart|FC Augsburg": {
+    "text": "VfB Stuttgart host FC Augsburg in the Bundesliga on 2027-01-09. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:51:58.767Z"
+  },
+  "bundesliga|2027-01-09|Hamburger SV|Bayer 04 Leverkusen": {
+    "text": "Hamburger SV host Bayer 04 Leverkusen in the Bundesliga on 2027-01-09. A statistical model forecasts a 0-2 scoreline for this match, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:51:59.266Z"
+  },
+  "bundesliga|2027-01-09|1. FC Köln|SC Freiburg": {
+    "text": "1. FC Köln host SC Freiburg in the Bundesliga on 2027-01-09. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:51:59.904Z"
+  },
+  "bundesliga|2027-01-09|Eintracht Frankfurt|FC Schalke 04": {
+    "text": "Eintracht Frankfurt host FC Schalke 04 in the Bundesliga on 2027-01-09. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:00.687Z"
+  },
+  "bundesliga|2027-01-09|TSG 1899 Hoffenheim|SV 07 Elversberg": {
+    "text": "TSG 1899 Hoffenheim host SV 07 Elversberg in the Bundesliga on 2027-01-09. A statistical model forecasts a 2-1 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:01.316Z"
+  },
+  "bundesliga|2027-01-09|Borussia Mönchengladbach|FC Bayern München": {
+    "text": "Borussia Mönchengladbach host FC Bayern München in the Bundesliga on 2027-01-09. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:02.265Z"
+  },
+  "bundesliga|2027-01-09|Borussia Dortmund|1. FSV Mainz 05": {
+    "text": "Borussia Dortmund host 1. FSV Mainz 05 in the Bundesliga on 2027-01-09. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:03.067Z"
+  },
+  "bundesliga|2027-01-09|SV Werder Bremen|1. FC Union Berlin": {
+    "text": "SV Werder Bremen host 1. FC Union Berlin in the Bundesliga on 2027-01-09. The statistical model's forecast for the match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:03.695Z"
+  },
+  "bundesliga|2027-01-09|SC Paderborn 07|RB Leipzig": {
+    "text": "SC Paderborn 07 host RB Leipzig in the Bundesliga on 2027-01-09. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:04.449Z"
+  },
+  "eredivisie|2027-01-09|Sparta Rotterdam|Excelsior": {
+    "text": "Sparta Rotterdam host Excelsior in the Eredivisie on 2027-01-09. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:05.020Z"
+  },
+  "eredivisie|2027-01-09|PEC Zwolle|FC Utrecht": {
+    "text": "PEC Zwolle host FC Utrecht in the Eredivisie on 2027-01-09. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:06.099Z"
+  },
+  "eredivisie|2027-01-09|Willem II|Ajax Amsterdam": {
+    "text": "Willem II host Ajax Amsterdam in the Eredivisie on 2027-01-09. The statistical model's forecast for this match is a 0-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2026-12-30T12:52:06.717Z"
   }
 }

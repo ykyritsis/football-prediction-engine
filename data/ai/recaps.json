@@ -3313,5 +3313,20 @@
     "text": "Braga beat Académico de Viseu 3-2 and Maritimo 2-0, while Sporting CP defeated Estoril 3-1 and FC Porto beat C.D. Nacional 3-1. The biggest margin was Santa Clara's 4-0 win over Estrela, and Gil Vicente drew 1-1 with Arouca.",
     "name": "Primeira Liga",
     "generated_at": "2026-12-29T01:06:02.612Z"
+  },
+  "belgian_pro_league|2026-12-30": {
+    "text": "The biggest margin of the recent Belgian Pro League results was Standard Liege's 0-3 loss to Union St.-Gilloise, while KAA Gent also won 3-0 against Antwerp. There were draws between Club Brugge and Royal Charleroi SC (2-2), OH Leuven and KVC Westerlo (0-0), and Anderlecht and Sint-Truidense (2-2).",
+    "name": "Belgian Pro League",
+    "generated_at": "2026-12-30T12:51:58.664Z"
+  },
+  "premier_league|2026-12-30": {
+    "text": "Leeds United's 5-0 win at Hull City was the biggest margin of the recent Premier League fixtures, while Fulham's 0-4 loss to Brighton was the next largest. There were draws between Ipswich and Brentford, Hull and Liverpool, Crystal Palace and Arsenal, Tottenham and Brighton, and Everton and Manchester City.",
+    "name": "Premier League",
+    "generated_at": "2026-12-30T12:52:00.008Z"
+  },
+  "primeira_liga|2026-12-30": {
+    "text": "Santa Clara's 4-0 win over Estrela was the biggest margin of the recent Primeira Liga fixtures. Gil Vicente and Arouca drew 1-1, while Casa Pia and FC Famalicao played out a 2-2 draw. Elsewhere, Braga won 2-0 at Maritimo, FC Porto beat C.D. Nacional 3-1, and Benfica defeated Sporting CP 3-1.",
+    "name": "Primeira Liga",
+    "generated_at": "2026-12-30T12:52:00.707Z"
   }
 }
