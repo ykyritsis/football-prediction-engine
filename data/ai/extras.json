@@ -4743,6 +4743,70 @@
     "eredivisie|2027-01-09|AZ Alkmaar|Heerenveen": {
       "text": "AZ Alkmaar’s stronger scoring form, including a 5-1 and 3-1 away win, drives the lean to a home win despite Heerenveen’s unbeaten run.",
       "generated_at": "2026-12-30T12:52:07.028Z"
+    },
+    "la_liga|2027-01-10|Athletic Club|Villarreal CF": {
+      "text": "Athletic Club’s unbeaten recent form and home advantage drive the lean toward an Athletic win despite Villarreal’s strong run.",
+      "generated_at": "2026-12-31T13:07:01.887Z"
+    },
+    "la_liga|2027-01-10|Elche CF|Getafe CF": {
+      "text": "Elche’s home draw and Getafe’s recent away struggles support a narrow Elche win.",
+      "generated_at": "2026-12-31T13:07:02.565Z"
+    },
+    "la_liga|2027-01-10|Real Madrid CF|Levante UD": {
+      "text": "Real Madrid’s strong recent form, including three straight wins, against Levante’s winless run and leaky defense drives the lean to a home win.",
+      "generated_at": "2026-12-31T13:07:03.204Z"
+    },
+    "la_liga|2027-01-10|CA Osasuna|FC Barcelona": {
+      "text": "Barcelona's five straight wins and Osasuna's heavy recent losses drive the lean toward an away victory.",
+      "generated_at": "2026-12-31T13:07:03.730Z"
+    },
+    "la_liga|2027-01-10|RC Deportivo La Coruña|Rayo Vallecano de Madrid": {
+      "text": "Deportivo's recent away win and home draw, plus Rayo's heavy recent defeats, support a narrow home win.",
+      "generated_at": "2026-12-31T13:07:04.804Z"
+    },
+    "la_liga|2027-01-10|Club Atlético de Madrid|Real Racing Club de Santander": {
+      "text": "Atlético’s stronger recent form and home advantage drive the lean toward an Atlético win.",
+      "generated_at": "2026-12-31T13:07:05.388Z"
+    },
+    "la_liga|2027-01-10|Deportivo Alavés|Real Sociedad de Fútbol": {
+      "text": "Alavés’ unbeaten five-match run, including a win at Real Madrid, contrasts with Real Sociedad’s four losses in five, driving the lean to an Alavés home win.",
+      "generated_at": "2026-12-31T13:07:06.145Z"
+    },
+    "la_liga|2027-01-10|Sevilla FC|RC Celta de Vigo": {
+      "text": "Sevilla's strong recent form, including three wins, against Celta's five-game winless run drives the lean to a Sevilla home win.",
+      "generated_at": "2026-12-31T13:07:06.981Z"
+    },
+    "la_liga|2027-01-10|RCD Espanyol de Barcelona|Real Betis Balompié": {
+      "text": "Espanyol’s unbeaten recent run and two clean-sheet wins, against Betis’s two losses in their last three, lean the forecast toward a narrow home win.",
+      "generated_at": "2026-12-31T13:07:07.639Z"
+    },
+    "la_liga|2027-01-10|Valencia CF|Málaga CF": {
+      "text": "Valencia's solid recent form against Málaga's five straight losses drives the lean toward a Valencia win.",
+      "generated_at": "2026-12-31T13:07:08.231Z"
+    },
+    "serie_a|2027-01-10|ACF Fiorentina|US Lecce": {
+      "text": "Fiorentina's home win over Cagliari and Lecce's heavy recent defeats, including a 1-5 loss to Inter, favor a narrow Fiorentina victory.",
+      "generated_at": "2026-12-31T13:07:08.911Z"
+    },
+    "serie_a|2027-01-10|Udinese Calcio|SSC Napoli": {
+      "text": "Napoli’s stronger overall form and Udinese’s recent defensive lapses, including a 0-4 loss to Juventus, drive the lean toward an away win.",
+      "generated_at": "2026-12-31T13:07:09.624Z"
+    },
+    "serie_a|2027-01-10|Torino FC|Atalanta BC": {
+      "text": "Atalanta’s stronger recent form, with two wins and three draws, drives the lean toward an away win over Torino.",
+      "generated_at": "2026-12-31T13:07:10.296Z"
+    },
+    "serie_a|2027-01-10|AC Monza|Frosinone Calcio": {
+      "text": "AC Monza's four wins in five recent matches, including away victories over Juventus and Venezia, drive the lean toward a home win.",
+      "generated_at": "2026-12-31T13:07:10.872Z"
+    },
+    "serie_a|2027-01-10|FC Internazionale Milano|Juventus FC": {
+      "text": "Inter’s unbeaten recent form and stronger scoring output drive the lean toward a home win over inconsistent Juventus.",
+      "generated_at": "2026-12-31T13:07:11.552Z"
+    },
+    "serie_a|2027-01-10|Parma Calcio 1913|Venezia FC": {
+      "text": "Parma's recent home win over Fiorentina and Venezia's latest home loss to Monza support a narrow Parma victory.",
+      "generated_at": "2026-12-31T13:07:12.185Z"
     }
   },
   "storylines": {
@@ -8575,6 +8639,16 @@
       "text": "Guyana sit first of 37 teams in the Concacaf Nations League with 18 points, a goal difference of +22 and a record of six wins from six matches. Their last five results were all wins: 2-0 vs Cayman Islands, 5-1 vs Dominica, 8-1 vs Dominica, 6-0 vs Cayman Islands and 4-2 vs Puerto Rico.",
       "kind": "hot",
       "generated_at": "2026-12-29T13:32:36.437Z"
+    },
+    "premier_league|Fulham FC|2026-12-28": {
+      "text": "Fulham FC sit 18th of 20 in the Premier League with 13 points, a goal difference of -13 and a record of 2W 7D 9L. Their last five results were a 2-2 draw at Everton FC followed by defeats to Brentford FC (0-2, home), Leeds United FC (0-3, away), Brighton & Hove Albion FC (0-4, home) and Arsenal FC (1-2, home), with Nottingham Forest FC v Fulham FC next on 2027-01-02.",
+      "kind": "cold",
+      "generated_at": "2026-12-31T13:07:12.969Z"
+    },
+    "premier_league|Coventry City FC|2026-12-28": {
+      "text": "Coventry City FC sit 17th of 20 in the Premier League with 16 points, a goal difference of -21 and a record of 5W 1D 12L. Their last five results were a 1-3 away loss to Manchester United FC, a 0-6 home loss to Aston Villa FC, a 1-1 away draw with AFC Bournemouth, a 1-3 home loss to Chelsea FC and a 1-3 home loss to Brentford FC, with Liverpool FC v Coventry City FC next on 2027-01-02.",
+      "kind": "cold",
+      "generated_at": "2026-12-31T13:07:13.756Z"
     }
   }
 }
