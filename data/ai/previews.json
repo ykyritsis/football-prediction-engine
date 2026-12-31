@@ -5933,5 +5933,65 @@
     "text": "Udinese Calcio host SSC Napoli in Serie A on 2027-01-10. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2027-01-10",
     "generated_at": "2026-12-31T13:07:09.582Z"
+  },
+  "serie_a|2027-01-10|Torino FC|Atalanta BC": {
+    "text": "Torino FC host Atalanta BC in Serie A on 2027-01-10. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:03.909Z"
+  },
+  "serie_a|2027-01-10|AC Monza|Frosinone Calcio": {
+    "text": "AC Monza host Frosinone Calcio in Serie A on 2027-01-10. The statistical model's forecast for this match is a 3-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:04.643Z"
+  },
+  "serie_a|2027-01-10|FC Internazionale Milano|Juventus FC": {
+    "text": "FC Internazionale Milano host Juventus FC in Serie A on 2027-01-10. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:05.250Z"
+  },
+  "serie_a|2027-01-10|Parma Calcio 1913|Venezia FC": {
+    "text": "Parma Calcio 1913 host Venezia FC in Serie A on 2027-01-10. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:05.800Z"
+  },
+  "serie_a|2027-01-10|Bologna FC 1909|Genoa CFC": {
+    "text": "Bologna FC 1909 host Genoa CFC in Serie A on 2027-01-10. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:06.389Z"
+  },
+  "serie_a|2027-01-10|Cagliari Calcio|US Sassuolo Calcio": {
+    "text": "Cagliari Calcio host US Sassuolo Calcio in Serie A on 2027-01-10. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:07.045Z"
+  },
+  "serie_a|2027-01-10|Como 1907|SS Lazio": {
+    "text": "Como 1907 host SS Lazio in Serie A on 2027-01-10. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:07.613Z"
+  },
+  "serie_a|2027-01-10|AS Roma|AC Milan": {
+    "text": "AS Roma host AC Milan in Serie A on 2027-01-10. A statistical model forecasts a 1-0 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:08.284Z"
+  },
+  "primeira_liga|2027-01-10|Académico de Viseu|Casa Pia": {
+    "text": "Académico de Viseu host Casa Pia in the Primeira Liga on 2027-01-10. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:08.970Z"
+  },
+  "primeira_liga|2027-01-10|Alverca|Maritimo": {
+    "text": "Alverca host Maritimo in the Primeira Liga on 2027-01-10. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:09.618Z"
+  },
+  "primeira_liga|2027-01-10|Arouca|Benfica": {
+    "text": "Arouca host Benfica in the Primeira Liga on 2027-01-10. The statistical model's forecast for the match is a 0-2 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:10.192Z"
+  },
+  "primeira_liga|2027-01-10|Braga|FC Porto": {
+    "text": "Braga host FC Porto in the Primeira Liga on 2027-01-10. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2026-12-31T22:41:10.769Z"
   }
 }

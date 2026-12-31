@@ -4807,6 +4807,70 @@
     "serie_a|2027-01-10|Parma Calcio 1913|Venezia FC": {
       "text": "Parma's recent home win over Fiorentina and Venezia's latest home loss to Monza support a narrow Parma victory.",
       "generated_at": "2026-12-31T13:07:12.185Z"
+    },
+    "serie_a|2027-01-10|Bologna FC 1909|Genoa CFC": {
+      "text": "Bologna's recent home wins and Genoa's poor run of form drive the lean toward a Bologna victory.",
+      "generated_at": "2026-12-31T22:41:04.096Z"
+    },
+    "serie_a|2027-01-10|Cagliari Calcio|US Sassuolo Calcio": {
+      "text": "Sassuolo’s two straight wins and stronger recent form, against Cagliari’s five-match winless run, drive the lean to an away win.",
+      "generated_at": "2026-12-31T22:41:04.737Z"
+    },
+    "serie_a|2027-01-10|Como 1907|SS Lazio": {
+      "text": "Como’s strong home form, including wins over Cagliari, Juventus and Bologna, plus a draw at Milan, drives the lean to a narrow home win.",
+      "generated_at": "2026-12-31T22:41:05.495Z"
+    },
+    "serie_a|2027-01-10|AS Roma|AC Milan": {
+      "text": "Roma's strong home scoring and Milan's recent draws support a narrow Roma win.",
+      "generated_at": "2026-12-31T22:41:06.079Z"
+    },
+    "primeira_liga|2027-01-10|Académico de Viseu|Casa Pia": {
+      "text": "Académico de Viseu's home edge and Casa Pia's run of draws without a win drive the lean toward a narrow home victory.",
+      "generated_at": "2026-12-31T22:41:06.690Z"
+    },
+    "primeira_liga|2027-01-10|Alverca|Maritimo": {
+      "text": "Alverca’s stronger recent form and home advantage against Maritimo’s poor run drive the lean toward an Alverca win.",
+      "generated_at": "2026-12-31T22:41:07.255Z"
+    },
+    "primeira_liga|2027-01-10|Arouca|Benfica": {
+      "text": "Benfica’s five straight wins and high scoring drive the lean against an Arouca side with five draws and no wins in its last five.",
+      "generated_at": "2026-12-31T22:41:07.987Z"
+    },
+    "primeira_liga|2027-01-10|Braga|FC Porto": {
+      "text": "FC Porto’s stronger recent form, with four wins in five, drives the lean toward an away win at Braga.",
+      "generated_at": "2026-12-31T22:41:08.734Z"
+    },
+    "primeira_liga|2027-01-10|C.D. Nacional|Gil Vicente": {
+      "text": "Gil Vicente's stronger recent form and Nacional's heavy home loss to Benfica drive the lean toward an away win.",
+      "generated_at": "2026-12-31T22:41:09.293Z"
+    },
+    "primeira_liga|2027-01-10|Estrela|Estoril": {
+      "text": "Estoril’s slightly stronger recent form and edge in the model drive the lean toward an away win.",
+      "generated_at": "2026-12-31T22:41:10.138Z"
+    },
+    "primeira_liga|2027-01-10|FC Famalicao|Vitória de Guimaraes": {
+      "text": "Famalicao's home win over Academico de Viseu and battling draws, against Guimaraes' run of draws, lean toward a narrow home win.",
+      "generated_at": "2026-12-31T22:41:10.943Z"
+    },
+    "primeira_liga|2027-01-10|Rio Ave|Moreirense": {
+      "text": "Rio Ave's recent away win and home draw edge out Moreirense's winless run, supporting a narrow home victory.",
+      "generated_at": "2026-12-31T22:41:11.691Z"
+    },
+    "primeira_liga|2027-01-10|Sporting CP|Santa Clara": {
+      "text": "Sporting CP’s stronger recent home form and superior overall record drive the lean toward a home win.",
+      "generated_at": "2026-12-31T22:41:12.194Z"
+    },
+    "eredivisie|2027-01-10|NEC Nijmegen|SC Cambuur": {
+      "text": "NEC Nijmegen's three straight wins and Cambuur's three straight losses drive the lean toward a home win.",
+      "generated_at": "2026-12-31T22:41:12.742Z"
+    },
+    "eredivisie|2027-01-10|ADO Den Haag|Telstar": {
+      "text": "Telstar’s recent home win over Willem II and ADO Den Haag’s four-match winless run drive the lean toward an away win.",
+      "generated_at": "2026-12-31T22:41:13.420Z"
+    },
+    "eredivisie|2027-01-10|Feyenoord Rotterdam|PSV Eindhoven": {
+      "text": "PSV Eindhoven's five straight wins and Feyenoord Rotterdam's five-match winless run drive the lean toward an away win.",
+      "generated_at": "2026-12-31T22:41:14.070Z"
     }
   },
   "storylines": {
