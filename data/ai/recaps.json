@@ -3353,5 +3353,10 @@
     "text": "Santa Clara's 4-0 win over Estrela was the biggest margin of the recent Primeira Liga round, while FC Porto and Benfica both won 3-1 against C.D. Nacional and Sporting CP respectively. There were draws in Gil Vicente 1-1 Arouca, Casa Pia 2-2 FC Famalicao and Estoril 1-1 Alverca, with Maritimo 0-2 Braga completing the results.",
     "name": "Primeira Liga",
     "generated_at": "2027-01-01T13:40:57.016Z"
+  },
+  "premier_league|2027-01-01": {
+    "text": "Leeds United FC beat Everton FC 3-1, the biggest margin among the recent results. No draws were recorded.",
+    "name": "Premier League",
+    "generated_at": "2027-01-01T22:44:36.252Z"
   }
 }

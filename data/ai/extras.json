@@ -4935,6 +4935,70 @@
     "serie_a|2027-01-05|Genoa CFC|AC Monza": {
       "text": "Genoa’s home edge and Monza’s weak away form support a narrow Genoa win.",
       "generated_at": "2027-01-01T13:41:05.526Z"
+    },
+    "serie_a|2027-01-05|Venezia FC|AS Roma": {
+      "text": "AS Roma’s five-match unbeaten run and Venezia’s five straight losses drive the lean toward an away win.",
+      "generated_at": "2027-01-01T22:44:36.277Z"
+    },
+    "serie_a|2027-01-05|AC Milan|ACF Fiorentina": {
+      "text": "AC Milan’s unbeaten recent form and stronger results, combined with Fiorentina’s poor start, drive the lean toward a narrow home win.",
+      "generated_at": "2027-01-01T22:44:36.892Z"
+    },
+    "serie_a|2027-01-07|US Sassuolo Calcio|Udinese Calcio": {
+      "text": "Sassuolo’s home wins over Torino and Juventus and Udinese’s three straight losses drive the lean to a Sassuolo win.",
+      "generated_at": "2027-01-01T22:44:37.474Z"
+    },
+    "serie_a|2027-01-07|SSC Napoli|Cagliari Calcio": {
+      "text": "Napoli's home advantage and recent wins, plus Cagliari's strong form, still favor a narrow Napoli victory.",
+      "generated_at": "2027-01-01T22:44:38.078Z"
+    },
+    "serie_a|2027-01-09|AC Monza|Frosinone Calcio": {
+      "text": "Frosinone’s stronger recent form, including three wins, drives the lean toward an away victory over struggling Monza.",
+      "generated_at": "2027-01-01T22:44:38.774Z"
+    },
+    "serie_a|2027-01-09|AS Roma|AC Milan": {
+      "text": "AS Roma's unbeaten run and four wins in five, including a 4-0 and 2-1 home record, drive the lean to a narrow home win.",
+      "generated_at": "2027-01-01T22:44:39.490Z"
+    },
+    "serie_a|2027-01-09|Bologna FC 1909|Genoa CFC": {
+      "text": "Bologna's stronger recent form and home advantage against Genoa's poor run drive the lean toward a Bologna win.",
+      "generated_at": "2027-01-01T22:44:40.053Z"
+    },
+    "serie_a|2027-01-11|Cagliari Calcio|US Sassuolo Calcio": {
+      "text": "Cagliari's four wins in five, including three straight clean-sheet victories, drive the lean toward a narrow home win over inconsistent Sassuolo.",
+      "generated_at": "2027-01-01T22:44:40.718Z"
+    },
+    "serie_a|2027-01-11|Udinese Calcio|SSC Napoli": {
+      "text": "Napoli’s stronger recent form and Udinese’s three straight losses drive the lean toward an away win.",
+      "generated_at": "2027-01-01T22:44:41.229Z"
+    },
+    "bundesliga|2027-01-08|Borussia Dortmund|1. FSV Mainz 05": {
+      "text": "Dortmund's five straight wins, including three clean sheets, and Mainz's inconsistent form drive the lean toward a home win.",
+      "generated_at": "2027-01-01T22:44:41.791Z"
+    },
+    "bundesliga|2027-01-10|SV Werder Bremen|1. FC Union Berlin": {
+      "text": "Werder Bremen’s two recent home wins and Union Berlin’s three straight losses drive the lean toward a home win.",
+      "generated_at": "2027-01-01T22:44:42.459Z"
+    },
+    "bundesliga|2027-01-10|Hamburger SV|Bayer 04 Leverkusen": {
+      "text": "Leverkusen’s stronger recent form, including wins over Union Berlin and RB Leipzig, drives the lean toward an away win.",
+      "generated_at": "2027-01-01T22:44:43.172Z"
+    },
+    "ligue_1|2027-01-03|Le Mans FC|Olympique Lyonnais": {
+      "text": "Lyon's three wins in their last four, including a 4-0 over Rennes, outweigh Le Mans' winless run of draws and a loss.",
+      "generated_at": "2027-01-01T22:44:43.799Z"
+    },
+    "ligue_1|2027-01-03|Lille OSC|RC Strasbourg Alsace": {
+      "text": "Lille's strong recent home form and solid overall record against Strasbourg's inconsistent away results drive the lean toward a narrow Lille win.",
+      "generated_at": "2027-01-01T22:44:44.372Z"
+    },
+    "ligue_1|2027-01-03|Paris FC|Le Havre AC": {
+      "text": "Paris FC's four straight wins and Le Havre's three losses in their last four drive the lean toward a Paris FC win.",
+      "generated_at": "2027-01-01T22:44:45.082Z"
+    },
+    "primeira_liga|2027-01-02|Sporting CP|Santa Clara": {
+      "text": "Sporting CP's strong home scoring form and Santa Clara's mixed away results drive the lean toward a Sporting CP win.",
+      "generated_at": "2027-01-01T22:44:45.942Z"
     }
   },
   "storylines": {

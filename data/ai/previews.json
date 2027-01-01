@@ -6053,5 +6053,65 @@
     "text": "ACF Fiorentina host SS Lazio in Serie A on 2027-01-02. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2027-01-02",
     "generated_at": "2027-01-01T13:41:02.841Z"
+  },
+  "serie_a|2027-01-02|Torino FC|Venezia FC": {
+    "text": "Torino FC host Venezia FC in Serie A on 2027-01-02. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T22:44:36.255Z"
+  },
+  "serie_a|2027-01-02|AS Roma|Frosinone Calcio": {
+    "text": "AS Roma host Frosinone Calcio in Serie A on 2027-01-02. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T22:44:36.885Z"
+  },
+  "serie_a|2027-01-02|AC Monza|AC Milan": {
+    "text": "AC Monza host AC Milan in Serie A on 2027-01-02. The statistical model's forecast for the match is a 0-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T22:44:37.495Z"
+  },
+  "serie_a|2027-01-05|Genoa CFC|AC Monza": {
+    "text": "Genoa CFC host AC Monza in Serie A on 2027-01-05. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2027-01-01T22:44:38.060Z"
+  },
+  "serie_a|2027-01-05|Venezia FC|AS Roma": {
+    "text": "Venezia FC host AS Roma in Serie A on 2027-01-05. The statistical model's forecast for the match is a 0-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2027-01-01T22:44:38.583Z"
+  },
+  "serie_a|2027-01-05|AC Milan|ACF Fiorentina": {
+    "text": "AC Milan host ACF Fiorentina in Serie A on 2027-01-05. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-05",
+    "generated_at": "2027-01-01T22:44:39.181Z"
+  },
+  "serie_a|2027-01-07|US Sassuolo Calcio|Udinese Calcio": {
+    "text": "US Sassuolo Calcio host Udinese Calcio in Serie A on 2027-01-07. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-07",
+    "generated_at": "2027-01-01T22:44:39.764Z"
+  },
+  "serie_a|2027-01-07|SSC Napoli|Cagliari Calcio": {
+    "text": "SSC Napoli host Cagliari Calcio in Serie A on 2027-01-07. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-07",
+    "generated_at": "2027-01-01T22:44:40.380Z"
+  },
+  "serie_a|2027-01-09|AC Monza|Frosinone Calcio": {
+    "text": "AC Monza host Frosinone Calcio in Serie A on 2027-01-09. The statistical model's forecast for this match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2027-01-01T22:44:41.016Z"
+  },
+  "serie_a|2027-01-09|AS Roma|AC Milan": {
+    "text": "AS Roma host AC Milan in Serie A on 2027-01-09. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2027-01-01T22:44:41.616Z"
+  },
+  "serie_a|2027-01-09|Bologna FC 1909|Genoa CFC": {
+    "text": "Bologna FC 1909 host Genoa CFC in Serie A on 2027-01-09. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2027-01-01T22:44:42.194Z"
+  },
+  "serie_a|2027-01-11|Cagliari Calcio|US Sassuolo Calcio": {
+    "text": "Cagliari Calcio host US Sassuolo Calcio in Serie A on 2027-01-11. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-11",
+    "generated_at": "2027-01-01T22:44:42.776Z"
   }
 }
