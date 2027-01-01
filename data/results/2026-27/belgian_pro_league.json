@@ -1791,6 +1791,12 @@
       "neutral": false
     },
     {
+      "date": "2027-01-22",
+      "team1": "KV Mechelen",
+      "team2": "Lommel SK",
+      "neutral": false
+    },
+    {
       "date": "2027-01-23",
       "team1": "Club Brugge",
       "team2": "RAAL La Louvière",
@@ -1842,6 +1848,36 @@
       "date": "2027-01-23",
       "team1": "Union St.-Gilloise",
       "team2": "Waasland-Beveren",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-24",
+      "team1": "Standard Liege",
+      "team2": "KVC Westerlo",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-24",
+      "team1": "Union St.-Gilloise",
+      "team2": "Waasland-Beveren",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-24",
+      "team1": "KV Kortrijk",
+      "team2": "Anderlecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-24",
+      "team1": "Racing Genk",
+      "team2": "Zulte-Waregem",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-29",
+      "team1": "Cercle Brugge KSV",
+      "team2": "Standard Liege",
       "neutral": false
     },
     {
@@ -1899,6 +1935,36 @@
       "neutral": false
     },
     {
+      "date": "2027-01-31",
+      "team1": "Antwerp",
+      "team2": "Club Brugge",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-31",
+      "team1": "Zulte-Waregem",
+      "team2": "Union St.-Gilloise",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-31",
+      "team1": "Anderlecht",
+      "team2": "KAA Gent",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-31",
+      "team1": "Sint-Truidense",
+      "team2": "KV Mechelen",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-05",
+      "team1": "Club Brugge",
+      "team2": "Standard Liege",
+      "neutral": false
+    },
+    {
       "date": "2027-02-06",
       "team1": "Club Brugge",
       "team2": "Standard Liege",
@@ -1950,6 +2016,42 @@
       "date": "2027-02-06",
       "team1": "Zulte-Waregem",
       "team2": "Lommel SK",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-07",
+      "team1": "Racing Genk",
+      "team2": "Antwerp",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-07",
+      "team1": "Union St.-Gilloise",
+      "team2": "Sint-Truidense",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-07",
+      "team1": "OH Leuven",
+      "team2": "Anderlecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-07",
+      "team1": "Zulte-Waregem",
+      "team2": "Lommel SK",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-09",
+      "team1": "Club Brugge",
+      "team2": "RAAL La Louvière",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-12",
+      "team1": "Standard Liege",
+      "team2": "Zulte-Waregem",
       "neutral": false
     },
     {
@@ -2007,6 +2109,36 @@
       "neutral": false
     },
     {
+      "date": "2027-02-14",
+      "team1": "Lommel SK",
+      "team2": "Union St.-Gilloise",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "Waasland-Beveren",
+      "team2": "Racing Genk",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "Anderlecht",
+      "team2": "KV Mechelen",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "Antwerp",
+      "team2": "KV Kortrijk",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-19",
+      "team1": "OH Leuven",
+      "team2": "Antwerp",
+      "neutral": false
+    },
+    {
       "date": "2027-02-20",
       "team1": "Club Brugge",
       "team2": "Lommel SK",
@@ -2058,6 +2190,36 @@
       "date": "2027-02-20",
       "team1": "Zulte-Waregem",
       "team2": "Anderlecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "Union St.-Gilloise",
+      "team2": "KVC Westerlo",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "KAA Gent",
+      "team2": "RAAL La Louvière",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "Zulte-Waregem",
+      "team2": "Anderlecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "Sint-Truidense",
+      "team2": "Cercle Brugge KSV",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-26",
+      "team1": "Waasland-Beveren",
+      "team2": "Royal Charleroi SC",
       "neutral": false
     },
     {
@@ -2115,6 +2277,36 @@
       "neutral": false
     },
     {
+      "date": "2027-02-28",
+      "team1": "Racing Genk",
+      "team2": "Union St.-Gilloise",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-28",
+      "team1": "Standard Liege",
+      "team2": "KAA Gent",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-28",
+      "team1": "Anderlecht",
+      "team2": "Club Brugge",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-28",
+      "team1": "RAAL La Louvière",
+      "team2": "Sint-Truidense",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-05",
+      "team1": "Sint-Truidense",
+      "team2": "Antwerp",
+      "neutral": false
+    },
+    {
       "date": "2027-03-06",
       "team1": "Club Brugge",
       "team2": "Waasland-Beveren",
@@ -2166,6 +2358,36 @@
       "date": "2027-03-06",
       "team1": "Zulte-Waregem",
       "team2": "Cercle Brugge KSV",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-07",
+      "team1": "KAA Gent",
+      "team2": "Royal Charleroi SC",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-07",
+      "team1": "OH Leuven",
+      "team2": "Racing Genk",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-07",
+      "team1": "Union St.-Gilloise",
+      "team2": "Standard Liege",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-07",
+      "team1": "Zulte-Waregem",
+      "team2": "Cercle Brugge KSV",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-12",
+      "team1": "Standard Liege",
+      "team2": "KV Mechelen",
       "neutral": false
     },
     {
@@ -2223,6 +2445,36 @@
       "neutral": false
     },
     {
+      "date": "2027-03-14",
+      "team1": "Racing Genk",
+      "team2": "Sint-Truidense",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "Cercle Brugge KSV",
+      "team2": "Union St.-Gilloise",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "Anderlecht",
+      "team2": "Lommel SK",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "KAA Gent",
+      "team2": "Zulte-Waregem",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-19",
+      "team1": "KVC Westerlo",
+      "team2": "Cercle Brugge KSV",
+      "neutral": false
+    },
+    {
       "date": "2027-03-20",
       "team1": "Anderlecht",
       "team2": "Standard Liege",
@@ -2274,6 +2526,30 @@
       "date": "2027-03-20",
       "team1": "Zulte-Waregem",
       "team2": "KV Kortrijk",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-21",
+      "team1": "Club Brugge",
+      "team2": "KAA Gent",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-21",
+      "team1": "OH Leuven",
+      "team2": "Union St.-Gilloise",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-21",
+      "team1": "Anderlecht",
+      "team2": "Standard Liege",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-21",
+      "team1": "Sint-Truidense",
+      "team2": "Waasland-Beveren",
       "neutral": false
     },
     {

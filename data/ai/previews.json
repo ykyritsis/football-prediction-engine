@@ -5993,5 +5993,65 @@
     "text": "Braga host FC Porto in the Primeira Liga on 2027-01-10. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
     "date": "2027-01-10",
     "generated_at": "2026-12-31T22:41:10.769Z"
+  },
+  "la_liga|2027-01-02|Rayo Vallecano de Madrid|Club Atlético de Madrid": {
+    "text": "Rayo Vallecano de Madrid host Club Atlético de Madrid in La Liga on 2027-01-02. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T13:40:56.238Z"
+  },
+  "la_liga|2027-01-02|Levante UD|Valencia CF": {
+    "text": "Levante UD host Valencia CF in La Liga on 2027-01-02. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T13:40:56.878Z"
+  },
+  "la_liga|2027-01-02|Real Sociedad de Fútbol|CA Osasuna": {
+    "text": "Real Sociedad de Fútbol host CA Osasuna in La Liga on 2027-01-02. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T13:40:57.523Z"
+  },
+  "la_liga|2027-01-02|RCD Espanyol de Barcelona|FC Barcelona": {
+    "text": "RCD Espanyol de Barcelona host FC Barcelona in La Liga on 2027-01-02. The statistical model's forecast for the match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T13:40:58.160Z"
+  },
+  "la_liga|2027-01-04|Real Betis Balompié|Deportivo Alavés": {
+    "text": "Real Betis Balompié host Deportivo Alavés in La Liga on 2027-01-04. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-04",
+    "generated_at": "2027-01-01T13:40:58.731Z"
+  },
+  "la_liga|2027-01-08|Elche CF|Getafe CF": {
+    "text": "Elche CF host Getafe CF in La Liga on 2027-01-08. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-08",
+    "generated_at": "2027-01-01T13:40:59.322Z"
+  },
+  "la_liga|2027-01-09|Club Atlético de Madrid|Real Racing Club de Santander": {
+    "text": "Club Atlético de Madrid host Real Racing Club de Santander in La Liga on 2027-01-09. The statistical model's forecast for the match is a 4-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2027-01-01T13:40:59.959Z"
+  },
+  "la_liga|2027-01-09|RC Deportivo La Coruña|Rayo Vallecano de Madrid": {
+    "text": "RC Deportivo La Coruña host Rayo Vallecano de Madrid in La Liga on 2027-01-09. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2027-01-01T13:41:00.541Z"
+  },
+  "la_liga|2027-01-09|Real Madrid CF|Levante UD": {
+    "text": "Real Madrid CF host Levante UD in La Liga on 2027-01-09. The statistical model's forecast for the match is a 3-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-09",
+    "generated_at": "2027-01-01T13:41:01.095Z"
+  },
+  "la_liga|2027-01-11|Sevilla FC|RC Celta de Vigo": {
+    "text": "Sevilla FC host RC Celta de Vigo in La Liga on 2027-01-11. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-11",
+    "generated_at": "2027-01-01T13:41:01.713Z"
+  },
+  "serie_a|2027-01-02|Cagliari Calcio|Genoa CFC": {
+    "text": "Cagliari Calcio host Genoa CFC in Serie A on 2027-01-02. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T13:41:02.197Z"
+  },
+  "serie_a|2027-01-02|ACF Fiorentina|SS Lazio": {
+    "text": "ACF Fiorentina host SS Lazio in Serie A on 2027-01-02. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-01T13:41:02.841Z"
   }
 }

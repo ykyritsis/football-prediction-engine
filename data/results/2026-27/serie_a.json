@@ -3,11 +3,16 @@
   "source": "ESPN",
   "matches": [
     {
+      "round": "Matchday 1",
       "date": "2026-08-22",
+      "time": "18:30",
       "team1": "Udinese Calcio",
       "team2": "Como 1907",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           1,
           1
@@ -15,11 +20,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-22",
+      "time": "18:30",
       "team1": "FC Internazionale Milano",
       "team2": "AC Monza",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          1
+        ],
         "ft": [
           4,
           1
@@ -27,11 +37,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-22",
+      "time": "20:45",
       "team1": "Genoa CFC",
       "team2": "SSC Napoli",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           0,
           2
@@ -39,11 +54,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-22",
+      "time": "20:45",
       "team1": "Parma Calcio 1913",
       "team2": "Cagliari Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           0,
           1
@@ -51,11 +71,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-23",
+      "time": "18:30",
       "team1": "Frosinone Calcio",
       "team2": "Juventus FC",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           0,
           1
@@ -63,11 +88,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-23",
+      "time": "18:30",
       "team1": "Venezia FC",
       "team2": "US Lecce",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           0,
           2
@@ -75,11 +105,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-23",
+      "time": "20:45",
       "team1": "Atalanta BC",
       "team2": "US Sassuolo Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           1
@@ -87,11 +122,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-23",
+      "time": "20:45",
       "team1": "Torino FC",
       "team2": "AC Milan",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           1,
           2
@@ -99,11 +139,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-24",
+      "time": "18:30",
       "team1": "Bologna FC 1909",
       "team2": "SS Lazio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           0,
           1
@@ -111,11 +156,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-24",
+      "time": "20:45",
       "team1": "AS Roma",
       "team2": "ACF Fiorentina",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           4,
           0
@@ -123,11 +173,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-28",
+      "time": "20:45",
       "team1": "AC Milan",
       "team2": "Venezia FC",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           2,
           0
@@ -135,11 +190,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-29",
+      "time": "18:30",
       "team1": "US Sassuolo Calcio",
       "team2": "Torino FC",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          1
+        ],
         "ft": [
           2,
           1
@@ -147,11 +207,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-29",
+      "time": "18:30",
       "team1": "AC Monza",
       "team2": "Udinese Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          3
+        ],
         "ft": [
           2,
           3
@@ -159,11 +224,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-29",
+      "time": "18:30",
       "team1": "ACF Fiorentina",
       "team2": "Frosinone Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          2
+        ],
         "ft": [
           0,
           3
@@ -171,11 +241,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-29",
+      "time": "20:45",
       "team1": "Juventus FC",
       "team2": "Parma Calcio 1913",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           2,
           0
@@ -183,11 +258,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-30",
+      "time": "18:30",
       "team1": "SSC Napoli",
       "team2": "Como 1907",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          2
+        ],
         "ft": [
           1,
           2
@@ -195,11 +275,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-30",
+      "time": "20:45",
       "team1": "SS Lazio",
       "team2": "Genoa CFC",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           1,
           0
@@ -207,11 +292,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-30",
+      "time": "20:45",
       "team1": "Cagliari Calcio",
       "team2": "FC Internazionale Milano",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           0,
           1
@@ -219,11 +309,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-31",
+      "time": "18:30",
       "team1": "US Lecce",
       "team2": "AS Roma",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          3
+        ],
         "ft": [
           0,
           4
@@ -231,11 +326,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-08-31",
+      "time": "20:45",
       "team1": "Atalanta BC",
       "team2": "Bologna FC 1909",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           1,
           0
@@ -243,11 +343,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-04",
+      "time": "20:45",
       "team1": "Genoa CFC",
       "team2": "Como 1907",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          3
+        ],
         "ft": [
           1,
           4
@@ -255,11 +360,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-05",
+      "time": "15:00",
       "team1": "ACF Fiorentina",
       "team2": "Torino FC",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           1,
           2
@@ -267,11 +377,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-05",
+      "time": "18:00",
       "team1": "FC Internazionale Milano",
       "team2": "SSC Napoli",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           3,
           2
@@ -279,11 +394,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-05",
+      "time": "20:45",
       "team1": "AS Roma",
       "team2": "Atalanta BC",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           2,
           1
@@ -291,11 +411,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-06",
+      "time": "15:00",
       "team1": "Parma Calcio 1913",
       "team2": "AC Monza",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           1,
           1
@@ -303,11 +428,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-06",
+      "time": "15:00",
       "team1": "Frosinone Calcio",
       "team2": "Venezia FC",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           3,
           2
@@ -315,11 +445,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-06",
+      "time": "18:00",
       "team1": "Bologna FC 1909",
       "team2": "US Sassuolo Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           2,
           2
@@ -327,11 +462,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-06",
+      "time": "20:45",
       "team1": "Juventus FC",
       "team2": "AC Milan",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           1,
           1
@@ -339,11 +479,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-07",
+      "time": "18:30",
       "team1": "Cagliari Calcio",
       "team2": "US Lecce",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           1,
           0
@@ -351,11 +496,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-07",
+      "time": "20:45",
       "team1": "Udinese Calcio",
       "team2": "SS Lazio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           1,
           2
@@ -363,11 +513,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-11",
+      "time": "20:45",
       "team1": "Venezia FC",
       "team2": "ACF Fiorentina",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          2
+        ],
         "ft": [
           2,
           4
@@ -375,11 +530,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-12",
+      "time": "15:00",
       "team1": "Genoa CFC",
       "team2": "Frosinone Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           1,
           1
@@ -387,11 +547,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-12",
+      "time": "18:00",
       "team1": "SS Lazio",
       "team2": "AC Milan",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           2,
           2
@@ -399,11 +564,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-12",
+      "time": "20:45",
       "team1": "Atalanta BC",
       "team2": "Cagliari Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          1
+        ],
         "ft": [
           1,
           2
@@ -411,11 +581,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-13",
+      "time": "15:00",
       "team1": "US Lecce",
       "team2": "AC Monza",
-      "neutral": false,
       "score": {
+        "ht": [
+          3,
+          1
+        ],
         "ft": [
           3,
           2
@@ -423,11 +598,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-13",
+      "time": "18:00",
       "team1": "SSC Napoli",
       "team2": "Bologna FC 1909",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           1,
           0
@@ -435,11 +615,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-13",
+      "time": "20:45",
       "team1": "US Sassuolo Calcio",
       "team2": "Juventus FC",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           3,
           2
@@ -447,11 +632,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-14",
+      "time": "18:30",
       "team1": "Como 1907",
       "team2": "Parma Calcio 1913",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           1
@@ -459,11 +649,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-14",
+      "time": "18:30",
       "team1": "Torino FC",
       "team2": "AS Roma",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           0,
           2
@@ -471,11 +666,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-14",
+      "time": "20:45",
       "team1": "FC Internazionale Milano",
       "team2": "Udinese Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          2
+        ],
         "ft": [
           5,
           3
@@ -483,11 +683,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-18",
+      "time": "20:45",
       "team1": "AC Monza",
       "team2": "US Sassuolo Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           2,
           1
@@ -495,11 +700,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-19",
+      "time": "15:00",
       "team1": "Bologna FC 1909",
       "team2": "Torino FC",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           1,
           1
@@ -507,11 +717,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-19",
+      "time": "15:00",
       "team1": "Udinese Calcio",
       "team2": "Cagliari Calcio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           0,
           1
@@ -519,11 +734,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-19",
+      "time": "18:00",
       "team1": "AS Roma",
       "team2": "FC Internazionale Milano",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           2,
           2
@@ -531,11 +751,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-19",
+      "time": "20:45",
       "team1": "Venezia FC",
       "team2": "SS Lazio",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           0,
           2
@@ -543,11 +768,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-20",
+      "time": "12:30",
       "team1": "ACF Fiorentina",
       "team2": "SSC Napoli",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           1,
           1
@@ -555,11 +785,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-20",
+      "time": "15:00",
       "team1": "Frosinone Calcio",
       "team2": "Como 1907",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           2,
           0
@@ -567,11 +802,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-20",
+      "time": "15:00",
       "team1": "Parma Calcio 1913",
       "team2": "Genoa CFC",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           1
@@ -579,11 +819,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-20",
+      "time": "18:00",
       "team1": "Juventus FC",
       "team2": "Atalanta BC",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           0
@@ -591,11 +836,16 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-09-20",
+      "time": "20:45",
       "team1": "AC Milan",
       "team2": "US Lecce",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           3,
           0
@@ -603,844 +853,487 @@
       }
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-10",
+      "time": "15:00",
       "team1": "Genoa CFC",
-      "team2": "ACF Fiorentina",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "ACF Fiorentina"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-10",
+      "time": "18:00",
       "team1": "FC Internazionale Milano",
-      "team2": "Parma Calcio 1913",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "team2": "Parma Calcio 1913"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-10",
+      "time": "20:45",
       "team1": "SSC Napoli",
-      "team2": "Frosinone Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "team2": "Frosinone Calcio"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-11",
+      "time": "12:30",
       "team1": "Como 1907",
-      "team2": "AS Roma",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "AS Roma"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-11",
+      "time": "15:00",
       "team1": "US Lecce",
-      "team2": "Bologna FC 1909",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "Bologna FC 1909"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-11",
+      "time": "15:00",
       "team1": "SS Lazio",
-      "team2": "AC Monza",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "team2": "AC Monza"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-11",
+      "time": "18:00",
       "team1": "US Sassuolo Calcio",
-      "team2": "AC Milan",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "AC Milan"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-11",
+      "time": "20:45",
       "team1": "Cagliari Calcio",
-      "team2": "Juventus FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "Juventus FC"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-12",
+      "time": "18:30",
       "team1": "Atalanta BC",
-      "team2": "Venezia FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "team2": "Venezia FC"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-12",
+      "time": "20:45",
       "team1": "Torino FC",
-      "team2": "Udinese Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "Udinese Calcio"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-16",
+      "time": "20:45",
       "team1": "Frosinone Calcio",
-      "team2": "US Sassuolo Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          2
-        ]
-      }
+      "team2": "US Sassuolo Calcio"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-17",
+      "time": "15:00",
       "team1": "Venezia FC",
-      "team2": "SSC Napoli",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "SSC Napoli"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-17",
+      "time": "18:00",
       "team1": "Bologna FC 1909",
-      "team2": "FC Internazionale Milano",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
+      "team2": "FC Internazionale Milano"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-17",
+      "time": "20:45",
       "team1": "AS Roma",
-      "team2": "Genoa CFC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "Genoa CFC"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-18",
+      "time": "12:30",
       "team1": "Udinese Calcio",
-      "team2": "US Lecce",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          3
-        ]
-      }
+      "team2": "US Lecce"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-18",
+      "time": "15:00",
       "team1": "ACF Fiorentina",
-      "team2": "Como 1907",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
+      "team2": "Como 1907"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-18",
+      "time": "18:00",
       "team1": "AC Milan",
-      "team2": "Atalanta BC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          2
-        ]
-      }
+      "team2": "Atalanta BC"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-18",
+      "time": "20:45",
       "team1": "Juventus FC",
-      "team2": "SS Lazio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          3
-        ]
-      }
+      "team2": "SS Lazio"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-19",
+      "time": "18:30",
       "team1": "AC Monza",
-      "team2": "Cagliari Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
+      "team2": "Cagliari Calcio"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-19",
+      "time": "20:45",
       "team1": "Parma Calcio 1913",
-      "team2": "Torino FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          3
-        ]
-      }
+      "team2": "Torino FC"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-23",
+      "time": "20:45",
       "team1": "Torino FC",
-      "team2": "AC Monza",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          2
-        ]
-      }
+      "team2": "AC Monza"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-24",
+      "time": "15:00",
       "team1": "Cagliari Calcio",
-      "team2": "Bologna FC 1909",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "team2": "Bologna FC 1909"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-24",
+      "time": "15:00",
       "team1": "Como 1907",
-      "team2": "US Sassuolo Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "US Sassuolo Calcio"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-24",
+      "time": "18:00",
       "team1": "SSC Napoli",
-      "team2": "AS Roma",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          3
-        ]
-      }
+      "team2": "AS Roma"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-24",
+      "time": "20:45",
       "team1": "SS Lazio",
-      "team2": "Parma Calcio 1913",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "Parma Calcio 1913"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-25",
+      "time": "12:30",
       "team1": "FC Internazionale Milano",
-      "team2": "ACF Fiorentina",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "ACF Fiorentina"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-25",
+      "time": "15:00",
       "team1": "Atalanta BC",
-      "team2": "Frosinone Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          4
-        ]
-      }
+      "team2": "Frosinone Calcio"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-25",
+      "time": "15:00",
       "team1": "Genoa CFC",
-      "team2": "Venezia FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Venezia FC"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-25",
+      "time": "18:00",
       "team1": "US Lecce",
-      "team2": "Juventus FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "team2": "Juventus FC"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-25",
+      "time": "20:45",
       "team1": "Udinese Calcio",
-      "team2": "AC Milan",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "team2": "AC Milan"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-27",
+      "time": "18:30",
       "team1": "US Sassuolo Calcio",
-      "team2": "SS Lazio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          6
-        ]
-      }
+      "team2": "SS Lazio"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-27",
+      "time": "20:45",
       "team1": "AS Roma",
-      "team2": "Cagliari Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          2
-        ]
-      }
+      "team2": "Cagliari Calcio"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-27",
+      "time": "20:45",
       "team1": "Torino FC",
-      "team2": "Como 1907",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
+      "team2": "Como 1907"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-28",
+      "time": "18:30",
       "team1": "AC Milan",
-      "team2": "Bologna FC 1909",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          4
-        ]
-      }
+      "team2": "Bologna FC 1909"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-28",
+      "time": "18:30",
       "team1": "Venezia FC",
-      "team2": "FC Internazionale Milano",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "team2": "FC Internazionale Milano"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-28",
+      "time": "18:30",
       "team1": "Parma Calcio 1913",
-      "team2": "Udinese Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "Udinese Calcio"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-28",
+      "time": "20:45",
       "team1": "Genoa CFC",
-      "team2": "Juventus FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "Juventus FC"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-28",
+      "time": "20:45",
       "team1": "AC Monza",
-      "team2": "SSC Napoli",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          4
-        ]
-      }
+      "team2": "SSC Napoli"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-29",
+      "time": "18:30",
       "team1": "Frosinone Calcio",
-      "team2": "US Lecce",
-      "neutral": false,
-      "score": {
-        "ft": [
-          5,
-          1
-        ]
-      }
+      "team2": "US Lecce"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-10-29",
+      "time": "20:45",
       "team1": "ACF Fiorentina",
-      "team2": "Atalanta BC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "Atalanta BC"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-10-31",
+      "time": "15:00",
       "team1": "Bologna FC 1909",
-      "team2": "AC Monza",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "AC Monza"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-10-31",
+      "time": "18:00",
       "team1": "Udinese Calcio",
-      "team2": "AS Roma",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          5
-        ]
-      }
+      "team2": "AS Roma"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-10-31",
+      "time": "20:45",
       "team1": "AC Milan",
-      "team2": "FC Internazionale Milano",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "team2": "FC Internazionale Milano"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-01",
+      "time": "12:30",
       "team1": "Como 1907",
-      "team2": "Venezia FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Venezia FC"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-01",
+      "time": "15:00",
       "team1": "Frosinone Calcio",
-      "team2": "Torino FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "Torino FC"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-01",
+      "time": "15:00",
       "team1": "SS Lazio",
-      "team2": "Cagliari Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "Cagliari Calcio"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-01",
+      "time": "18:00",
       "team1": "US Lecce",
-      "team2": "Genoa CFC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "Genoa CFC"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-01",
+      "time": "20:45",
       "team1": "Juventus FC",
-      "team2": "SSC Napoli",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "SSC Napoli"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-02",
+      "time": "18:30",
       "team1": "US Sassuolo Calcio",
-      "team2": "ACF Fiorentina",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          4
-        ]
-      }
+      "team2": "ACF Fiorentina"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-02",
+      "time": "20:45",
       "team1": "Atalanta BC",
-      "team2": "Parma Calcio 1913",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          3
-        ]
-      }
+      "team2": "Parma Calcio 1913"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-06",
+      "time": "20:45",
       "team1": "Venezia FC",
-      "team2": "Udinese Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "Udinese Calcio"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-07",
+      "time": "15:00",
       "team1": "Torino FC",
-      "team2": "US Lecce",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "US Lecce"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-07",
+      "time": "15:00",
       "team1": "Cagliari Calcio",
-      "team2": "Frosinone Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Frosinone Calcio"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-07",
+      "time": "18:00",
       "team1": "Parma Calcio 1913",
-      "team2": "Bologna FC 1909",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "Bologna FC 1909"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-07",
+      "time": "20:45",
       "team1": "AS Roma",
-      "team2": "US Sassuolo Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "team2": "US Sassuolo Calcio"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-08",
+      "time": "12:30",
       "team1": "SSC Napoli",
-      "team2": "SS Lazio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "SS Lazio"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-08",
+      "time": "15:00",
       "team1": "Genoa CFC",
-      "team2": "AC Milan",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "AC Milan"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-08",
+      "time": "15:00",
       "team1": "AC Monza",
-      "team2": "Atalanta BC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
+      "team2": "Atalanta BC"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-08",
+      "time": "18:00",
       "team1": "FC Internazionale Milano",
-      "team2": "Como 1907",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "Como 1907"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-08",
+      "time": "20:45",
       "team1": "ACF Fiorentina",
-      "team2": "Juventus FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "Juventus FC"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-21",
+      "time": "15:00",
       "team1": "Como 1907",
-      "team2": "Cagliari Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "Cagliari Calcio"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-21",
+      "time": "15:00",
       "team1": "SS Lazio",
-      "team2": "US Lecce",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "team2": "US Lecce"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-21",
+      "time": "18:00",
       "team1": "Parma Calcio 1913",
-      "team2": "AS Roma",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          5
-        ]
-      }
+      "team2": "AS Roma"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-21",
+      "time": "20:45",
       "team1": "SSC Napoli",
-      "team2": "Torino FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Torino FC"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-22",
+      "time": "12:30",
       "team1": "US Sassuolo Calcio",
-      "team2": "Genoa CFC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "team2": "Genoa CFC"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-22",
+      "time": "15:00",
       "team1": "AC Milan",
-      "team2": "Frosinone Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          5,
-          1
-        ]
-      }
+      "team2": "Frosinone Calcio"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-22",
+      "time": "18:00",
       "team1": "Bologna FC 1909",
-      "team2": "Udinese Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "Udinese Calcio"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-11-22",
+      "time": "20:45",
       "team1": "Atalanta BC",
-      "team2": "FC Internazionale Milano",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          4
-        ]
-      }
+      "team2": "FC Internazionale Milano"
     },
     {
-      "date": "2026-11-22",
-      "team1": "Juventus FC",
-      "team2": "Venezia FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
-    },
-    {
+      "round": "Matchday 12",
       "date": "2026-11-23",
+      "time": "18:30",
       "team1": "AC Monza",
-      "team2": "ACF Fiorentina",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "team2": "ACF Fiorentina"
     },
     {
       "round": "Matchday 12",
@@ -1450,64 +1343,10 @@
       "team2": "Venezia FC"
     },
     {
-      "date": "2026-11-27",
-      "team1": "Venezia FC",
-      "team2": "Bologna FC 1909",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "team1": "Frosinone Calcio",
-      "team2": "Parma Calcio 1913",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "team1": "Torino FC",
-      "team2": "SS Lazio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
-    },
-    {
-      "date": "2026-11-28",
-      "team1": "FC Internazionale Milano",
-      "team2": "Genoa CFC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
-    },
-    {
+      "round": "Matchday 13",
       "date": "2026-11-29",
       "team1": "US Sassuolo Calcio",
-      "team2": "SSC Napoli",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "SSC Napoli"
     },
     {
       "round": "Matchday 13",
@@ -1516,28 +1355,16 @@
       "team2": "AC Milan"
     },
     {
+      "round": "Matchday 13",
       "date": "2026-11-29",
       "team1": "Como 1907",
-      "team2": "Juventus FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "team2": "Juventus FC"
     },
     {
+      "round": "Matchday 13",
       "date": "2026-11-29",
       "team1": "AS Roma",
-      "team2": "AC Monza",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
+      "team2": "AC Monza"
     },
     {
       "round": "Matchday 13",
@@ -1564,16 +1391,10 @@
       "team2": "Atalanta BC"
     },
     {
+      "round": "Matchday 13",
       "date": "2026-11-29",
       "team1": "Udinese Calcio",
-      "team2": "ACF Fiorentina",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "ACF Fiorentina"
     },
     {
       "round": "Matchday 13",
@@ -1582,100 +1403,16 @@
       "team2": "Genoa CFC"
     },
     {
-      "date": "2026-11-30",
-      "team1": "US Lecce",
-      "team2": "Atalanta BC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "team1": "Cagliari Calcio",
-      "team2": "AC Milan",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-04",
-      "team1": "Bologna FC 1909",
-      "team2": "AS Roma",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "team1": "AC Monza",
-      "team2": "Como 1907",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "team1": "Frosinone Calcio",
-      "team2": "FC Internazionale Milano",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          4
-        ]
-      }
-    },
-    {
-      "date": "2026-12-05",
-      "team1": "SSC Napoli",
-      "team2": "US Lecce",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
-    },
-    {
+      "round": "Matchday 14",
       "date": "2026-12-06",
       "team1": "Genoa CFC",
-      "team2": "Torino FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "Torino FC"
     },
     {
+      "round": "Matchday 14",
       "date": "2026-12-06",
       "team1": "Juventus FC",
-      "team2": "Udinese Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
+      "team2": "Udinese Calcio"
     },
     {
       "round": "Matchday 14",
@@ -1696,28 +1433,16 @@
       "team2": "Cagliari Calcio"
     },
     {
+      "round": "Matchday 14",
       "date": "2026-12-06",
       "team1": "SS Lazio",
-      "team2": "Atalanta BC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "Atalanta BC"
     },
     {
+      "round": "Matchday 14",
       "date": "2026-12-06",
       "team1": "AC Milan",
-      "team2": "Parma Calcio 1913",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Parma Calcio 1913"
     },
     {
       "round": "Matchday 14",
@@ -1738,400 +1463,238 @@
       "team2": "US Lecce"
     },
     {
-      "date": "2026-12-07",
-      "team1": "Venezia FC",
-      "team2": "US Sassuolo Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "SSC Napoli",
+      "team2": "AC Milan"
     },
     {
-      "date": "2026-12-07",
-      "team1": "ACF Fiorentina",
-      "team2": "Cagliari Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "Como 1907",
+      "team2": "Bologna FC 1909"
     },
     {
-      "date": "2026-12-11",
+      "round": "Matchday 15",
+      "date": "2026-12-13",
       "team1": "Udinese Calcio",
-      "team2": "Frosinone Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          3
-        ]
-      }
+      "team2": "Frosinone Calcio"
     },
     {
-      "date": "2026-12-12",
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "US Lecce",
+      "team2": "US Sassuolo Calcio"
+    },
+    {
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "Parma Calcio 1913",
+      "team2": "ACF Fiorentina"
+    },
+    {
+      "round": "Matchday 15",
+      "date": "2026-12-13",
       "team1": "Cagliari Calcio",
+      "team2": "Venezia FC"
+    },
+    {
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "FC Internazionale Milano",
+      "team2": "Torino FC"
+    },
+    {
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "Juventus FC",
+      "team2": "AC Monza"
+    },
+    {
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "Atalanta BC",
+      "team2": "Genoa CFC"
+    },
+    {
+      "round": "Matchday 15",
+      "date": "2026-12-13",
+      "team1": "SS Lazio",
+      "team2": "AS Roma"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "AC Milan",
+      "team2": "Como 1907"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "US Sassuolo Calcio",
+      "team2": "Parma Calcio 1913"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "AS Roma",
+      "team2": "Juventus FC"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "Frosinone Calcio",
+      "team2": "SS Lazio"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "Atalanta BC",
+      "team2": "SSC Napoli"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "ACF Fiorentina",
+      "team2": "Bologna FC 1909"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "Genoa CFC",
+      "team2": "Udinese Calcio"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "US Lecce",
+      "team2": "FC Internazionale Milano"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "Torino FC",
+      "team2": "Cagliari Calcio"
+    },
+    {
+      "round": "Matchday 16",
+      "date": "2026-12-20",
+      "team1": "Venezia FC",
+      "team2": "AC Monza"
+    },
+    {
+      "date": "2027-01-02",
+      "team1": "Cagliari Calcio",
+      "team2": "Genoa CFC",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-02",
+      "team1": "ACF Fiorentina",
+      "team2": "SS Lazio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-02",
+      "team1": "Torino FC",
       "team2": "Venezia FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "neutral": false
     },
     {
-      "date": "2026-12-12",
-      "team1": "US Lecce",
-      "team2": "US Sassuolo Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
+      "date": "2027-01-02",
+      "team1": "AS Roma",
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "date": "2026-12-12",
-      "team1": "Como 1907",
-      "team2": "Bologna FC 1909",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "team1": "SSC Napoli",
+      "date": "2027-01-02",
+      "team1": "AC Monza",
       "team2": "AC Milan",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "neutral": false
     },
     {
-      "round": "Matchday 15",
-      "date": "2026-12-13",
-      "team1": "Como 1907",
-      "team2": "Bologna FC 1909"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2026-12-13",
+      "date": "2027-01-03",
       "team1": "Udinese Calcio",
+      "team2": "Atalanta BC",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-03",
+      "team1": "Como 1907",
+      "team2": "US Lecce",
+      "neutral": false
+    },
+    {
+      "round": "Matchday 17",
+      "date": "2027-01-03",
+      "team1": "AS Roma",
       "team2": "Frosinone Calcio"
     },
     {
-      "round": "Matchday 15",
-      "date": "2026-12-13",
-      "team1": "US Lecce",
-      "team2": "US Sassuolo Calcio"
-    },
-    {
-      "date": "2026-12-13",
+      "date": "2027-01-03",
       "team1": "Parma Calcio 1913",
-      "team2": "ACF Fiorentina",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2026-12-13",
-      "team1": "Cagliari Calcio",
-      "team2": "Venezia FC"
-    },
-    {
-      "date": "2026-12-13",
-      "team1": "FC Internazionale Milano",
-      "team2": "Torino FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          3
-        ]
-      }
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2026-12-13",
-      "team1": "Juventus FC",
-      "team2": "AC Monza"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2026-12-13",
-      "team1": "Atalanta BC",
-      "team2": "Genoa CFC"
-    },
-    {
-      "date": "2026-12-13",
-      "team1": "SS Lazio",
-      "team2": "AS Roma",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "team1": "Atalanta BC",
-      "team2": "Genoa CFC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
-    },
-    {
-      "date": "2026-12-14",
-      "team1": "Juventus FC",
-      "team2": "AC Monza",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "team1": "Frosinone Calcio",
-      "team2": "SS Lazio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          6
-        ]
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "team1": "US Lecce",
-      "team2": "FC Internazionale Milano",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          5
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "US Sassuolo Calcio",
-      "team2": "Parma Calcio 1913",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "AC Milan",
-      "team2": "Como 1907",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "AS Roma",
-      "team2": "Juventus FC",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          3
-        ]
-      }
-    },
-    {
-      "round": "Matchday 16",
-      "date": "2026-12-20",
-      "team1": "AC Milan",
-      "team2": "Como 1907"
-    },
-    {
-      "round": "Matchday 16",
-      "date": "2026-12-20",
-      "team1": "US Sassuolo Calcio",
-      "team2": "Parma Calcio 1913"
-    },
-    {
-      "round": "Matchday 16",
-      "date": "2026-12-20",
-      "team1": "AS Roma",
-      "team2": "Juventus FC"
-    },
-    {
-      "round": "Matchday 16",
-      "date": "2026-12-20",
-      "team1": "Frosinone Calcio",
-      "team2": "SS Lazio"
-    },
-    {
-      "date": "2026-12-20",
-      "team1": "Atalanta BC",
       "team2": "SSC Napoli",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "neutral": false
     },
     {
-      "date": "2026-12-20",
-      "team1": "ACF Fiorentina",
-      "team2": "Bologna FC 1909",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
+      "round": "Matchday 17",
+      "date": "2027-01-03",
+      "team1": "Cagliari Calcio",
+      "team2": "Genoa CFC"
     },
     {
-      "date": "2026-12-20",
-      "team1": "Genoa CFC",
-      "team2": "Udinese Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
-    },
-    {
-      "round": "Matchday 16",
-      "date": "2026-12-20",
-      "team1": "US Lecce",
-      "team2": "FC Internazionale Milano"
-    },
-    {
-      "date": "2026-12-20",
+      "round": "Matchday 17",
+      "date": "2027-01-03",
       "team1": "Torino FC",
-      "team2": "Cagliari Calcio",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Venezia FC"
     },
     {
-      "date": "2026-12-20",
-      "team1": "Venezia FC",
+      "round": "Matchday 17",
+      "date": "2027-01-03",
+      "team1": "AC Monza",
+      "team2": "AC Milan"
+    },
+    {
+      "date": "2027-01-03",
+      "team1": "FC Internazionale Milano",
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-03",
+      "team1": "Bologna FC 1909",
+      "team2": "Juventus FC",
+      "neutral": false
+    },
+    {
+      "round": "Matchday 17",
+      "date": "2027-01-03",
+      "team1": "ACF Fiorentina",
+      "team2": "SS Lazio"
+    },
+    {
+      "date": "2027-01-05",
+      "team1": "Genoa CFC",
       "team2": "AC Monza",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "neutral": false
     },
     {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "Udinese Calcio",
-      "team2": "Atalanta BC"
+      "date": "2027-01-05",
+      "team1": "Venezia FC",
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "Como 1907",
-      "team2": "US Lecce"
+      "date": "2027-01-05",
+      "team1": "AC Milan",
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "AS Roma",
-      "team2": "Frosinone Calcio"
-    },
-    {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "Parma Calcio 1913",
-      "team2": "SSC Napoli"
-    },
-    {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "Cagliari Calcio",
-      "team2": "Genoa CFC"
-    },
-    {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "Torino FC",
-      "team2": "Venezia FC"
-    },
-    {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "AC Monza",
-      "team2": "AC Milan"
-    },
-    {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "FC Internazionale Milano",
-      "team2": "US Sassuolo Calcio"
-    },
-    {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "Bologna FC 1909",
-      "team2": "Juventus FC"
-    },
-    {
-      "round": "Matchday 17",
-      "date": "2027-01-03",
-      "team1": "ACF Fiorentina",
-      "team2": "SS Lazio"
-    },
-    {
-      "round": "Matchday 18",
       "date": "2027-01-06",
       "team1": "Frosinone Calcio",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
       "round": "Matchday 18",
@@ -2164,34 +1727,64 @@
       "team2": "ACF Fiorentina"
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-06",
       "team1": "Juventus FC",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-06",
       "team1": "Atalanta BC",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-06",
       "team1": "SS Lazio",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-06",
       "team1": "US Lecce",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 19",
+      "date": "2027-01-07",
+      "team1": "US Sassuolo Calcio",
+      "team2": "Udinese Calcio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-07",
+      "team1": "SSC Napoli",
+      "team2": "Cagliari Calcio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-09",
+      "team1": "AC Monza",
+      "team2": "Frosinone Calcio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-09",
+      "team1": "AS Roma",
+      "team2": "AC Milan",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-09",
+      "team1": "Bologna FC 1909",
+      "team2": "Genoa CFC",
+      "neutral": false
+    },
+    {
       "date": "2027-01-10",
       "team1": "ACF Fiorentina",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
       "round": "Matchday 19",
@@ -2200,10 +1793,10 @@
       "team2": "SSC Napoli"
     },
     {
-      "round": "Matchday 19",
       "date": "2027-01-10",
       "team1": "Torino FC",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
       "round": "Matchday 19",
@@ -2212,16 +1805,16 @@
       "team2": "Frosinone Calcio"
     },
     {
-      "round": "Matchday 19",
       "date": "2027-01-10",
       "team1": "FC Internazionale Milano",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 19",
       "date": "2027-01-10",
       "team1": "Parma Calcio 1913",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
       "round": "Matchday 19",
@@ -2236,10 +1829,10 @@
       "team2": "US Sassuolo Calcio"
     },
     {
-      "round": "Matchday 19",
       "date": "2027-01-10",
       "team1": "Como 1907",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
       "round": "Matchday 19",
@@ -2248,10 +1841,52 @@
       "team2": "AC Milan"
     },
     {
-      "round": "Matchday 20",
+      "date": "2027-01-11",
+      "team1": "Cagliari Calcio",
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-11",
+      "team1": "Udinese Calcio",
+      "team2": "SSC Napoli",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-15",
+      "team1": "Parma Calcio 1913",
+      "team2": "FC Internazionale Milano",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-15",
+      "team1": "Atalanta BC",
+      "team2": "AS Roma",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-16",
+      "team1": "Cagliari Calcio",
+      "team2": "Como 1907",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-16",
+      "team1": "SS Lazio",
+      "team2": "Bologna FC 1909",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-16",
+      "team1": "SSC Napoli",
+      "team2": "ACF Fiorentina",
+      "neutral": false
+    },
+    {
       "date": "2027-01-17",
       "team1": "AC Milan",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
       "round": "Matchday 20",
@@ -2260,16 +1895,16 @@
       "team2": "FC Internazionale Milano"
     },
     {
-      "round": "Matchday 20",
       "date": "2027-01-17",
       "team1": "Juventus FC",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 20",
       "date": "2027-01-17",
       "team1": "US Lecce",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
       "round": "Matchday 20",
@@ -2278,10 +1913,10 @@
       "team2": "Como 1907"
     },
     {
-      "round": "Matchday 20",
       "date": "2027-01-17",
       "team1": "US Sassuolo Calcio",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
       "round": "Matchday 20",
@@ -2308,16 +1943,52 @@
       "team2": "AS Roma"
     },
     {
+      "date": "2027-01-18",
+      "team1": "Venezia FC",
+      "team2": "Frosinone Calcio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-22",
+      "team1": "Bologna FC 1909",
+      "team2": "Atalanta BC",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-23",
+      "team1": "ACF Fiorentina",
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-23",
+      "team1": "US Lecce",
+      "team2": "Torino FC",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-23",
+      "team1": "FC Internazionale Milano",
+      "team2": "Venezia FC",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-23",
+      "team1": "AS Roma",
+      "team2": "Udinese Calcio",
+      "neutral": false
+    },
+    {
       "round": "Matchday 21",
       "date": "2027-01-24",
       "team1": "US Lecce",
       "team2": "Torino FC"
     },
     {
-      "round": "Matchday 21",
       "date": "2027-01-24",
       "team1": "Juventus FC",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
       "round": "Matchday 21",
@@ -2332,10 +2003,10 @@
       "team2": "US Sassuolo Calcio"
     },
     {
-      "round": "Matchday 21",
       "date": "2027-01-24",
       "team1": "Frosinone Calcio",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
       "round": "Matchday 21",
@@ -2350,16 +2021,16 @@
       "team2": "Atalanta BC"
     },
     {
-      "round": "Matchday 21",
       "date": "2027-01-24",
       "team1": "Genoa CFC",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 21",
       "date": "2027-01-24",
       "team1": "Como 1907",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
       "round": "Matchday 21",
@@ -2368,1024 +2039,1030 @@
       "team2": "SS Lazio"
     },
     {
-      "round": "Matchday 22",
+      "date": "2027-01-25",
+      "team1": "AC Monza",
+      "team2": "SS Lazio",
+      "neutral": false
+    },
+    {
       "date": "2027-01-31",
       "team1": "AC Milan",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "AC Monza",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "Torino FC",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "Udinese Calcio",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "US Sassuolo Calcio",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "Genoa CFC",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "Cagliari Calcio",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "Atalanta BC",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "SS Lazio",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-01-31",
       "team1": "SSC Napoli",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "Juventus FC",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "FC Internazionale Milano",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "Como 1907",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "US Lecce",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "Venezia FC",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "AS Roma",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "Atalanta BC",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "Parma Calcio 1913",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "Bologna FC 1909",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-07",
       "team1": "ACF Fiorentina",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "SSC Napoli",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "AC Monza",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "Torino FC",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "Frosinone Calcio",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "Bologna FC 1909",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "AS Roma",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "Udinese Calcio",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "Genoa CFC",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "Cagliari Calcio",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-02-14",
       "team1": "FC Internazionale Milano",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "Como 1907",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "Atalanta BC",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "Udinese Calcio",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "Juventus FC",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "ACF Fiorentina",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "US Sassuolo Calcio",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "AC Milan",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "Venezia FC",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "US Lecce",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-02-21",
       "team1": "SS Lazio",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "FC Internazionale Milano",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "Cagliari Calcio",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "Parma Calcio 1913",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "Genoa CFC",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "AS Roma",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "Como 1907",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "Torino FC",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "Bologna FC 1909",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "AC Monza",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-02-28",
       "team1": "Frosinone Calcio",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "Udinese Calcio",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "Atalanta BC",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "SSC Napoli",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "US Lecce",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "SS Lazio",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "US Sassuolo Calcio",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "AC Monza",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "ACF Fiorentina",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "AC Milan",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-07",
       "team1": "Juventus FC",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Bologna FC 1909",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Cagliari Calcio",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "AC Milan",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Genoa CFC",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Parma Calcio 1913",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Torino FC",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Frosinone Calcio",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Como 1907",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "SS Lazio",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-03-14",
       "team1": "Venezia FC",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "SSC Napoli",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "Udinese Calcio",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "Juventus FC",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "ACF Fiorentina",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "Parma Calcio 1913",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "US Sassuolo Calcio",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "AC Monza",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "FC Internazionale Milano",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "AS Roma",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-03-21",
       "team1": "Atalanta BC",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "US Lecce",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "Cagliari Calcio",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "Como 1907",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "US Sassuolo Calcio",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "AS Roma",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "AC Milan",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "Genoa CFC",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "Torino FC",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "Venezia FC",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-04",
       "team1": "Frosinone Calcio",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "Juventus FC",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "SSC Napoli",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "ACF Fiorentina",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "SS Lazio",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "Cagliari Calcio",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "Parma Calcio 1913",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "Bologna FC 1909",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "Frosinone Calcio",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "FC Internazionale Milano",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-11",
       "team1": "Udinese Calcio",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "AC Monza",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "ACF Fiorentina",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "AS Roma",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "Como 1907",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "US Sassuolo Calcio",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "Bologna FC 1909",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "Atalanta BC",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "Venezia FC",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "AC Milan",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-04-18",
       "team1": "Torino FC",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "Frosinone Calcio",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "Cagliari Calcio",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "SSC Napoli",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "Parma Calcio 1913",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "SS Lazio",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "Juventus FC",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "Genoa CFC",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "US Lecce",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "Venezia FC",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-04-25",
       "team1": "FC Internazionale Milano",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "Atalanta BC",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "Torino FC",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "AC Milan",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "Udinese Calcio",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "US Sassuolo Calcio",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "Bologna FC 1909",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "Como 1907",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "AC Monza",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "US Lecce",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-02",
       "team1": "AS Roma",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "Parma Calcio 1913",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "Genoa CFC",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "SS Lazio",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "SSC Napoli",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "FC Internazionale Milano",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "Venezia FC",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "Udinese Calcio",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "Torino FC",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "Frosinone Calcio",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 35",
       "date": "2027-05-09",
       "team1": "ACF Fiorentina",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "SSC Napoli",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "US Lecce",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "SS Lazio",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "Bologna FC 1909",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "Como 1907",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "Juventus FC",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "US Sassuolo Calcio",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "AC Monza",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "AC Milan",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 36",
       "date": "2027-05-16",
       "team1": "Cagliari Calcio",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "AS Roma",
-      "team2": "Como 1907"
+      "team2": "Como 1907",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "Parma Calcio 1913",
-      "team2": "Juventus FC"
+      "team2": "Juventus FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "Torino FC",
-      "team2": "SSC Napoli"
+      "team2": "SSC Napoli",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "Atalanta BC",
-      "team2": "US Lecce"
+      "team2": "US Lecce",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "FC Internazionale Milano",
-      "team2": "SS Lazio"
+      "team2": "SS Lazio",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "Udinese Calcio",
-      "team2": "US Sassuolo Calcio"
+      "team2": "US Sassuolo Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "Frosinone Calcio",
-      "team2": "Cagliari Calcio"
+      "team2": "Cagliari Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "ACF Fiorentina",
-      "team2": "AC Monza"
+      "team2": "AC Monza",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "Venezia FC",
-      "team2": "AC Milan"
+      "team2": "AC Milan",
+      "neutral": false
     },
     {
-      "round": "Matchday 37",
       "date": "2027-05-23",
       "team1": "Genoa CFC",
-      "team2": "Bologna FC 1909"
+      "team2": "Bologna FC 1909",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "AC Milan",
-      "team2": "Udinese Calcio"
+      "team2": "Udinese Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "Juventus FC",
-      "team2": "Frosinone Calcio"
+      "team2": "Frosinone Calcio",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "AC Monza",
-      "team2": "Torino FC"
+      "team2": "Torino FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "US Sassuolo Calcio",
-      "team2": "FC Internazionale Milano"
+      "team2": "FC Internazionale Milano",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "Cagliari Calcio",
-      "team2": "AS Roma"
+      "team2": "AS Roma",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "SS Lazio",
-      "team2": "ACF Fiorentina"
+      "team2": "ACF Fiorentina",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "Como 1907",
-      "team2": "Genoa CFC"
+      "team2": "Genoa CFC",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "SSC Napoli",
-      "team2": "Atalanta BC"
+      "team2": "Atalanta BC",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "US Lecce",
-      "team2": "Venezia FC"
+      "team2": "Venezia FC",
+      "neutral": false
     },
     {
-      "round": "Matchday 38",
       "date": "2027-05-30",
       "team1": "Bologna FC 1909",
-      "team2": "Parma Calcio 1913"
+      "team2": "Parma Calcio 1913",
+      "neutral": false
     }
   ]
 }

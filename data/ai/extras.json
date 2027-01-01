@@ -4871,6 +4871,70 @@
     "eredivisie|2027-01-10|Feyenoord Rotterdam|PSV Eindhoven": {
       "text": "PSV Eindhoven's five straight wins and Feyenoord Rotterdam's five-match winless run drive the lean toward an away win.",
       "generated_at": "2026-12-31T22:41:14.070Z"
+    },
+    "la_liga|2027-01-02|Rayo Vallecano de Madrid|Club Atlético de Madrid": {
+      "text": "Atlético’s strong recent form, including four wins in five, drives the lean toward an away win over inconsistent Rayo.",
+      "generated_at": "2027-01-01T13:40:56.218Z"
+    },
+    "la_liga|2027-01-02|Levante UD|Valencia CF": {
+      "text": "Levante’s home win over Real Betis and Valencia’s poor recent form drive the lean toward a Levante win.",
+      "generated_at": "2027-01-01T13:40:56.802Z"
+    },
+    "la_liga|2027-01-02|Real Sociedad de Fútbol|CA Osasuna": {
+      "text": "Real Sociedad’s stronger recent form and home advantage drive the lean toward a win over an Osasuna side struggling for results.",
+      "generated_at": "2027-01-01T13:40:57.341Z"
+    },
+    "la_liga|2027-01-02|RCD Espanyol de Barcelona|FC Barcelona": {
+      "text": "Barcelona's five straight wins with heavy scoring against Espanyol's three losses in five games drive the lean to an away win.",
+      "generated_at": "2027-01-01T13:40:57.930Z"
+    },
+    "la_liga|2027-01-04|Real Betis Balompié|Deportivo Alavés": {
+      "text": "Real Betis's strong recent home form and Alavés's back-to-back losses drive the lean toward a narrow home win.",
+      "generated_at": "2027-01-01T13:40:58.626Z"
+    },
+    "la_liga|2027-01-08|Elche CF|Getafe CF": {
+      "text": "Elche's recent 3-1 away win over Espanyol and Getafe's inconsistent form with two draws and two losses drive the lean toward an Elche home win.",
+      "generated_at": "2027-01-01T13:40:59.439Z"
+    },
+    "la_liga|2027-01-09|Club Atlético de Madrid|Real Racing Club de Santander": {
+      "text": "Atlético’s strong recent form, including four wins in five, against Racing’s heavy recent away defeats drives the lean to an Atlético win.",
+      "generated_at": "2027-01-01T13:41:00.027Z"
+    },
+    "la_liga|2027-01-09|RC Deportivo La Coruña|Rayo Vallecano de Madrid": {
+      "text": "Deportivo’s home wins over Valencia and Villarreal, plus Rayo’s heavy away losses to Barcelona and Real Madrid, drive the lean to a narrow home win.",
+      "generated_at": "2027-01-01T13:41:00.699Z"
+    },
+    "la_liga|2027-01-09|Real Madrid CF|Levante UD": {
+      "text": "Real Madrid's strong home scoring and Levante's poor recent form drive the lean toward a Real Madrid win.",
+      "generated_at": "2027-01-01T13:41:01.192Z"
+    },
+    "la_liga|2027-01-11|Sevilla FC|RC Celta de Vigo": {
+      "text": "Sevilla's two recent 1-0 wins and Celta's inconsistent form drive the lean toward a narrow Sevilla home win.",
+      "generated_at": "2027-01-01T13:41:01.742Z"
+    },
+    "serie_a|2027-01-02|Cagliari Calcio|Genoa CFC": {
+      "text": "Cagliari’s four wins in five recent matches, including three 1-0 victories, against Genoa’s four losses in five drive the lean to a Cagliari win.",
+      "generated_at": "2027-01-01T13:41:02.367Z"
+    },
+    "serie_a|2027-01-02|ACF Fiorentina|SS Lazio": {
+      "text": "Lazio’s strong recent form and Fiorentina’s defensive struggles drive the lean toward an away win.",
+      "generated_at": "2027-01-01T13:41:02.901Z"
+    },
+    "serie_a|2027-01-02|Torino FC|Venezia FC": {
+      "text": "Torino's recent win and draw edge Venezia's five straight losses, supporting a narrow home win.",
+      "generated_at": "2027-01-01T13:41:03.543Z"
+    },
+    "serie_a|2027-01-02|AS Roma|Frosinone Calcio": {
+      "text": "AS Roma’s unbeaten recent run, including four wins and a draw, drives the lean toward a home win over Frosinone.",
+      "generated_at": "2027-01-01T13:41:04.139Z"
+    },
+    "serie_a|2027-01-02|AC Monza|AC Milan": {
+      "text": "AC Milan's stronger recent form, with three wins and two draws, drives the lean toward an away win against a Monza side that has lost three of five.",
+      "generated_at": "2027-01-01T13:41:04.800Z"
+    },
+    "serie_a|2027-01-05|Genoa CFC|AC Monza": {
+      "text": "Genoa’s home edge and Monza’s weak away form support a narrow Genoa win.",
+      "generated_at": "2027-01-01T13:41:05.526Z"
     }
   },
   "storylines": {
@@ -8713,6 +8777,91 @@
       "text": "Coventry City FC sit 17th of 20 in the Premier League with 16 points, a goal difference of -21 and a record of 5W 1D 12L. Their last five results were a 1-3 away loss to Manchester United FC, a 0-6 home loss to Aston Villa FC, a 1-1 away draw with AFC Bournemouth, a 1-3 home loss to Chelsea FC and a 1-3 home loss to Brentford FC, with Liverpool FC v Coventry City FC next on 2027-01-02.",
       "kind": "cold",
       "generated_at": "2026-12-31T13:07:13.756Z"
+    },
+    "premier_league|Manchester City FC|2026-12-28": {
+      "text": "Manchester City FC are top of the Premier League with 15 points from a record of 5W 0D 0L and a goal difference of +8. They have won each of their last five matches, most recently 5-3 at home against Sunderland AFC, and next face Tottenham Hotspur FC at home on 2027-01-03.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:06.243Z"
+    },
+    "premier_league|Tottenham Hotspur FC|2026-12-28": {
+      "text": "Tottenham Hotspur sit 20th of 20 in the Premier League with 0 points, a goal difference of -6, and a record of 0W 0D 3L. Their last five results were a 1-2 away loss to Chelsea FC, a 1-0 home win over Everton FC, a 0-3 away loss to Brentford FC, a 0-2 home loss to Newcastle United FC, and a 2-3 home loss to Aston Villa FC, with Manchester City FC next on 2027-01-03.",
+      "kind": "cold",
+      "generated_at": "2027-01-01T13:41:06.968Z"
+    },
+    "premier_league|Arsenal FC|2026-12-28": {
+      "text": "Arsenal FC are second of 20 in the Premier League with 12 points, a goal difference of +4 and a record of 4W 0D 1L. Their last five results were a 3-0 home win vs Coventry City FC, a 1-0 away win vs Aston Villa FC, a 2-1 home win vs Chelsea FC, a 2-0 away win vs Sunderland AFC and a 0-3 away loss vs Brighton & Hove Albion FC, with their next fixture at home to Ipswich Town FC on 2027-01-02.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:07.689Z"
+    },
+    "la_liga|Valencia CF|2026-12-28": {
+      "text": "Valencia CF sit 19th of 20 in La Liga with 3 points, a goal difference of -9 and a record of 1W 0D 5L. Their last five results were a 1-3 loss at RC Deportivo La Coruña, a 0-5 home loss to FC Barcelona, a 0-1 loss at Sevilla FC, a 1-0 win at Deportivo Alavés and a 2-3 home loss to Real Sociedad de Fútbol, with Levante UD v Valencia CF next on 2027-01-02.",
+      "kind": "cold",
+      "generated_at": "2027-01-01T13:41:08.414Z"
+    },
+    "la_liga|Club Atlético de Madrid|2026-12-28": {
+      "text": "Club Atlético de Madrid sit second of 20 in La Liga with 16 points, a goal difference of +9 and a record of 5W 1D 1L. Their last five results were a 3-1 win at Sevilla FC, a 0-3 loss at Athletic Club, a 3-0 win at Real Sociedad de Fútbol, a 4-0 home win over CA Osasuna and a 2-1 home win over Real Madrid CF, with Rayo Vallecano de Madrid next on 2027-01-02.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:09.213Z"
+    },
+    "serie_a|Venezia FC|2026-12-28": {
+      "text": "Venezia FC sit 20th of 20 in Serie A with 0 points, a goal difference of -9, and a record of 0W 0D 5L. Their last five results were all losses: 0-2 vs US Lecce, 0-2 vs AC Milan, 2-3 vs Frosinone Calcio, 2-4 vs ACF Fiorentina, and 0-2 vs SS Lazio.",
+      "kind": "cold",
+      "generated_at": "2027-01-01T13:41:09.831Z"
+    },
+    "serie_a|AS Roma|2026-12-28": {
+      "text": "AS Roma sit first of 20 in Serie A with 13 points, a goal difference of +11 and a record of 4W 1D 0L. Their last five results were a 4-0 home win over ACF Fiorentina, a 4-0 away win over US Lecce, a 2-1 home win over Atalanta BC, a 2-0 away win over Torino FC and a 2-2 home draw with FC Internazionale Milano.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:10.510Z"
+    },
+    "serie_a|Genoa CFC|2026-12-28": {
+      "text": "Genoa CFC sit 19th of 20 in Serie A with 1 point, a goal difference of -7, and a record of 0W 1D 4L. Their last five results were a 0-2 home loss to SSC Napoli, a 0-1 away loss to SS Lazio, a 1-4 home loss to Como 1907, a 1-1 home draw with Frosinone Calcio, and a 1-2 away loss to Parma Calcio 1913, with Cagliari Calcio next on 2027-01-02.",
+      "kind": "cold",
+      "generated_at": "2027-01-01T13:41:11.188Z"
+    },
+    "bundesliga|Borussia Dortmund|2026-12-28": {
+      "text": "Borussia Dortmund are top of the 18-team Bundesliga with 12 points, a goal difference of +7 and a record of four wins, no draws and no losses. Their last five results were all wins: 2-0 away to SV Werder Bremen, 2-0 at home to Hamburger SV, 3-2 away to TSG 1899 Hoffenheim, 3-0 at home to SC Paderborn 07 and 1-0 away to VfB Stuttgart, with 1. FSV Mainz 05 next at home on 2027-01-08.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:11.955Z"
+    },
+    "bundesliga|FC Bayern München|2026-12-28": {
+      "text": "FC Bayern München sit third of 18 in the Bundesliga with 9 points, a goal difference of +12 and a record of 3W 0D 0L. They have won their last five matches, most recently 7-0 at home against 1. FC Union Berlin, and next face Borussia Mönchengladbach away on 2027-01-09.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:12.625Z"
+    },
+    "bundesliga|Borussia Mönchengladbach|2026-12-28": {
+      "text": "Borussia Mönchengladbach sit 18th of 18 in the Bundesliga with 0 points, a goal difference of -10 and a record of 0W 0D 4L. Their last five results were a 4-0 home win against TSG 1899 Hoffenheim, followed by a 0-3 away loss to RB Leipzig, a 3-4 home loss to SV 07 Elversberg, a 0-5 away loss to SC Freiburg and a 3-4 home loss to 1. FSV Mainz 05, with FC Bayern München next at home on 2027-01-09.",
+      "kind": "cold",
+      "generated_at": "2027-01-01T13:41:13.369Z"
+    },
+    "ligue_1|AS Monaco FC|2026-12-28": {
+      "text": "AS Monaco FC sit first of 18 in Ligue 1 with 13 points, a goal difference of +5 and a record of 4W 1D 0L. Their last five results were a 1-0 away win vs Le Havre AC, a 2-0 home win vs Olympique de Marseille, a 2-1 away win vs Paris Saint-Germain FC, a 1-1 away draw vs RC Strasbourg Alsace and a 2-1 home win vs Racing Club de Lens, with OGC Nice next at home on 2027-01-02.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:14.321Z"
+    },
+    "ligue_1|Paris FC|2026-12-28": {
+      "text": "Paris FC sit fifth of 18 in Ligue 1 with 9 points, a goal difference of +5 and a record of 3W 0D 0L. Their last five results were a 1-2 away loss to Stade Rennais FC 1901, followed by a 2-1 home win over Paris Saint-Germain FC, a 3-0 home win over OGC Nice, a 3-2 away win over Olympique de Marseille and a 2-1 home win over RC Strasbourg Alsace.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:15.027Z"
+    },
+    "champions_league|Real Madrid CF|2026-12-28": {
+      "text": "Real Madrid CF sit first of 36 in the Champions League with 18 points, a goal difference of +12 and a record of six wins and no draws or losses. Their last five results were wins over AS Roma (4-3 away), RB Leipzig (4-1 home), AEK Athens (3-2 away), PSV Eindhoven (5-1 home) and Arsenal FC (4-2 away), with LASK Linz next at home on 2027-01-19.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:15.772Z"
+    },
+    "champions_league|Sabah FK|2026-12-28": {
+      "text": "Sabah FK sit 35th of 36 in the Champions League with 3 points, a goal difference of -11, and a record of 1W 0D 5L. After a 2-0 home win over Slavia Prague, the team has lost four straight, most recently 2-4 away to Villarreal CF, and next faces SSC Napoli at home on 2027-01-20.",
+      "kind": "cold",
+      "generated_at": "2027-01-01T13:41:16.444Z"
+    },
+    "europa_league|Benfica|2026-12-28": {
+      "text": "Benfica sit third of 36 in the Europa League with 15 points, a goal difference of +11 and a record of five wins and one loss. They have won each of their last five matches, most recently 3-1 at home to Sporting CP, and next face NEC Nijmegen away on 21 January 2027.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:17.149Z"
+    },
+    "conference_league|AS Monaco FC|2026-12-28": {
+      "text": "AS Monaco FC sit first of 36 in the Conference League with 16 points, a goal difference of +13 and a record of 5W 1D 0L. Their last five results were a 3-0 home win over SC Freiburg, a 2-0 home win over FC Nordsjælland, a 3-2 away win at Heart of Midlothian, a 2-2 away draw with Brighton & Hove Albion FC and a 6-0 home win over Lincoln Red Imps.",
+      "kind": "hot",
+      "generated_at": "2027-01-01T13:41:18.043Z"
     }
   }
 }

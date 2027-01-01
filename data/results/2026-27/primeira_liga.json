@@ -1851,6 +1851,30 @@
       }
     },
     {
+      "date": "2027-01-02",
+      "team1": "Sporting CP",
+      "team2": "Santa Clara",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-03",
+      "team1": "Moreirense",
+      "team2": "Académico de Viseu",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-03",
+      "team1": "Vitória de Guimaraes",
+      "team2": "Rio Ave",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-04",
+      "team1": "Estoril",
+      "team2": "Maritimo",
+      "neutral": false
+    },
+    {
       "date": "2027-01-10",
       "team1": "Académico de Viseu",
       "team2": "Casa Pia",
@@ -1902,6 +1926,42 @@
       "date": "2027-01-10",
       "team1": "Sporting CP",
       "team2": "Santa Clara",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-11",
+      "team1": "FC Famalicao",
+      "team2": "Vitória de Guimaraes",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-11",
+      "team1": "Estrela",
+      "team2": "Estoril",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-15",
+      "team1": "Alverca",
+      "team2": "FC Porto",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-16",
+      "team1": "C.D. Nacional",
+      "team2": "Santa Clara",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-16",
+      "team1": "Braga",
+      "team2": "Moreirense",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-16",
+      "team1": "Sporting CP",
+      "team2": "Estrela",
       "neutral": false
     },
     {
@@ -1959,6 +2019,36 @@
       "neutral": false
     },
     {
+      "date": "2027-01-18",
+      "team1": "FC Famalicao",
+      "team2": "Estoril",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-18",
+      "team1": "Arouca",
+      "team2": "Vitória de Guimaraes",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-23",
+      "team1": "Santa Clara",
+      "team2": "Académico de Viseu",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-23",
+      "team1": "Gil Vicente",
+      "team2": "Braga",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-23",
+      "team1": "FC Porto",
+      "team2": "Rio Ave",
+      "neutral": false
+    },
+    {
       "date": "2027-01-24",
       "team1": "Benfica",
       "team2": "Casa Pia",
@@ -2010,6 +2100,12 @@
       "date": "2027-01-24",
       "team1": "Vitória de Guimaraes",
       "team2": "Sporting CP",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-25",
+      "team1": "Benfica",
+      "team2": "Casa Pia",
       "neutral": false
     },
     {

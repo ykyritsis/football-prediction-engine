@@ -1273,6 +1273,54 @@
           0
         ]
       }
+    },
+    {
+      "date": "2027-03-25",
+      "team1": "Canada",
+      "team2": "Panama",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-26",
+      "team1": "United States",
+      "team2": "Mexico",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-26",
+      "team1": "Guyana",
+      "team2": "Cuba",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-26",
+      "team1": "St. Lucia",
+      "team2": "St. Vincent and the Grenadines",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-28",
+      "team1": "ESPN:131556:TBD Home",
+      "team2": "ESPN:131554:TBD Away",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-29",
+      "team1": "ESPN:131556:TBD Home",
+      "team2": "ESPN:131554:TBD Away",
+      "neutral": false
+    },
+    {
+      "date": "2027-06-09",
+      "team1": "Montserrat",
+      "team2": "Aruba",
+      "neutral": false
+    },
+    {
+      "date": "2027-06-09",
+      "team1": "St. Martin",
+      "team2": "Antigua and Barbuda",
+      "neutral": false
     }
   ]
 }

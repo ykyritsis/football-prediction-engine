@@ -3,11 +3,16 @@
   "source": "ESPN",
   "matches": [
     {
+      "round": "Matchday 1",
       "date": "2026-08-28",
+      "time": "20:30",
       "team1": "FC Bayern München",
       "team2": "VfB Stuttgart",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           5,
           1
@@ -15,11 +20,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-29",
+      "time": "15:30",
       "team1": "RB Leipzig",
       "team2": "Borussia Mönchengladbach",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           3,
           0
@@ -27,23 +37,27 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-29",
+      "time": "15:30",
       "team1": "1. FSV Mainz 05",
       "team2": "SC Paderborn 07",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "score": [
+        0,
+        0
+      ]
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-29",
+      "time": "15:30",
       "team1": "1. FC Union Berlin",
       "team2": "Eintracht Frankfurt",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          2
+        ],
         "ft": [
           3,
           3
@@ -51,11 +65,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-29",
+      "time": "15:30",
       "team1": "SV 07 Elversberg",
       "team2": "Bayer 04 Leverkusen",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           3,
           2
@@ -63,11 +82,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-29",
+      "time": "15:30",
       "team1": "1. FC Köln",
       "team2": "TSG 1899 Hoffenheim",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           3,
           2
@@ -75,11 +99,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-29",
+      "time": "18:30",
       "team1": "Borussia Dortmund",
       "team2": "Hamburger SV",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           2,
           0
@@ -87,11 +116,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-30",
+      "time": "15:30",
       "team1": "SC Freiburg",
       "team2": "SV Werder Bremen",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           4,
           1
@@ -99,11 +133,16 @@
       }
     },
     {
+      "round": "Matchday 1",
       "date": "2026-08-30",
+      "time": "17:30",
       "team1": "FC Augsburg",
       "team2": "FC Schalke 04",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           3,
           0
@@ -111,11 +150,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-04",
+      "time": "20:30",
       "team1": "VfB Stuttgart",
       "team2": "1. FC Köln",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           4,
           1
@@ -123,11 +167,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-05",
+      "time": "15:30",
       "team1": "SV Werder Bremen",
       "team2": "RB Leipzig",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           3,
           1
@@ -135,11 +184,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-05",
+      "time": "15:30",
       "team1": "TSG 1899 Hoffenheim",
       "team2": "Borussia Dortmund",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           3
@@ -147,11 +201,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-05",
+      "time": "15:30",
       "team1": "Bayer 04 Leverkusen",
       "team2": "1. FC Union Berlin",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           4,
           0
@@ -159,11 +218,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-05",
+      "time": "15:30",
       "team1": "Borussia Mönchengladbach",
       "team2": "SV 07 Elversberg",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          1
+        ],
         "ft": [
           3,
           4
@@ -171,11 +235,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-05",
+      "time": "15:30",
       "team1": "SC Paderborn 07",
       "team2": "SC Freiburg",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           0,
           1
@@ -183,23 +252,27 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-05",
+      "time": "18:30",
       "team1": "FC Schalke 04",
       "team2": "FC Bayern München",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "score": [
+        0,
+        0
+      ]
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-06",
+      "time": "15:30",
       "team1": "Hamburger SV",
       "team2": "1. FSV Mainz 05",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          2
+        ],
         "ft": [
           0,
           5
@@ -207,11 +280,16 @@
       }
     },
     {
+      "round": "Matchday 2",
       "date": "2026-09-06",
+      "time": "17:30",
       "team1": "Eintracht Frankfurt",
       "team2": "FC Augsburg",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           1,
           4
@@ -219,11 +297,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-11",
+      "time": "20:30",
       "team1": "1. FC Union Berlin",
       "team2": "FC Schalke 04",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           1,
           3
@@ -231,11 +314,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-12",
+      "time": "15:30",
       "team1": "TSG 1899 Hoffenheim",
       "team2": "VfB Stuttgart",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           1
@@ -243,11 +331,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-12",
+      "time": "15:30",
       "team1": "Borussia Dortmund",
       "team2": "SC Paderborn 07",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           3,
           0
@@ -255,11 +348,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-12",
+      "time": "15:30",
       "team1": "FC Augsburg",
       "team2": "Bayer 04 Leverkusen",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           2,
           2
@@ -267,11 +365,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-12",
+      "time": "15:30",
       "team1": "1. FSV Mainz 05",
       "team2": "Eintracht Frankfurt",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          2
+        ],
         "ft": [
           1,
           3
@@ -279,11 +382,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-12",
+      "time": "15:30",
       "team1": "SC Freiburg",
       "team2": "Borussia Mönchengladbach",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           5,
           0
@@ -291,11 +399,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-12",
+      "time": "18:30",
       "team1": "1. FC Köln",
       "team2": "SV Werder Bremen",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           1,
           1
@@ -303,11 +416,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-13",
+      "time": "15:30",
       "team1": "RB Leipzig",
       "team2": "Hamburger SV",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           5,
           0
@@ -315,11 +433,16 @@
       }
     },
     {
+      "round": "Matchday 3",
       "date": "2026-09-13",
+      "time": "17:30",
       "team1": "SV 07 Elversberg",
       "team2": "FC Bayern München",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           1,
           2
@@ -327,11 +450,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-18",
+      "time": "20:30",
       "team1": "FC Bayern München",
       "team2": "1. FC Union Berlin",
-      "neutral": false,
       "score": {
+        "ht": [
+          3,
+          0
+        ],
         "ft": [
           7,
           0
@@ -339,11 +467,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-19",
+      "time": "15:30",
       "team1": "Hamburger SV",
       "team2": "1. FC Köln",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           1
@@ -351,11 +484,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-19",
+      "time": "15:30",
       "team1": "Borussia Mönchengladbach",
       "team2": "1. FSV Mainz 05",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          2
+        ],
         "ft": [
           3,
           4
@@ -363,11 +501,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-19",
+      "time": "15:30",
       "team1": "SV Werder Bremen",
       "team2": "FC Augsburg",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          1
+        ],
         "ft": [
           3,
           2
@@ -375,11 +518,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-19",
+      "time": "15:30",
       "team1": "Eintracht Frankfurt",
       "team2": "SC Freiburg",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          1
+        ],
         "ft": [
           2,
           2
@@ -387,11 +535,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-19",
+      "time": "18:30",
       "team1": "VfB Stuttgart",
       "team2": "Borussia Dortmund",
-      "neutral": false,
       "score": {
+        "ht": [
+          0,
+          0
+        ],
         "ft": [
           0,
           1
@@ -399,11 +552,16 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-20",
+      "time": "15:30",
       "team1": "Bayer 04 Leverkusen",
       "team2": "RB Leipzig",
-      "neutral": false,
       "score": {
+        "ht": [
+          1,
+          0
+        ],
         "ft": [
           2,
           0
@@ -411,23 +569,27 @@
       }
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-20",
+      "time": "17:30",
       "team1": "FC Schalke 04",
       "team2": "SV 07 Elversberg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "score": [
+        0,
+        0
+      ]
     },
     {
+      "round": "Matchday 4",
       "date": "2026-09-20",
+      "time": "19:30",
       "team1": "SC Paderborn 07",
       "team2": "TSG 1899 Hoffenheim",
-      "neutral": false,
       "score": {
+        "ht": [
+          2,
+          0
+        ],
         "ft": [
           3,
           1
@@ -435,784 +597,451 @@
       }
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-09",
+      "time": "20:30",
       "team1": "Borussia Dortmund",
-      "team2": "SV Werder Bremen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "SV Werder Bremen"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-10",
+      "time": "15:30",
       "team1": "1. FSV Mainz 05",
-      "team2": "Bayer 04 Leverkusen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          4
-        ]
-      }
+      "team2": "Bayer 04 Leverkusen"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-10",
+      "time": "15:30",
       "team1": "SC Paderborn 07",
-      "team2": "VfB Stuttgart",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "team2": "VfB Stuttgart"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-10",
+      "time": "15:30",
       "team1": "1. FC Union Berlin",
-      "team2": "SV 07 Elversberg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "SV 07 Elversberg"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-10",
+      "time": "15:30",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "Hamburger SV",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          3
-        ]
-      }
+      "team2": "Hamburger SV"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-10",
+      "time": "15:30",
       "team1": "FC Augsburg",
-      "team2": "FC Bayern München",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "FC Bayern München"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-10",
+      "time": "18:30",
       "team1": "RB Leipzig",
-      "team2": "Eintracht Frankfurt",
-      "neutral": false,
-      "score": {
-        "ft": [
-          6,
-          0
-        ]
-      }
+      "team2": "Eintracht Frankfurt"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-11",
+      "time": "15:30",
       "team1": "1. FC Köln",
-      "team2": "Borussia Mönchengladbach",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "Borussia Mönchengladbach"
     },
     {
+      "round": "Matchday 5",
       "date": "2026-10-11",
+      "time": "17:30",
       "team1": "SC Freiburg",
-      "team2": "FC Schalke 04",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "FC Schalke 04"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-16",
+      "time": "20:30",
       "team1": "Eintracht Frankfurt",
-      "team2": "1. FC Köln",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "1. FC Köln"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-17",
+      "time": "15:30",
       "team1": "1. FC Union Berlin",
-      "team2": "Borussia Dortmund",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "Borussia Dortmund"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-17",
+      "time": "15:30",
       "team1": "Hamburger SV",
-      "team2": "VfB Stuttgart",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "VfB Stuttgart"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-17",
+      "time": "15:30",
       "team1": "SV Werder Bremen",
-      "team2": "SC Paderborn 07",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "SC Paderborn 07"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-17",
+      "time": "15:30",
       "team1": "SV 07 Elversberg",
-      "team2": "FC Augsburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          3
-        ]
-      }
+      "team2": "FC Augsburg"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-17",
+      "time": "15:30",
       "team1": "FC Schalke 04",
-      "team2": "1. FSV Mainz 05",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
+      "team2": "1. FSV Mainz 05"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-17",
+      "time": "18:30",
       "team1": "FC Bayern München",
-      "team2": "RB Leipzig",
-      "neutral": false,
-      "score": {
-        "ft": [
-          6,
-          1
-        ]
-      }
+      "team2": "RB Leipzig"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-18",
+      "time": "15:30",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "SC Freiburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "SC Freiburg"
     },
     {
+      "round": "Matchday 6",
       "date": "2026-10-18",
+      "time": "17:30",
       "team1": "Borussia Mönchengladbach",
-      "team2": "TSG 1899 Hoffenheim",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "TSG 1899 Hoffenheim"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-23",
+      "time": "20:30",
       "team1": "VfB Stuttgart",
-      "team2": "Borussia Mönchengladbach",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          3
-        ]
-      }
+      "team2": "Borussia Mönchengladbach"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-24",
+      "time": "15:30",
       "team1": "1. FSV Mainz 05",
-      "team2": "SV Werder Bremen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          3
-        ]
-      }
+      "team2": "SV Werder Bremen"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-24",
+      "time": "15:30",
       "team1": "1. FC Köln",
-      "team2": "FC Schalke 04",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "FC Schalke 04"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-24",
+      "time": "15:30",
       "team1": "RB Leipzig",
-      "team2": "SV 07 Elversberg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
+      "team2": "SV 07 Elversberg"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-24",
+      "time": "15:30",
       "team1": "SC Paderborn 07",
-      "team2": "Hamburger SV",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Hamburger SV"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-24",
+      "time": "15:30",
       "team1": "FC Augsburg",
-      "team2": "1. FC Union Berlin",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "1. FC Union Berlin"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-24",
+      "time": "18:30",
       "team1": "Borussia Dortmund",
-      "team2": "Eintracht Frankfurt",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "Eintracht Frankfurt"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-25",
+      "time": "15:30",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "Bayer 04 Leverkusen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          0
-        ]
-      }
+      "team2": "Bayer 04 Leverkusen"
     },
     {
+      "round": "Matchday 7",
       "date": "2026-10-25",
+      "time": "17:30",
       "team1": "SC Freiburg",
-      "team2": "FC Bayern München",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
+      "team2": "FC Bayern München"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-30",
+      "time": "20:30",
       "team1": "SV 07 Elversberg",
-      "team2": "1. FSV Mainz 05",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          1
-        ]
-      }
+      "team2": "1. FSV Mainz 05"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-31",
+      "time": "15:30",
       "team1": "Borussia Mönchengladbach",
-      "team2": "SC Paderborn 07",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "SC Paderborn 07"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-31",
+      "time": "15:30",
       "team1": "FC Schalke 04",
-      "team2": "RB Leipzig",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          2
-        ]
-      }
+      "team2": "RB Leipzig"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-31",
+      "time": "15:30",
       "team1": "FC Augsburg",
-      "team2": "SC Freiburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "SC Freiburg"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-31",
+      "time": "15:30",
       "team1": "SV Werder Bremen",
-      "team2": "TSG 1899 Hoffenheim",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "TSG 1899 Hoffenheim"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-31",
+      "time": "15:30",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "VfB Stuttgart",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          4
-        ]
-      }
+      "team2": "VfB Stuttgart"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-10-31",
+      "time": "18:30",
       "team1": "FC Bayern München",
-      "team2": "Borussia Dortmund",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "Borussia Dortmund"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-11-01",
+      "time": "15:30",
       "team1": "1. FC Union Berlin",
-      "team2": "1. FC Köln",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "1. FC Köln"
     },
     {
+      "round": "Matchday 8",
       "date": "2026-11-01",
+      "time": "17:30",
       "team1": "Eintracht Frankfurt",
-      "team2": "Hamburger SV",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "team2": "Hamburger SV"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-06",
+      "time": "20:30",
       "team1": "Hamburger SV",
-      "team2": "Borussia Mönchengladbach",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "team2": "Borussia Mönchengladbach"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-07",
+      "time": "15:30",
       "team1": "RB Leipzig",
-      "team2": "FC Augsburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          5,
-          2
-        ]
-      }
+      "team2": "FC Augsburg"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-07",
+      "time": "15:30",
       "team1": "Borussia Dortmund",
-      "team2": "SV 07 Elversberg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "SV 07 Elversberg"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-07",
+      "time": "15:30",
       "team1": "1. FSV Mainz 05",
-      "team2": "FC Bayern München",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "FC Bayern München"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-07",
+      "time": "15:30",
       "team1": "SC Paderborn 07",
-      "team2": "Eintracht Frankfurt",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "Eintracht Frankfurt"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-07",
+      "time": "18:30",
       "team1": "VfB Stuttgart",
-      "team2": "SV Werder Bremen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "SV Werder Bremen"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-08",
+      "time": "15:30",
       "team1": "1. FC Köln",
-      "team2": "Bayer 04 Leverkusen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "Bayer 04 Leverkusen"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-08",
+      "time": "17:30",
       "team1": "SC Freiburg",
-      "team2": "1. FC Union Berlin",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
+      "team2": "1. FC Union Berlin"
     },
     {
+      "round": "Matchday 9",
       "date": "2026-11-08",
+      "time": "19:30",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "FC Schalke 04",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "FC Schalke 04"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-20",
+      "time": "20:30",
       "team1": "FC Bayern München",
-      "team2": "1. FC Köln",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
+      "team2": "1. FC Köln"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-21",
+      "time": "15:30",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "SC Paderborn 07",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
+      "team2": "SC Paderborn 07"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-21",
+      "time": "15:30",
       "team1": "1. FC Union Berlin",
-      "team2": "RB Leipzig",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          5
-        ]
-      }
+      "team2": "RB Leipzig"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-21",
+      "time": "15:30",
       "team1": "SV 07 Elversberg",
-      "team2": "SC Freiburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
+      "team2": "SC Freiburg"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-21",
+      "time": "15:30",
       "team1": "Borussia Mönchengladbach",
-      "team2": "Borussia Dortmund",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
+      "team2": "Borussia Dortmund"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-21",
+      "time": "15:30",
       "team1": "Eintracht Frankfurt",
-      "team2": "TSG 1899 Hoffenheim",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
+      "team2": "TSG 1899 Hoffenheim"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-21",
+      "time": "18:30",
       "team1": "FC Schalke 04",
-      "team2": "VfB Stuttgart",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "VfB Stuttgart"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-22",
+      "time": "15:30",
       "team1": "FC Augsburg",
-      "team2": "1. FSV Mainz 05",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "team2": "1. FSV Mainz 05"
     },
     {
+      "round": "Matchday 10",
       "date": "2026-11-22",
+      "time": "17:30",
       "team1": "SV Werder Bremen",
-      "team2": "Hamburger SV",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          0
-        ]
-      }
+      "team2": "Hamburger SV"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-27",
+      "time": "20:30",
       "team1": "SV Werder Bremen",
-      "team2": "Borussia Mönchengladbach",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          3
-        ]
-      }
+      "team2": "Borussia Mönchengladbach"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-28",
+      "time": "15:30",
       "team1": "1. FC Köln",
-      "team2": "SV 07 Elversberg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          5,
-          0
-        ]
-      }
+      "team2": "SV 07 Elversberg"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-28",
+      "time": "15:30",
       "team1": "1. FSV Mainz 05",
-      "team2": "1. FC Union Berlin",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "1. FC Union Berlin"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-28",
+      "time": "15:30",
       "team1": "SC Paderborn 07",
-      "team2": "FC Schalke 04",
-      "neutral": false,
-      "score": {
-        "ft": [
-          8,
-          1
-        ]
-      }
+      "team2": "FC Schalke 04"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-28",
+      "time": "15:30",
       "team1": "Hamburger SV",
-      "team2": "FC Bayern München",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          0
-        ]
-      }
+      "team2": "FC Bayern München"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-28",
+      "time": "18:30",
       "team1": "VfB Stuttgart",
-      "team2": "Eintracht Frankfurt",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "Eintracht Frankfurt"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-29",
+      "time": "15:30",
       "team1": "SC Freiburg",
-      "team2": "RB Leipzig",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
+      "team2": "RB Leipzig"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-29",
+      "time": "17:30",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "FC Augsburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          4
-        ]
-      }
+      "team2": "FC Augsburg"
     },
     {
+      "round": "Matchday 11",
       "date": "2026-11-29",
+      "time": "19:30",
       "team1": "Borussia Dortmund",
-      "team2": "Bayer 04 Leverkusen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "Bayer 04 Leverkusen"
     },
     {
-      "date": "2026-12-04",
-      "team1": "FC Bayern München",
-      "team2": "SC Paderborn 07",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          0
-        ]
-      }
-    },
-    {
+      "round": "Matchday 12",
       "date": "2026-12-05",
       "team1": "1. FC Union Berlin",
-      "team2": "Hamburger SV",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          2
-        ]
-      }
+      "team2": "Hamburger SV"
     },
     {
       "round": "Matchday 12",
@@ -1221,418 +1050,250 @@
       "team2": "Borussia Dortmund"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-12-05",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "Borussia Mönchengladbach",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "team2": "Borussia Mönchengladbach"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-12-05",
       "team1": "Eintracht Frankfurt",
-      "team2": "SV Werder Bremen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "team2": "SV Werder Bremen"
     },
     {
+      "round": "Matchday 12",
       "date": "2026-12-05",
       "team1": "RB Leipzig",
+      "team2": "1. FSV Mainz 05"
+    },
+    {
+      "round": "Matchday 12",
+      "date": "2026-12-05",
+      "team1": "SV 07 Elversberg",
+      "team2": "VfB Stuttgart"
+    },
+    {
+      "round": "Matchday 12",
+      "date": "2026-12-05",
+      "team1": "SC Freiburg",
+      "team2": "TSG 1899 Hoffenheim"
+    },
+    {
+      "round": "Matchday 12",
+      "date": "2026-12-05",
+      "team1": "FC Bayern München",
+      "team2": "SC Paderborn 07"
+    },
+    {
+      "round": "Matchday 12",
+      "date": "2026-12-05",
+      "team1": "FC Augsburg",
+      "team2": "1. FC Köln"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "SC Paderborn 07",
+      "team2": "SV 07 Elversberg"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "SV Werder Bremen",
+      "team2": "Bayer 04 Leverkusen"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "VfB Stuttgart",
+      "team2": "1. FC Union Berlin"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "Borussia Dortmund",
+      "team2": "FC Augsburg"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "Hamburger SV",
+      "team2": "FC Schalke 04"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "1. FSV Mainz 05",
+      "team2": "SC Freiburg"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "1. FC Köln",
+      "team2": "RB Leipzig"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "TSG 1899 Hoffenheim",
+      "team2": "FC Bayern München"
+    },
+    {
+      "round": "Matchday 13",
+      "date": "2026-12-12",
+      "team1": "Borussia Mönchengladbach",
+      "team2": "Eintracht Frankfurt"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "FC Schalke 04",
+      "team2": "Borussia Mönchengladbach"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "FC Bayern München",
+      "team2": "SV Werder Bremen"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "SV 07 Elversberg",
+      "team2": "Hamburger SV"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "Bayer 04 Leverkusen",
+      "team2": "Eintracht Frankfurt"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "SC Freiburg",
+      "team2": "VfB Stuttgart"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "RB Leipzig",
+      "team2": "Borussia Dortmund"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "1. FSV Mainz 05",
+      "team2": "1. FC Köln"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "1. FC Union Berlin",
+      "team2": "TSG 1899 Hoffenheim"
+    },
+    {
+      "round": "Matchday 14",
+      "date": "2026-12-19",
+      "team1": "FC Augsburg",
+      "team2": "SC Paderborn 07"
+    },
+    {
+      "date": "2027-01-08",
+      "team1": "Borussia Dortmund",
       "team2": "1. FSV Mainz 05",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
+      "neutral": false
     },
     {
-      "round": "Matchday 12",
-      "date": "2026-12-05",
-      "team1": "SV 07 Elversberg",
-      "team2": "VfB Stuttgart"
-    },
-    {
-      "date": "2026-12-05",
-      "team1": "SC Freiburg",
-      "team2": "TSG 1899 Hoffenheim",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "round": "Matchday 12",
-      "date": "2026-12-05",
-      "team1": "FC Bayern München",
-      "team2": "SC Paderborn 07"
-    },
-    {
-      "date": "2026-12-05",
-      "team1": "FC Augsburg",
-      "team2": "1. FC Köln",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "team1": "FC Schalke 04",
-      "team2": "Borussia Dortmund",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-06",
-      "team1": "SV 07 Elversberg",
-      "team2": "VfB Stuttgart",
-      "neutral": false,
-      "score": {
-        "ft": [
-          5,
-          2
-        ]
-      }
-    },
-    {
-      "date": "2026-12-11",
-      "team1": "Hamburger SV",
-      "team2": "FC Schalke 04",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          3
-        ]
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "team1": "SC Paderborn 07",
-      "team2": "SV 07 Elversberg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          4
-        ]
-      }
-    },
-    {
-      "round": "Matchday 13",
-      "date": "2026-12-12",
-      "team1": "SV Werder Bremen",
-      "team2": "Bayer 04 Leverkusen"
-    },
-    {
-      "date": "2026-12-12",
+      "date": "2027-01-09",
       "team1": "VfB Stuttgart",
-      "team2": "1. FC Union Berlin",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-12",
-      "team1": "Borussia Dortmund",
       "team2": "FC Augsburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          2
-        ]
-      }
+      "neutral": false
     },
     {
-      "round": "Matchday 13",
-      "date": "2026-12-12",
+      "round": "Matchday 15",
+      "date": "2027-01-09",
       "team1": "Hamburger SV",
-      "team2": "FC Schalke 04"
+      "team2": "Bayer 04 Leverkusen"
     },
     {
-      "round": "Matchday 13",
-      "date": "2026-12-12",
-      "team1": "1. FSV Mainz 05",
-      "team2": "SC Freiburg"
-    },
-    {
-      "date": "2026-12-12",
+      "date": "2027-01-09",
       "team1": "1. FC Köln",
-      "team2": "RB Leipzig",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          1
-        ]
-      }
-    },
-    {
-      "round": "Matchday 13",
-      "date": "2026-12-12",
-      "team1": "TSG 1899 Hoffenheim",
-      "team2": "FC Bayern München"
-    },
-    {
-      "date": "2026-12-12",
-      "team1": "Borussia Mönchengladbach",
-      "team2": "Eintracht Frankfurt",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
-    },
-    {
-      "date": "2026-12-13",
-      "team1": "1. FSV Mainz 05",
       "team2": "SC Freiburg",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          4
-        ]
-      }
+      "neutral": false
     },
     {
-      "date": "2026-12-13",
+      "date": "2027-01-09",
+      "team1": "Eintracht Frankfurt",
+      "team2": "FC Schalke 04",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-09",
       "team1": "TSG 1899 Hoffenheim",
+      "team2": "SV 07 Elversberg",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-09",
+      "team1": "Borussia Mönchengladbach",
       "team2": "FC Bayern München",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          1
-        ]
-      }
+      "neutral": false
     },
     {
-      "date": "2026-12-13",
+      "round": "Matchday 15",
+      "date": "2027-01-09",
+      "team1": "Borussia Dortmund",
+      "team2": "1. FSV Mainz 05"
+    },
+    {
+      "round": "Matchday 15",
+      "date": "2027-01-09",
       "team1": "SV Werder Bremen",
+      "team2": "1. FC Union Berlin"
+    },
+    {
+      "date": "2027-01-09",
+      "team1": "SC Paderborn 07",
+      "team2": "RB Leipzig",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-10",
+      "team1": "SV Werder Bremen",
+      "team2": "1. FC Union Berlin",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-10",
+      "team1": "Hamburger SV",
       "team2": "Bayer 04 Leverkusen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          0,
-          3
-        ]
-      }
+      "neutral": false
     },
     {
-      "date": "2026-12-18",
-      "team1": "FC Bayern München",
-      "team2": "SV Werder Bremen",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
-    },
-    {
-      "round": "Matchday 14",
-      "date": "2026-12-19",
-      "team1": "FC Schalke 04",
-      "team2": "Borussia Mönchengladbach"
-    },
-    {
-      "round": "Matchday 14",
-      "date": "2026-12-19",
-      "team1": "FC Bayern München",
-      "team2": "SV Werder Bremen"
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "SV 07 Elversberg",
-      "team2": "Hamburger SV",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          1
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "Bayer 04 Leverkusen",
-      "team2": "Eintracht Frankfurt",
-      "neutral": false,
-      "score": {
-        "ft": [
-          4,
-          1
-        ]
-      }
-    },
-    {
-      "round": "Matchday 14",
-      "date": "2026-12-19",
-      "team1": "SC Freiburg",
-      "team2": "VfB Stuttgart"
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2027-01-12",
       "team1": "RB Leipzig",
-      "team2": "Borussia Dortmund",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          0
-        ]
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "1. FSV Mainz 05",
-      "team2": "1. FC Köln",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          2
-        ]
-      }
-    },
-    {
-      "round": "Matchday 14",
-      "date": "2026-12-19",
-      "team1": "1. FC Union Berlin",
-      "team2": "TSG 1899 Hoffenheim"
-    },
-    {
-      "date": "2026-12-19",
-      "team1": "FC Augsburg",
-      "team2": "SC Paderborn 07",
-      "neutral": false,
-      "score": {
-        "ft": [
-          3,
-          2
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "team1": "SC Freiburg",
       "team2": "VfB Stuttgart",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "neutral": false
     },
     {
-      "date": "2026-12-20",
-      "team1": "1. FC Union Berlin",
-      "team2": "TSG 1899 Hoffenheim",
-      "neutral": false,
-      "score": {
-        "ft": [
-          1,
-          5
-        ]
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "team1": "FC Schalke 04",
+      "date": "2027-01-12",
+      "team1": "FC Augsburg",
       "team2": "Borussia Mönchengladbach",
-      "neutral": false,
-      "score": {
-        "ft": [
-          2,
-          1
-        ]
-      }
+      "neutral": false
     },
     {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "VfB Stuttgart",
-      "team2": "FC Augsburg"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "Hamburger SV",
-      "team2": "Bayer 04 Leverkusen"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
+      "date": "2027-01-12",
       "team1": "1. FC Köln",
-      "team2": "SC Freiburg"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "Eintracht Frankfurt",
-      "team2": "FC Schalke 04"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "TSG 1899 Hoffenheim",
-      "team2": "SV 07 Elversberg"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "Borussia Mönchengladbach",
-      "team2": "FC Bayern München"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "Borussia Dortmund",
-      "team2": "1. FSV Mainz 05"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "SV Werder Bremen",
-      "team2": "1. FC Union Berlin"
-    },
-    {
-      "round": "Matchday 15",
-      "date": "2027-01-09",
-      "team1": "SC Paderborn 07",
-      "team2": "RB Leipzig"
+      "date": "2027-01-12",
+      "team1": "1. FSV Mainz 05",
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
       "round": "Matchday 16",
@@ -1641,10 +1302,10 @@
       "team2": "TSG 1899 Hoffenheim"
     },
     {
-      "round": "Matchday 16",
       "date": "2027-01-13",
       "team1": "SC Freiburg",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
       "round": "Matchday 16",
@@ -1659,28 +1320,28 @@
       "team2": "VfB Stuttgart"
     },
     {
-      "round": "Matchday 16",
       "date": "2027-01-13",
       "team1": "1. FC Union Berlin",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
-      "round": "Matchday 16",
       "date": "2027-01-13",
       "team1": "FC Bayern München",
-      "team2": "Bayer 04 Leverkusen"
-    },
-    {
-      "round": "Matchday 16",
-      "date": "2027-01-13",
-      "team1": "FC Augsburg",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
     },
     {
       "round": "Matchday 16",
       "date": "2027-01-13",
+      "team1": "FC Augsburg",
+      "team2": "Borussia Mönchengladbach"
+    },
+    {
+      "date": "2027-01-13",
       "team1": "SV 07 Elversberg",
-      "team2": "Eintracht Frankfurt"
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
     },
     {
       "round": "Matchday 16",
@@ -1689,28 +1350,40 @@
       "team2": "Borussia Dortmund"
     },
     {
+      "date": "2027-01-14",
+      "team1": "FC Schalke 04",
+      "team2": "SV Werder Bremen",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-15",
+      "team1": "VfB Stuttgart",
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
+    },
+    {
       "round": "Matchday 17",
       "date": "2027-01-16",
       "team1": "SV Werder Bremen",
       "team2": "SV 07 Elversberg"
     },
     {
-      "round": "Matchday 17",
       "date": "2027-01-16",
       "team1": "Eintracht Frankfurt",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 17",
       "date": "2027-01-16",
       "team1": "SC Paderborn 07",
-      "team2": "1. FC Köln"
+      "team2": "1. FC Köln",
+      "neutral": false
     },
     {
-      "round": "Matchday 17",
       "date": "2027-01-16",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
       "round": "Matchday 17",
@@ -1725,22 +1398,40 @@
       "team2": "1. FSV Mainz 05"
     },
     {
-      "round": "Matchday 17",
       "date": "2027-01-16",
       "team1": "Hamburger SV",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 17",
       "date": "2027-01-16",
       "team1": "Borussia Mönchengladbach",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 17",
       "date": "2027-01-16",
       "team1": "Borussia Dortmund",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-17",
+      "team1": "SV Werder Bremen",
+      "team2": "SV 07 Elversberg",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-17",
+      "team1": "Bayer 04 Leverkusen",
+      "team2": "FC Schalke 04",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-22",
+      "team1": "SV Werder Bremen",
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
       "round": "Matchday 18",
@@ -1749,22 +1440,22 @@
       "team2": "SC Freiburg"
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-23",
       "team1": "Hamburger SV",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-23",
       "team1": "SC Paderborn 07",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-23",
       "team1": "FC Schalke 04",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
       "round": "Matchday 18",
@@ -1773,16 +1464,16 @@
       "team2": "1. FC Köln"
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-23",
       "team1": "VfB Stuttgart",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 18",
       "date": "2027-01-23",
       "team1": "Borussia Mönchengladbach",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
       "round": "Matchday 18",
@@ -1797,10 +1488,34 @@
       "team2": "SV 07 Elversberg"
     },
     {
-      "round": "Matchday 19",
+      "date": "2027-01-24",
+      "team1": "Eintracht Frankfurt",
+      "team2": "1. FC Union Berlin",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-24",
+      "team1": "Bayer 04 Leverkusen",
+      "team2": "SV 07 Elversberg",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-24",
+      "team1": "TSG 1899 Hoffenheim",
+      "team2": "1. FC Köln",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-29",
+      "team1": "FC Augsburg",
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
+    },
+    {
       "date": "2027-01-30",
       "team1": "SV 07 Elversberg",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
       "round": "Matchday 19",
@@ -1809,16 +1524,16 @@
       "team2": "Eintracht Frankfurt"
     },
     {
-      "round": "Matchday 19",
       "date": "2027-01-30",
       "team1": "1. FSV Mainz 05",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 19",
       "date": "2027-01-30",
       "team1": "RB Leipzig",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
       "round": "Matchday 19",
@@ -1833,52 +1548,76 @@
       "team2": "Bayer 04 Leverkusen"
     },
     {
-      "round": "Matchday 19",
       "date": "2027-01-30",
       "team1": "SC Freiburg",
-      "team2": "SC Paderborn 07"
-    },
-    {
-      "round": "Matchday 19",
-      "date": "2027-01-30",
-      "team1": "Borussia Dortmund",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
       "round": "Matchday 19",
       "date": "2027-01-30",
-      "team1": "FC Bayern München",
-      "team2": "FC Schalke 04"
+      "team1": "Borussia Dortmund",
+      "team2": "TSG 1899 Hoffenheim"
     },
     {
-      "round": "Matchday 20",
+      "date": "2027-01-30",
+      "team1": "FC Bayern München",
+      "team2": "FC Schalke 04",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-31",
+      "team1": "1. FC Union Berlin",
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-31",
+      "team1": "Borussia Dortmund",
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
+    },
+    {
+      "date": "2027-01-31",
+      "team1": "1. FC Köln",
+      "team2": "VfB Stuttgart",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-05",
+      "team1": "SV Werder Bremen",
+      "team2": "1. FC Köln",
+      "neutral": false
+    },
+    {
       "date": "2027-02-06",
       "team1": "Eintracht Frankfurt",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 20",
       "date": "2027-02-06",
       "team1": "Borussia Mönchengladbach",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 20",
       "date": "2027-02-06",
       "team1": "FC Schalke 04",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 20",
       "date": "2027-02-06",
       "team1": "Hamburger SV",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
-      "round": "Matchday 20",
       "date": "2027-02-06",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
       "round": "Matchday 20",
@@ -1887,10 +1626,10 @@
       "team2": "1. FC Köln"
     },
     {
-      "round": "Matchday 20",
       "date": "2027-02-06",
       "team1": "VfB Stuttgart",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
       "round": "Matchday 20",
@@ -1905,22 +1644,40 @@
       "team2": "Borussia Dortmund"
     },
     {
-      "round": "Matchday 21",
+      "date": "2027-02-07",
+      "team1": "FC Bayern München",
+      "team2": "SV 07 Elversberg",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-07",
+      "team1": "SC Paderborn 07",
+      "team2": "Borussia Dortmund",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-12",
+      "team1": "SV 07 Elversberg",
+      "team2": "FC Schalke 04",
+      "neutral": false
+    },
+    {
       "date": "2027-02-13",
       "team1": "1. FC Köln",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 21",
       "date": "2027-02-13",
       "team1": "1. FSV Mainz 05",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
-      "round": "Matchday 21",
       "date": "2027-02-13",
       "team1": "1. FC Union Berlin",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
       "round": "Matchday 21",
@@ -1929,16 +1686,16 @@
       "team2": "FC Schalke 04"
     },
     {
-      "round": "Matchday 21",
       "date": "2027-02-13",
       "team1": "Borussia Dortmund",
-      "team2": "VfB Stuttgart"
+      "team2": "VfB Stuttgart",
+      "neutral": false
     },
     {
-      "round": "Matchday 21",
       "date": "2027-02-13",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
       "round": "Matchday 21",
@@ -1953,10 +1710,28 @@
       "team2": "SV Werder Bremen"
     },
     {
-      "round": "Matchday 21",
       "date": "2027-02-13",
       "team1": "RB Leipzig",
-      "team2": "Bayer 04 Leverkusen"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "FC Augsburg",
+      "team2": "SV Werder Bremen",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "SC Freiburg",
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-19",
+      "team1": "FC Schalke 04",
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
       "round": "Matchday 22",
@@ -1965,10 +1740,10 @@
       "team2": "SC Freiburg"
     },
     {
-      "round": "Matchday 22",
       "date": "2027-02-20",
       "team1": "VfB Stuttgart",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
       "round": "Matchday 22",
@@ -1977,10 +1752,10 @@
       "team2": "1. FC Köln"
     },
     {
-      "round": "Matchday 22",
       "date": "2027-02-20",
       "team1": "SV Werder Bremen",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
       "round": "Matchday 22",
@@ -1995,679 +1770,688 @@
       "team2": "1. FSV Mainz 05"
     },
     {
-      "round": "Matchday 22",
       "date": "2027-02-20",
       "team1": "Eintracht Frankfurt",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-02-20",
       "team1": "FC Bayern München",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 22",
       "date": "2027-02-20",
       "team1": "SV 07 Elversberg",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
+      "date": "2027-02-21",
+      "team1": "Borussia Mönchengladbach",
+      "team2": "1. FC Köln",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "Hamburger SV",
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "Bayer 04 Leverkusen",
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
+    },
+    {
       "date": "2027-02-27",
       "team1": "VfB Stuttgart",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "1. FC Köln",
-      "team2": "Eintracht Frankfurt"
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "SC Freiburg",
-      "team2": "Bayer 04 Leverkusen"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "FC Augsburg",
-      "team2": "SV 07 Elversberg"
+      "team2": "SV 07 Elversberg",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "1. FSV Mainz 05",
-      "team2": "FC Schalke 04"
+      "team2": "FC Schalke 04",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "SC Paderborn 07",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "RB Leipzig",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 23",
       "date": "2027-02-27",
       "team1": "Borussia Dortmund",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "Eintracht Frankfurt",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "FC Schalke 04",
-      "team2": "1. FC Köln"
+      "team2": "1. FC Köln",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "FC Bayern München",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "SV Werder Bremen",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "1. FC Union Berlin",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "SV 07 Elversberg",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "Borussia Mönchengladbach",
-      "team2": "VfB Stuttgart"
+      "team2": "VfB Stuttgart",
+      "neutral": false
     },
     {
-      "round": "Matchday 24",
       "date": "2027-03-03",
       "team1": "Hamburger SV",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "Borussia Dortmund",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "SC Freiburg",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "1. FSV Mainz 05",
-      "team2": "SV 07 Elversberg"
+      "team2": "SV 07 Elversberg",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "Hamburger SV",
-      "team2": "Eintracht Frankfurt"
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "VfB Stuttgart",
-      "team2": "Bayer 04 Leverkusen"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "RB Leipzig",
-      "team2": "FC Schalke 04"
+      "team2": "FC Schalke 04",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "SC Paderborn 07",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "1. FC Köln",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 25",
       "date": "2027-03-06",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "1. FC Union Berlin",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "SV 07 Elversberg",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "Eintracht Frankfurt",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "FC Augsburg",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "Borussia Mönchengladbach",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "SV Werder Bremen",
-      "team2": "VfB Stuttgart"
+      "team2": "VfB Stuttgart",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "FC Schalke 04",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "FC Bayern München",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 26",
       "date": "2027-03-13",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "1. FC Köln"
+      "team2": "1. FC Köln",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "1. FC Köln",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "Eintracht Frankfurt"
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "Borussia Dortmund",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "1. FSV Mainz 05",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "VfB Stuttgart",
-      "team2": "FC Schalke 04"
+      "team2": "FC Schalke 04",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "RB Leipzig",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "SC Freiburg",
-      "team2": "SV 07 Elversberg"
+      "team2": "SV 07 Elversberg",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "Hamburger SV",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
-      "round": "Matchday 27",
       "date": "2027-03-20",
       "team1": "SC Paderborn 07",
-      "team2": "Bayer 04 Leverkusen"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "RB Leipzig",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "SV 07 Elversberg",
-      "team2": "1. FC Köln"
+      "team2": "1. FC Köln",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "FC Bayern München",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "FC Augsburg",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "Borussia Mönchengladbach",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "Eintracht Frankfurt",
-      "team2": "VfB Stuttgart"
+      "team2": "VfB Stuttgart",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "1. FC Union Berlin",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 28",
       "date": "2027-04-03",
       "team1": "FC Schalke 04",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "VfB Stuttgart",
-      "team2": "SV 07 Elversberg"
+      "team2": "SV 07 Elversberg",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "SC Paderborn 07",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "1. FSV Mainz 05",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "SV Werder Bremen",
-      "team2": "Eintracht Frankfurt"
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "Borussia Dortmund",
-      "team2": "FC Schalke 04"
+      "team2": "FC Schalke 04",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "Hamburger SV",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "Borussia Mönchengladbach",
-      "team2": "Bayer 04 Leverkusen"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
     },
     {
-      "round": "Matchday 29",
       "date": "2027-04-10",
       "team1": "1. FC Köln",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "Eintracht Frankfurt",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "1. FC Union Berlin",
-      "team2": "VfB Stuttgart"
+      "team2": "VfB Stuttgart",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "FC Bayern München",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "FC Schalke 04",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "SV 07 Elversberg",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "FC Augsburg",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "SC Freiburg",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 30",
       "date": "2027-04-17",
       "team1": "RB Leipzig",
-      "team2": "1. FC Köln"
+      "team2": "1. FC Köln",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "SV Werder Bremen",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "1. FC Köln",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "Hamburger SV",
-      "team2": "SV 07 Elversberg"
+      "team2": "SV 07 Elversberg",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "Borussia Dortmund",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "SC Paderborn 07",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "VfB Stuttgart",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "Borussia Mönchengladbach",
-      "team2": "FC Schalke 04"
+      "team2": "FC Schalke 04",
+      "neutral": false
     },
     {
-      "round": "Matchday 31",
       "date": "2027-04-24",
       "team1": "Eintracht Frankfurt",
-      "team2": "Bayer 04 Leverkusen"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "FC Schalke 04",
-      "team2": "Eintracht Frankfurt"
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "RB Leipzig",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "SC Freiburg",
-      "team2": "1. FC Köln"
+      "team2": "1. FC Köln",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "1. FSV Mainz 05",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "FC Augsburg",
-      "team2": "VfB Stuttgart"
+      "team2": "VfB Stuttgart",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "1. FC Union Berlin",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "SV 07 Elversberg",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 32",
       "date": "2027-05-08",
       "team1": "FC Bayern München",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "Eintracht Frankfurt",
-      "team2": "SV 07 Elversberg"
+      "team2": "SV 07 Elversberg",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "SC Paderborn 07",
-      "team2": "1. FC Union Berlin"
+      "team2": "1. FC Union Berlin",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "VfB Stuttgart",
-      "team2": "RB Leipzig"
+      "team2": "RB Leipzig",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "Borussia Dortmund",
-      "team2": "1. FC Köln"
+      "team2": "1. FC Köln",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "Hamburger SV",
-      "team2": "SC Freiburg"
+      "team2": "SC Freiburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "Bayer 04 Leverkusen",
-      "team2": "FC Bayern München"
+      "team2": "FC Bayern München",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "SV Werder Bremen",
-      "team2": "FC Schalke 04"
+      "team2": "FC Schalke 04",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "Borussia Mönchengladbach",
-      "team2": "FC Augsburg"
+      "team2": "FC Augsburg",
+      "neutral": false
     },
     {
-      "round": "Matchday 33",
       "date": "2027-05-15",
       "team1": "TSG 1899 Hoffenheim",
-      "team2": "1. FSV Mainz 05"
+      "team2": "1. FSV Mainz 05",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "RB Leipzig",
-      "team2": "TSG 1899 Hoffenheim"
+      "team2": "TSG 1899 Hoffenheim",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "1. FC Union Berlin",
-      "team2": "Borussia Mönchengladbach"
+      "team2": "Borussia Mönchengladbach",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "1. FSV Mainz 05",
-      "team2": "VfB Stuttgart"
+      "team2": "VfB Stuttgart",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "FC Schalke 04",
-      "team2": "Bayer 04 Leverkusen"
+      "team2": "Bayer 04 Leverkusen",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "SV 07 Elversberg",
-      "team2": "SV Werder Bremen"
+      "team2": "SV Werder Bremen",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "FC Bayern München",
-      "team2": "Eintracht Frankfurt"
+      "team2": "Eintracht Frankfurt",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "FC Augsburg",
-      "team2": "Hamburger SV"
+      "team2": "Hamburger SV",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "SC Freiburg",
-      "team2": "Borussia Dortmund"
+      "team2": "Borussia Dortmund",
+      "neutral": false
     },
     {
-      "round": "Matchday 34",
       "date": "2027-05-22",
-      "time": "15:30",
       "team1": "1. FC Köln",
-      "team2": "SC Paderborn 07"
+      "team2": "SC Paderborn 07",
+      "neutral": false
     }
   ]
 }

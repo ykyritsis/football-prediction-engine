@@ -1905,6 +1905,12 @@
       "neutral": false
     },
     {
+      "date": "2027-01-16",
+      "team1": "Heerenveen",
+      "team2": "Sparta Rotterdam",
+      "neutral": false
+    },
+    {
       "date": "2027-01-17",
       "team1": "FC Utrecht",
       "team2": "FC Twente",
@@ -2037,12 +2043,54 @@
       "neutral": false
     },
     {
+      "date": "2027-02-05",
+      "team1": "FC Twente",
+      "team2": "Sparta Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-05",
+      "team1": "ADO Den Haag",
+      "team2": "Excelsior",
+      "neutral": false
+    },
+    {
       "date": "2027-02-06",
       "team1": "FC Twente",
       "team2": "Sparta Rotterdam",
       "neutral": false
     },
     {
+      "date": "2027-02-07",
+      "team1": "Feyenoord Rotterdam",
+      "team2": "PEC Zwolle",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-07",
+      "team1": "AZ Alkmaar",
+      "team2": "FC Utrecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-09",
+      "team1": "NEC Nijmegen",
+      "team2": "Sparta Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-10",
+      "team1": "PSV Eindhoven",
+      "team2": "ADO Den Haag",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-12",
+      "team1": "SC Cambuur",
+      "team2": "FC Utrecht",
+      "neutral": false
+    },
+    {
       "date": "2027-02-13",
       "team1": "Excelsior",
       "team2": "Ajax Amsterdam",
@@ -2094,6 +2142,36 @@
       "date": "2027-02-13",
       "team1": "Willem II",
       "team2": "Sparta Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "Go Ahead Eagles",
+      "team2": "PEC Zwolle",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "Excelsior",
+      "team2": "Ajax Amsterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "Willem II",
+      "team2": "Sparta Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-14",
+      "team1": "Telstar",
+      "team2": "Heerenveen",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-19",
+      "team1": "PEC Zwolle",
+      "team2": "FC Groningen",
       "neutral": false
     },
     {
@@ -2151,6 +2229,30 @@
       "neutral": false
     },
     {
+      "date": "2027-02-21",
+      "team1": "FC Utrecht",
+      "team2": "ADO Den Haag",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "Ajax Amsterdam",
+      "team2": "Go Ahead Eagles",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-21",
+      "team1": "AZ Alkmaar",
+      "team2": "Fortuna Sittard",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-26",
+      "team1": "Fortuna Sittard",
+      "team2": "FC Utrecht",
+      "neutral": false
+    },
+    {
       "date": "2027-02-27",
       "team1": "ADO Den Haag",
       "team2": "FC Twente",
@@ -2202,6 +2304,36 @@
       "date": "2027-02-27",
       "team1": "Willem II",
       "team2": "FC Groningen",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-28",
+      "team1": "Sparta Rotterdam",
+      "team2": "PSV Eindhoven",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-28",
+      "team1": "Ajax Amsterdam",
+      "team2": "Feyenoord Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-28",
+      "team1": "SC Cambuur",
+      "team2": "PEC Zwolle",
+      "neutral": false
+    },
+    {
+      "date": "2027-02-28",
+      "team1": "NEC Nijmegen",
+      "team2": "AZ Alkmaar",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-05",
+      "team1": "Go Ahead Eagles",
+      "team2": "Excelsior",
       "neutral": false
     },
     {
@@ -2259,6 +2391,36 @@
       "neutral": false
     },
     {
+      "date": "2027-03-07",
+      "team1": "ADO Den Haag",
+      "team2": "Ajax Amsterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-07",
+      "team1": "PEC Zwolle",
+      "team2": "Willem II",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-07",
+      "team1": "Sparta Rotterdam",
+      "team2": "SC Cambuur",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-07",
+      "team1": "Fortuna Sittard",
+      "team2": "NEC Nijmegen",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-12",
+      "team1": "Heerenveen",
+      "team2": "Fortuna Sittard",
+      "neutral": false
+    },
+    {
       "date": "2027-03-13",
       "team1": "Ajax Amsterdam",
       "team2": "PEC Zwolle",
@@ -2310,6 +2472,42 @@
       "date": "2027-03-13",
       "team1": "Willem II",
       "team2": "FC Twente",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "SC Cambuur",
+      "team2": "ADO Den Haag",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "AZ Alkmaar",
+      "team2": "Sparta Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "Excelsior",
+      "team2": "NEC Nijmegen",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "Ajax Amsterdam",
+      "team2": "PEC Zwolle",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-14",
+      "team1": "Willem II",
+      "team2": "FC Twente",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-19",
+      "team1": "FC Utrecht",
+      "team2": "Sparta Rotterdam",
       "neutral": false
     },
     {
@@ -2367,6 +2565,30 @@
       "neutral": false
     },
     {
+      "date": "2027-03-21",
+      "team1": "Feyenoord Rotterdam",
+      "team2": "SC Cambuur",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-21",
+      "team1": "AZ Alkmaar",
+      "team2": "Excelsior",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-21",
+      "team1": "FC Twente",
+      "team2": "Go Ahead Eagles",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-21",
+      "team1": "NEC Nijmegen",
+      "team2": "Ajax Amsterdam",
+      "neutral": false
+    },
+    {
       "date": "2027-04-03",
       "team1": "Ajax Amsterdam",
       "team2": "FC Twente",
@@ -2418,6 +2640,36 @@
       "date": "2027-04-03",
       "team1": "Willem II",
       "team2": "FC Utrecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-04",
+      "team1": "Willem II",
+      "team2": "FC Utrecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-04",
+      "team1": "Heerenveen",
+      "team2": "FC Groningen",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-04",
+      "team1": "Sparta Rotterdam",
+      "team2": "ADO Den Haag",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-04",
+      "team1": "Ajax Amsterdam",
+      "team2": "FC Twente",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-09",
+      "team1": "FC Groningen",
+      "team2": "Excelsior",
       "neutral": false
     },
     {
@@ -2475,6 +2727,42 @@
       "neutral": false
     },
     {
+      "date": "2027-04-11",
+      "team1": "ADO Den Haag",
+      "team2": "Feyenoord Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-11",
+      "team1": "FC Utrecht",
+      "team2": "Ajax Amsterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-11",
+      "team1": "NEC Nijmegen",
+      "team2": "Heerenveen",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-11",
+      "team1": "Willem II",
+      "team2": "AZ Alkmaar",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-11",
+      "team1": "Telstar",
+      "team2": "FC Twente",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-23",
+      "team1": "FC Twente",
+      "team2": "NEC Nijmegen",
+      "neutral": false
+    },
+    {
       "date": "2027-04-24",
       "team1": "AZ Alkmaar",
       "team2": "SC Cambuur",
@@ -2526,6 +2814,36 @@
       "date": "2027-04-24",
       "team1": "PSV Eindhoven",
       "team2": "Ajax Amsterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-25",
+      "team1": "Go Ahead Eagles",
+      "team2": "FC Utrecht",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-25",
+      "team1": "Excelsior",
+      "team2": "Willem II",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-25",
+      "team1": "PSV Eindhoven",
+      "team2": "Ajax Amsterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-25",
+      "team1": "Heerenveen",
+      "team2": "ADO Den Haag",
+      "neutral": false
+    },
+    {
+      "date": "2027-04-30",
+      "team1": "Excelsior",
+      "team2": "SC Cambuur",
       "neutral": false
     },
     {
@@ -2583,6 +2901,30 @@
       "neutral": false
     },
     {
+      "date": "2027-05-02",
+      "team1": "Telstar",
+      "team2": "AZ Alkmaar",
+      "neutral": false
+    },
+    {
+      "date": "2027-05-02",
+      "team1": "FC Groningen",
+      "team2": "ADO Den Haag",
+      "neutral": false
+    },
+    {
+      "date": "2027-05-02",
+      "team1": "Sparta Rotterdam",
+      "team2": "FC Twente",
+      "neutral": false
+    },
+    {
+      "date": "2027-05-02",
+      "team1": "Ajax Amsterdam",
+      "team2": "Fortuna Sittard",
+      "neutral": false
+    },
+    {
       "date": "2027-05-08",
       "team1": "ADO Den Haag",
       "team2": "NEC Nijmegen",
@@ -2634,6 +2976,30 @@
       "date": "2027-05-08",
       "team1": "Willem II",
       "team2": "Telstar",
+      "neutral": false
+    },
+    {
+      "date": "2027-05-09",
+      "team1": "FC Utrecht",
+      "team2": "Feyenoord Rotterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-05-09",
+      "team1": "AZ Alkmaar",
+      "team2": "Ajax Amsterdam",
+      "neutral": false
+    },
+    {
+      "date": "2027-05-09",
+      "team1": "SC Cambuur",
+      "team2": "Heerenveen",
+      "neutral": false
+    },
+    {
+      "date": "2027-05-09",
+      "team1": "FC Twente",
+      "team2": "FC Groningen",
       "neutral": false
     },
     {

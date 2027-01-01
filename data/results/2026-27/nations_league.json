@@ -1873,6 +1873,150 @@
           3
         ]
       }
+    },
+    {
+      "date": "2027-03-25",
+      "team1": "Cyprus",
+      "team2": "North Macedonia",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-25",
+      "team1": "Belarus",
+      "team2": "Israel",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-25",
+      "team1": "Belgium",
+      "team2": "Germany",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-25",
+      "team1": "Bosnia-Herzegovina",
+      "team2": "Denmark",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-25",
+      "team1": "Hungary",
+      "team2": "Serbia",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-25",
+      "team1": "Spain",
+      "team2": "France",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-27",
+      "team1": "Faroe Islands",
+      "team2": "Georgia",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-27",
+      "team1": "Estonia",
+      "team2": "Romania",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-27",
+      "team1": "Norway",
+      "team2": "England",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-27",
+      "team1": "Netherlands",
+      "team2": "Portugal",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-27",
+      "team1": "Republic of Ireland",
+      "team2": "Croatia",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-27",
+      "team1": "Slovenia",
+      "team2": "Wales",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-28",
+      "team1": "North Macedonia",
+      "team2": "Cyprus",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-28",
+      "team1": "Serbia",
+      "team2": "Hungary",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-28",
+      "team1": "Denmark",
+      "team2": "Bosnia-Herzegovina",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-28",
+      "team1": "France",
+      "team2": "Spain",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-28",
+      "team1": "Germany",
+      "team2": "Belgium",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-28",
+      "team1": "Israel",
+      "team2": "Belarus",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-30",
+      "team1": "Georgia",
+      "team2": "Faroe Islands",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-30",
+      "team1": "Croatia",
+      "team2": "Republic of Ireland",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-30",
+      "team1": "England",
+      "team2": "Norway",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-30",
+      "team1": "Portugal",
+      "team2": "Netherlands",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-30",
+      "team1": "Romania",
+      "team2": "Estonia",
+      "neutral": false
+    },
+    {
+      "date": "2027-03-30",
+      "team1": "Wales",
+      "team2": "Slovenia",
+      "neutral": false
     }
   ]
 }
