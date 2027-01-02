@@ -1,130 +1,130 @@
 {
-  "as_of": "2027-01-01",
+  "as_of": "2027-01-02",
   "sources": [
     {
       "competition": "premier_league",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:03.158Z",
+      "fetched_at": "2027-01-02T12:13:36.591Z",
       "events": 200
     },
     {
       "competition": "la_liga",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:03.918Z",
+      "fetched_at": "2027-01-02T12:13:37.474Z",
       "events": 208
     },
     {
       "competition": "serie_a",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:04.780Z",
+      "fetched_at": "2027-01-02T12:13:38.368Z",
       "events": 220
     },
     {
       "competition": "bundesliga",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:05.457Z",
+      "fetched_at": "2027-01-02T12:13:39.080Z",
       "events": 180
     },
     {
       "competition": "ligue_1",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:06.184Z",
+      "fetched_at": "2027-01-02T12:13:39.887Z",
       "events": 180
     },
     {
       "competition": "primeira_liga",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/por.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:06.844Z",
+      "fetched_at": "2027-01-02T12:13:40.928Z",
       "events": 165
     },
     {
       "competition": "eredivisie",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ned.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:07.482Z",
+      "fetched_at": "2027-01-02T12:13:41.593Z",
       "events": 155
     },
     {
       "competition": "belgian_pro_league",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/bel.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:08.181Z",
+      "fetched_at": "2027-01-02T12:13:42.310Z",
       "events": 162
     },
     {
       "competition": "super_lig",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/tur.1/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:08.811Z",
+      "fetched_at": "2027-01-02T12:13:43.646Z",
       "events": 162
     },
     {
       "competition": "champions_league",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.champions/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:09.442Z",
+      "fetched_at": "2027-01-02T12:13:44.817Z",
       "events": 36
     },
     {
       "competition": "europa_league",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:10.075Z",
+      "fetched_at": "2027-01-02T12:13:45.776Z",
       "events": 36
     },
     {
       "competition": "conference_league",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.europa.conf/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:10.838Z",
+      "fetched_at": "2027-01-02T12:13:46.432Z",
       "events": 0
     },
     {
       "competition": "club_world_cup",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.cwc/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:11.581Z",
+      "fetched_at": "2027-01-02T12:13:47.020Z",
       "events": 0
     },
     {
       "competition": "world_cup",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.world/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:12.189Z",
+      "fetched_at": "2027-01-02T12:13:47.667Z",
       "events": 0
     },
     {
       "competition": "european_championship",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.euro/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:12.842Z",
+      "fetched_at": "2027-01-02T12:13:48.470Z",
       "events": 0
     },
     {
       "competition": "nations_league",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/uefa.nations/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:13.516Z",
+      "fetched_at": "2027-01-02T12:13:49.172Z",
       "events": 24
     },
     {
       "competition": "world_cup_qualifying",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fifa.worldq.uefa/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:14.170Z",
+      "fetched_at": "2027-01-02T12:13:49.903Z",
       "events": 0
     },
     {
       "competition": "copa_america",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/conmebol.america/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:14.800Z",
+      "fetched_at": "2027-01-02T12:13:50.490Z",
       "events": 0
     },
     {
       "competition": "africa_cup",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/caf.nations/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:15.412Z",
+      "fetched_at": "2027-01-02T12:13:51.185Z",
       "events": 0
     },
     {
       "competition": "gold_cup",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/concacaf.gold/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:16.055Z",
+      "fetched_at": "2027-01-02T12:13:51.874Z",
       "events": 0
     },
     {
       "competition": "concacaf_nations",
       "url": "https://site.api.espn.com/apis/site/v2/sports/soccer/concacaf.nations.league/scoreboard?dates=2027&limit=1000",
-      "fetched_at": "2027-01-01T22:44:16.757Z",
+      "fetched_at": "2027-01-02T12:13:52.640Z",
       "events": 8
     }
   ],
@@ -150,48 +150,48 @@
       "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-2311/roster"
     },
     {
-      "item": "tm-377",
-      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-377/roster"
-    },
-    {
       "item": "tm-697",
       "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-697/roster"
-    },
-    {
-      "item": "tm-1496",
-      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-1496/roster"
-    },
-    {
-      "item": "tm-24325",
-      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-24325/roster"
     },
     {
       "item": "tm-1897",
       "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-1897/roster"
     },
     {
-      "item": "tm-5225",
-      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-5225/roster"
+      "item": "tm-377",
+      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-377/roster"
     },
     {
-      "item": "tm-5546",
-      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-5546/roster"
+      "item": "tm-24325",
+      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-24325/roster"
+    },
+    {
+      "item": "tm-1496",
+      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-1496/roster"
+    },
+    {
+      "item": "tm-5225",
+      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-5225/roster"
     },
     {
       "item": "tm-814",
       "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-814/roster"
     },
     {
+      "item": "tm-5546",
+      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-5546/roster"
+    },
+    {
       "item": "tm-5544",
       "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-5544/roster"
     },
     {
-      "item": "tm-5545",
-      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-5545/roster"
-    },
-    {
       "item": "tm-715",
       "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-715/roster"
+    },
+    {
+      "item": "tm-5545",
+      "error": "400 https://site.api.espn.com/apis/site/v2/sports/soccer/cze.1/teams/tm-5545/roster"
     }
   ]
 }

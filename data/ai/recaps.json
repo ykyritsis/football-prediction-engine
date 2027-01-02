@@ -3358,5 +3358,20 @@
     "text": "Leeds United FC beat Everton FC 3-1, the biggest margin among the recent results. No draws were recorded.",
     "name": "Premier League",
     "generated_at": "2027-01-01T22:44:36.252Z"
+  },
+  "belgian_pro_league|2027-01-02": {
+    "text": "Union St.-Gilloise recorded the biggest margin of the recent Belgian Pro League fixtures with a 3-0 win at Standard Liege, while KAA Gent also won 3-0 against Antwerp. Club Brugge drew 2-2 with Royal Charleroi SC, Anderlecht drew 2-2 with Sint-Truidense, and OH Leuven played out a 0-0 draw with KVC Westerlo.",
+    "name": "Belgian Pro League",
+    "generated_at": "2027-01-02T12:14:11.653Z"
+  },
+  "premier_league|2027-01-02": {
+    "text": "Leeds United FC beat Everton FC 3-1, the biggest margin among the recent results. No draws were recorded.",
+    "name": "Premier League",
+    "generated_at": "2027-01-02T12:14:12.289Z"
+  },
+  "primeira_liga|2027-01-02": {
+    "text": "Santa Clara's 4-0 win over Estrela was the biggest margin of the recent Primeira Liga round, while FC Porto and Benfica each won 3-1 against C.D. Nacional and Sporting CP respectively. Gil Vicente drew 1-1 with Arouca, Casa Pia drew 2-2 with FC Famalicao, and Estoril drew 1-1 with Alverca.",
+    "name": "Primeira Liga",
+    "generated_at": "2027-01-02T12:14:13.165Z"
   }
 }

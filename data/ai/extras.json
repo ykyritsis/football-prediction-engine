@@ -4999,6 +4999,46 @@
     "primeira_liga|2027-01-02|Sporting CP|Santa Clara": {
       "text": "Sporting CP's strong home scoring form and Santa Clara's mixed away results drive the lean toward a Sporting CP win.",
       "generated_at": "2027-01-01T22:44:45.942Z"
+    },
+    "bundesliga|2027-01-12|RB Leipzig|VfB Stuttgart": {
+      "text": "RB Leipzig's strong home wins and Stuttgart's recent away defeats drive the lean toward a Leipzig victory.",
+      "generated_at": "2027-01-02T12:14:10.979Z"
+    },
+    "bundesliga|2027-01-12|FC Augsburg|Borussia Mönchengladbach": {
+      "text": "Augsburg’s stronger recent form, including two wins and a draw, against Mönchengladbach’s four straight losses drives the lean to an Augsburg win.",
+      "generated_at": "2027-01-02T12:14:11.701Z"
+    },
+    "bundesliga|2027-01-12|1. FC Köln|Borussia Dortmund": {
+      "text": "Dortmund's five straight wins and Köln's three losses in their last five drive the lean to an away win.",
+      "generated_at": "2027-01-02T12:14:12.354Z"
+    },
+    "bundesliga|2027-01-12|1. FSV Mainz 05|TSG 1899 Hoffenheim": {
+      "text": "Mainz's strong recent away wins and Hoffenheim's poor form drive the lean toward a Mainz home win.",
+      "generated_at": "2027-01-02T12:14:13.096Z"
+    },
+    "primeira_liga|2027-01-03|Moreirense|Académico de Viseu": {
+      "text": "Moreirense's recent draws and home advantage edge out Académico de Viseu's poor run of defeats, supporting a narrow home win.",
+      "generated_at": "2027-01-02T12:14:13.865Z"
+    },
+    "primeira_liga|2027-01-03|Vitória de Guimaraes|Rio Ave": {
+      "text": "Vitória de Guimaraes' home form and recent win edge Rio Ave's leaky defence, supporting a narrow home victory.",
+      "generated_at": "2027-01-02T12:14:14.604Z"
+    },
+    "primeira_liga|2027-01-04|Estoril|Maritimo": {
+      "text": "Estoril's home solidity and Maritimo's five-match winless run drive the lean toward an Estoril win.",
+      "generated_at": "2027-01-02T12:14:15.251Z"
+    },
+    "primeira_liga|2027-01-11|FC Famalicao|Vitória de Guimaraes": {
+      "text": "Famalicao's home win over Academico de Viseu and fighting draws, against Guimaraes' winless away run, lean the forecast to a narrow home win.",
+      "generated_at": "2027-01-02T12:14:16.020Z"
+    },
+    "primeira_liga|2027-01-11|Estrela|Estoril": {
+      "text": "Estoril's slightly stronger recent form and Estrela's heavy 0-4 loss to Santa Clara drive the lean toward an away win.",
+      "generated_at": "2027-01-02T12:14:16.646Z"
+    },
+    "eredivisie|2027-01-10|FC Groningen|Go Ahead Eagles": {
+      "text": "Groningen’s two straight wins and home scoring form outweigh Go Ahead Eagles’ inconsistent away results, supporting a narrow home win.",
+      "generated_at": "2027-01-02T12:14:17.369Z"
     }
   },
   "storylines": {

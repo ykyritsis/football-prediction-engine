@@ -6113,5 +6113,65 @@
     "text": "Cagliari Calcio host US Sassuolo Calcio in Serie A on 2027-01-11. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast rather than a prediction of the result.",
     "date": "2027-01-11",
     "generated_at": "2027-01-01T22:44:42.776Z"
+  },
+  "serie_a|2027-01-11|Udinese Calcio|SSC Napoli": {
+    "text": "Udinese Calcio host SSC Napoli in Serie A on 2027-01-11. The statistical model's forecast for the match is a 0-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-11",
+    "generated_at": "2027-01-02T12:14:11.004Z"
+  },
+  "bundesliga|2027-01-08|Borussia Dortmund|1. FSV Mainz 05": {
+    "text": "Borussia Dortmund host 1. FSV Mainz 05 in the Bundesliga on 2027-01-08. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-08",
+    "generated_at": "2027-01-02T12:14:11.716Z"
+  },
+  "bundesliga|2027-01-10|SV Werder Bremen|1. FC Union Berlin": {
+    "text": "SV Werder Bremen host 1. FC Union Berlin in the Bundesliga on 2027-01-10. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2027-01-02T12:14:12.420Z"
+  },
+  "bundesliga|2027-01-10|Hamburger SV|Bayer 04 Leverkusen": {
+    "text": "Hamburger SV host Bayer 04 Leverkusen in the Bundesliga on 2027-01-10. A statistical model forecasts a 1-2 scoreline for the match, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-10",
+    "generated_at": "2027-01-02T12:14:13.183Z"
+  },
+  "bundesliga|2027-01-12|RB Leipzig|VfB Stuttgart": {
+    "text": "RB Leipzig host VfB Stuttgart in the Bundesliga on 2027-01-12. The statistical model's forecast for this match is a 2-1 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-12",
+    "generated_at": "2027-01-02T12:14:13.891Z"
+  },
+  "bundesliga|2027-01-12|FC Augsburg|Borussia Mönchengladbach": {
+    "text": "FC Augsburg host Borussia Mönchengladbach in the Bundesliga on 2027-01-12. A statistical model forecasts a 2-1 scoreline for the match, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-12",
+    "generated_at": "2027-01-02T12:14:14.662Z"
+  },
+  "bundesliga|2027-01-12|1. FC Köln|Borussia Dortmund": {
+    "text": "1. FC Köln host Borussia Dortmund in the Bundesliga on 2027-01-12. A statistical model forecasts a 0-2 scoreline for the match, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-12",
+    "generated_at": "2027-01-02T12:14:15.278Z"
+  },
+  "bundesliga|2027-01-12|1. FSV Mainz 05|TSG 1899 Hoffenheim": {
+    "text": "1. FSV Mainz 05 host TSG 1899 Hoffenheim in the Bundesliga on 2027-01-12. The statistical model's forecast for the match is a 2-1 scoreline, which is a model forecast rather than a prediction of the result.",
+    "date": "2027-01-12",
+    "generated_at": "2027-01-02T12:14:16.041Z"
+  },
+  "ligue_1|2027-01-03|Le Mans FC|Olympique Lyonnais": {
+    "text": "Ligue 1 fixture on 2027-01-03 sees Le Mans FC host Olympique Lyonnais. The statistical model's forecast for this match is a 1-2 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2027-01-02T12:14:16.872Z"
+  },
+  "ligue_1|2027-01-03|Lille OSC|RC Strasbourg Alsace": {
+    "text": "Lille OSC host RC Strasbourg Alsace in Ligue 1 on 2027-01-03. The statistical model's forecast for this match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2027-01-02T12:14:17.478Z"
+  },
+  "ligue_1|2027-01-03|Paris FC|Le Havre AC": {
+    "text": "Paris FC host Le Havre AC in Ligue 1 on 2027-01-03. The statistical model's forecast for the match is a 1-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-03",
+    "generated_at": "2027-01-02T12:14:18.280Z"
+  },
+  "primeira_liga|2027-01-02|Sporting CP|Santa Clara": {
+    "text": "Sporting CP host Santa Clara in the Primeira Liga on 2027-01-02. The statistical model's forecast for this match is a 2-0 scoreline, which is a model forecast and not a prediction of the result.",
+    "date": "2027-01-02",
+    "generated_at": "2027-01-02T12:14:18.997Z"
   }
 }
